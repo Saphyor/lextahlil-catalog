@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T18:53:23+00:00",
+  "generated_at": "2026-12-22T18:55:47+00:00",
   "channel": "@lextahlil",
   "channel_url": "https://t.me/lextahlil",
   "total_documents": 3,
@@ -18,7 +18,7 @@
       "uz": "Soliq va moliya",
       "en": "Tax & Finance",
       "ru": "Налоги и финансы",
-      "count": 1
+      "count": 3
     },
     {
       "code": "biznes",
@@ -146,10 +146,184 @@
       "uz": "Davlat boshqaruvi",
       "en": "Governance & Law",
       "ru": "Госуправление и право",
-      "count": 0
+      "count": 2
     }
   ],
   "documents": [
+    {
+      "doc_id": "-8673283",
+      "doc_number": "O‘RQ-1208",
+      "doc_type": "Oʻzbekiston Respublikasining Qonuni",
+      "title": "Bozor nazorati toʻgʻrisida",
+      "adopted_date": "18.12.2026",
+      "effective_date": "20.12.2027",
+      "importance": 9,
+      "sector": "biznes",
+      "secondary_sectors": [
+        "soliq",
+        "davlat"
+      ],
+      "tags": [
+        "biznes",
+        "soliq",
+        "davlat",
+        "bozornazorati",
+        "mahsulotxavfsizligi",
+        "tadbirkorlar",
+        "jarima"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8673283",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8673283",
+      "telegraph_en_url": "https://telegra.ph/ORQ-1208-New-Law-on-Market-Surveillance-Adopted-12-22",
+      "telegraph_ru_url": "https://telegra.ph/ORQ-1208-Prinyat-novyj-Zakon-o-rynochnom-nadzore-12-22",
+      "telegram_message_id": 3,
+      "telegram_url": "https://t.me/lextahlil/3",
+      "published_at": "2026-12-22T18:55:45+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Bozor nazorati toʻgʻrisida yangi qonun qabul qilindi",
+        "one_liner": "Mahsulotlar xavfsizligini taʼminlash, bozor nazorati organlari vakolatlari va tadbirkorlarning huquq-majburiyatlari belgilandi.",
+        "change_type": "new",
+        "what_changed": [
+          "Bozor nazorati organlarining vakolatlari va faoliyat yuritish shartlari tasdiqlandi.",
+          "Mahsulotlarning nazorat xaridlari, ekspertizadan oʻtkazish va nomuvofiqlik sabablarini oʻrganish tartibi joriy etildi.",
+          "Nomuvofiq mahsulotlar uchun taqiqlovchi choralar va yuridik shaxslar uchun moliyaviy sanksiyalar (jarimalar) belgilandi."
+        ],
+        "who_affected": "Tadbirkorlar, iqtisodiy operatorlar, ishlab chiqaruvchilar, import qiluvchilar va bozor nazorati organlari.",
+        "effective_date": "Rasmiy eʼlon qilingan kundan eʼtiboran oʻn ikki oy oʻtgach kuchga kiradi (20.12.2027 y.).",
+        "key_numbers": [
+          "10 ish kuni",
+          "100 dan 600 gacha bazaviy hisoblash miqdori"
+        ],
+        "action_required": "Tadbirkorlar oʻz mahsulotlarining texnik reglamentlar va xavfsizlik talablariga muvofiqligini taʼminlashi shart."
+      },
+      "en": {
+        "headline": "New Law on Market Surveillance Adopted",
+        "one_liner": "Establishes product safety rules, market surveillance authority powers, and business obligations.",
+        "change_type": "new",
+        "what_changed": [
+          "Powers and operating conditions of market surveillance authorities were approved.",
+          "Procedures for test purchases, expert examinations, and investigating product non-compliance were introduced.",
+          "Restrictive measures for non-compliant products and financial sanctions (fines) for legal entities were established."
+        ],
+        "who_affected": "Entrepreneurs, economic operators, manufacturers, importers, and market surveillance authorities.",
+        "effective_date": "Takes effect twelve months after official publication (20.12.2027).",
+        "key_numbers": [
+          "10 working days",
+          "100 to 600 baseline calculation amounts"
+        ],
+        "action_required": "Businesses must ensure their products comply with technical regulations and safety standards."
+      },
+      "ru": {
+        "headline": "Принят новый Закон о рыночном надзоре",
+        "one_liner": "Установлены правила безопасности продукции, полномочия органов рыночного надзора и обязанности бизнеса.",
+        "change_type": "new",
+        "what_changed": [
+          "Утверждены полномочия и условия деятельности органов рыночного надзора.",
+          "Внедрены порядок контрольных закупок, экспертизы и изучения причин несоответствия продукции.",
+          "Установлены ограничительные меры для несоответствующей продукции и финансовые санкции (штрафы) для юридических лиц."
+        ],
+        "who_affected": "Предприниматели, экономические операторы, производители, импортеры и органы рыночного надзора.",
+        "effective_date": "Вступает в силу по истечении двенадцати месяцев со дня официального опубликования (20.12.2027 г.).",
+        "key_numbers": [
+          "10 рабочих дней",
+          "от 100 до 600 базовых расчетных величин"
+        ],
+        "action_required": "Предпринимателям необходимо обеспечить соответствие своей продукции техническим регламентам и требованиям безопасности."
+      }
+    },
+    {
+      "doc_id": "-8673278",
+      "doc_number": "O‘RQ-1207",
+      "doc_type": "Oʻzbekiston Respublikasining Qonuni",
+      "title": "Mahsulotlarning umumiy xavfsizligi toʻgʻrisida",
+      "adopted_date": "18.12.2026",
+      "effective_date": "20.12.2027",
+      "importance": 9,
+      "sector": "biznes",
+      "secondary_sectors": [
+        "davlat",
+        "soliq"
+      ],
+      "tags": [
+        "biznes",
+        "davlat",
+        "soliq",
+        "mahsulotxavfsizligi",
+        "texnikreglament",
+        "ishlabchiqaruvchi",
+        "import",
+        "istemolchihuquqlari"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8673278",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8673278",
+      "telegraph_en_url": "https://telegra.ph/ORQ-1207-New-Law-on-General-Product-Safety-Adopted-12-22",
+      "telegraph_ru_url": "https://telegra.ph/ORQ-1207-Prinyat-novyj-Zakon-ob-obshchej-bezopasnosti-produkcii-12-22",
+      "telegram_message_id": 2,
+      "telegram_url": "https://t.me/lextahlil/2",
+      "published_at": "2026-12-22T18:55:28+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Mahsulotlarning umumiy xavfsizligi toʻgʻrisidagi yangi qonun qabul qilindi",
+        "one_liner": "Bozorga chiqariladigan mahsulotlarning umumiy xavfsizligi, ishlab chiqaruvchilar, import qiluvchilar va distribyutorlarning majburiyatlari belgilandi.",
+        "change_type": "new",
+        "what_changed": [
+          "Bozorga faqat xavfsiz mahsulotlarni kiritish hamda iste'molchilarga aniq ma'lumot berish majburiyati joriy etildi.",
+          "Ishlab chiqaruvchi, import qiluvchi va distribyutorlarning huquq va majburiyatlari aniq belgilab qo'yildi.",
+          "Xavfli mahsulotlar haqida tezkor o'zaro xabar berish tizimi yaratilishi ko'zda tutildi."
+        ],
+        "who_affected": "Tadbirkorlar, ishlab chiqaruvchilar, import qiluvchilar, distribyutorlar, elektron tijorat operatorlari va iste'molchilar",
+        "effective_date": "Rasmiy e'lon qilingan kundan e'tiboran o'n ikki oy o'tgach kuchga kiradi",
+        "key_numbers": [
+          "10 yil",
+          "5 yil",
+          "12 oy"
+        ],
+        "action_required": "Tadbirkorlar va ishlab chiqaruvchilar o'z faoliyatini va mahsulotlarini yangi xavfsizlik talablariga muvofiqlashtirishi shart."
+      },
+      "en": {
+        "headline": "New Law on General Product Safety Adopted",
+        "one_liner": "General safety requirements for products on the market and obligations for manufacturers, importers, and distributors have been established.",
+        "change_type": "new",
+        "what_changed": [
+          "Introduced the obligation to place only safe products on the market and provide accurate information to consumers.",
+          "Clearly defined the rights and duties of manufacturers, importers, and distributors.",
+          "Established a rapid information exchange system regarding dangerous products."
+        ],
+        "who_affected": "Entrepreneurs, manufacturers, importers, distributors, e-commerce operators, and consumers",
+        "effective_date": "Enters into force twelve months after its official publication",
+        "key_numbers": [
+          "10 years",
+          "5 years",
+          "12 months"
+        ],
+        "action_required": "Businesses and manufacturers must align their operations and products with the new safety requirements."
+      },
+      "ru": {
+        "headline": "Принят новый Закон об общей безопасности продукции",
+        "one_liner": "Установлены общие требования безопасности к продукции на рынке и обязанности производителей, импортеров и дистрибьюторов.",
+        "change_type": "new",
+        "what_changed": [
+          "Введена обязанность выпускать на рынок только безопасную продукцию и предоставлять потребителям достоверную информацию.",
+          "Четко определены права и обязанности производителей, импортеров и дистрибьюторов.",
+          "Предусмотрено создание системы быстрого обмена информацией о небезопасной продукции."
+        ],
+        "who_affected": "Предприниматели, производители, импортеры, дистрибьюторы, операторы электронной коммерции и потребители",
+        "effective_date": "Вступает в силу по истечении двенадцати месяцев со дня официального опубликования",
+        "key_numbers": [
+          "10 лет",
+          "5 лет",
+          "12 месяцев"
+        ],
+        "action_required": "Предприниматели и производители должны привести свою деятельность и продукцию в соответствие с новыми требованиями безопасности."
+      }
+    },
     {
       "doc_id": "-8673610",
       "doc_number": "PF-272",
@@ -234,132 +408,6 @@
           "Запуск Единого реестра: 1 июля 2027 года"
         ],
         "action_required": "Субъектам рынка необходимо подготовиться к соблюдению новых требований оборота, использованию Единого реестра и комплаенс-контроля."
-      }
-    },
-    {
-      "doc_id": "-8673283",
-      "doc_number": "O‘RQ-1208",
-      "doc_type": "Oʻzbekiston Respublikasining Qonuni",
-      "title": "Bozor nazorati toʻgʻrisida",
-      "adopted_date": "",
-      "effective_date": "20.12.2027",
-      "importance": 5,
-      "sector": "biznes",
-      "secondary_sectors": [],
-      "tags": [
-        "biznes",
-        "lexuz",
-        "qonunchilik"
-      ],
-      "url_uz": "https://lex.uz/uz/docs/-8673283",
-      "url_ru": "",
-      "url_en": "",
-      "url_uz_cyrl": "",
-      "pdf_url": "https://lex.uz/uz/pdfs/-8673283",
-      "telegraph_en_url": "https://telegra.ph/ORQ-1208-Bozor-nazorati-toʻgʻrisida-12-22",
-      "telegraph_ru_url": "https://telegra.ph/ORQ-1208-Bozor-nazorati-toʻgʻrisida-12-22-2",
-      "telegram_message_id": 3,
-      "telegram_url": "https://t.me/lextahlil/3",
-      "published_at": "2026-12-22T17:19:06+00:00",
-      "is_fallback": true,
-      "uz": {
-        "headline": "Bozor nazorati toʻgʻrisida",
-        "one_liner": "Oʻzbekiston Respublikasining Qonuni №O‘RQ-1208. Qabul qilingan sana 18.12.2026. Kuchga kirish sanasi 20.12.2027",
-        "change_type": "info",
-        "what_changed": [
-          "Oʻzbekiston Respublikasining Qonuni №O‘RQ-1208. Qabul qilingan sana 18.12.2026. Kuchga kirish sanasi 20.12.2027"
-        ],
-        "who_affected": "Hujjat doirasidagi shaxslar va tashkilotlar",
-        "effective_date": "20.12.2027",
-        "key_numbers": [],
-        "action_required": ""
-      },
-      "en": {
-        "headline": "Bozor nazorati toʻgʻrisida",
-        "one_liner": "Oʻzbekiston Respublikasining Qonuni №O‘RQ-1208. Qabul qilingan sana 18.12.2026. Kuchga kirish sanasi 20.12.2027",
-        "change_type": "info",
-        "what_changed": [
-          "Official document published on lex.uz. Open the official link below for full details."
-        ],
-        "who_affected": "Entities and citizens covered by the act",
-        "effective_date": "20.12.2027",
-        "key_numbers": [],
-        "action_required": ""
-      },
-      "ru": {
-        "headline": "Bozor nazorati toʻgʻrisida",
-        "one_liner": "Oʻzbekiston Respublikasining Qonuni №O‘RQ-1208. Qabul qilingan sana 18.12.2026. Kuchga kirish sanasi 20.12.2027",
-        "change_type": "info",
-        "what_changed": [
-          "Официальный документ опубликован на lex.uz. Откройте ссылку ниже для подробностей."
-        ],
-        "who_affected": "Лица и организации, на которых распространяется акт",
-        "effective_date": "20.12.2027",
-        "key_numbers": [],
-        "action_required": ""
-      }
-    },
-    {
-      "doc_id": "-8673278",
-      "doc_number": "O‘RQ-1207",
-      "doc_type": "Oʻzbekiston Respublikasining Qonuni",
-      "title": "Mahsulotlarning umumiy xavfsizligi toʻgʻrisida",
-      "adopted_date": "",
-      "effective_date": "20.12.2027",
-      "importance": 5,
-      "sector": "biznes",
-      "secondary_sectors": [],
-      "tags": [
-        "biznes",
-        "lexuz",
-        "qonunchilik"
-      ],
-      "url_uz": "https://lex.uz/uz/docs/-8673278",
-      "url_ru": "",
-      "url_en": "",
-      "url_uz_cyrl": "",
-      "pdf_url": "https://lex.uz/uz/pdfs/-8673278",
-      "telegraph_en_url": "https://telegra.ph/ORQ-1207-Mahsulotlarning-umumiy-xavfsizligi-toʻgʻrisida-12-22",
-      "telegraph_ru_url": "https://telegra.ph/ORQ-1207-Mahsulotlarning-umumiy-xavfsizligi-toʻgʻrisida-12-22-2",
-      "telegram_message_id": 2,
-      "telegram_url": "https://t.me/lextahlil/2",
-      "published_at": "2026-12-22T17:18:56+00:00",
-      "is_fallback": true,
-      "uz": {
-        "headline": "Mahsulotlarning umumiy xavfsizligi toʻgʻrisida",
-        "one_liner": "Oʻzbekiston Respublikasining Qonuni №O‘RQ-1207. Qabul qilingan sana 18.12.2026. Kuchga kirish sanasi 20.12.2027",
-        "change_type": "info",
-        "what_changed": [
-          "Oʻzbekiston Respublikasining Qonuni №O‘RQ-1207. Qabul qilingan sana 18.12.2026. Kuchga kirish sanasi 20.12.2027"
-        ],
-        "who_affected": "Hujjat doirasidagi shaxslar va tashkilotlar",
-        "effective_date": "20.12.2027",
-        "key_numbers": [],
-        "action_required": ""
-      },
-      "en": {
-        "headline": "Mahsulotlarning umumiy xavfsizligi toʻgʻrisida",
-        "one_liner": "Oʻzbekiston Respublikasining Qonuni №O‘RQ-1207. Qabul qilingan sana 18.12.2026. Kuchga kirish sanasi 20.12.2027",
-        "change_type": "info",
-        "what_changed": [
-          "Official document published on lex.uz. Open the official link below for full details."
-        ],
-        "who_affected": "Entities and citizens covered by the act",
-        "effective_date": "20.12.2027",
-        "key_numbers": [],
-        "action_required": ""
-      },
-      "ru": {
-        "headline": "Mahsulotlarning umumiy xavfsizligi toʻgʻrisida",
-        "one_liner": "Oʻzbekiston Respublikasining Qonuni №O‘RQ-1207. Qabul qilingan sana 18.12.2026. Kuchga kirish sanasi 20.12.2027",
-        "change_type": "info",
-        "what_changed": [
-          "Официальный документ опубликован на lex.uz. Откройте ссылку ниже для подробностей."
-        ],
-        "who_affected": "Лица и организации, на которых распространяется акт",
-        "effective_date": "20.12.2027",
-        "key_numbers": [],
-        "action_required": ""
       }
     }
   ]
