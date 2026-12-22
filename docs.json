@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-22T21:12:22+00:00",
+  "generated_at": "2026-12-22T21:14:49+00:00",
   "channel": "@lextahlil",
   "channel_url": "https://t.me/lextahlil",
-  "total_documents": 11,
+  "total_documents": 20,
   "sectors": [
     {
       "code": "it",
@@ -18,7 +18,7 @@
       "uz": "Soliq va moliya",
       "en": "Tax & Finance",
       "ru": "Налоги и финансы",
-      "count": 6
+      "count": 7
     },
     {
       "code": "biznes",
@@ -26,7 +26,7 @@
       "uz": "Biznes va tadbirkorlik",
       "en": "Business & Entrepreneurship",
       "ru": "Бизнес и предпринимательство",
-      "count": 9
+      "count": 15
     },
     {
       "code": "bank",
@@ -34,7 +34,7 @@
       "uz": "Bank va kredit",
       "en": "Banking & Credit",
       "ru": "Банки и кредиты",
-      "count": 1
+      "count": 2
     },
     {
       "code": "talim",
@@ -42,7 +42,7 @@
       "uz": "Taʼlim va fan",
       "en": "Education & Science",
       "ru": "Образование и наука",
-      "count": 2
+      "count": 5
     },
     {
       "code": "tibbiyot",
@@ -50,7 +50,7 @@
       "uz": "Sogʻliqni saqlash",
       "en": "Healthcare",
       "ru": "Здравоохранение",
-      "count": 1
+      "count": 2
     },
     {
       "code": "avto",
@@ -74,7 +74,7 @@
       "uz": "Mehnat va bandlik",
       "en": "Labor & Employment",
       "ru": "Труд и занятость",
-      "count": 1
+      "count": 2
     },
     {
       "code": "ijtimoiy",
@@ -82,7 +82,7 @@
       "uz": "Ijtimoiy himoya",
       "en": "Social Protection",
       "ru": "Социальная защита",
-      "count": 2
+      "count": 4
     },
     {
       "code": "energetika",
@@ -90,7 +90,7 @@
       "uz": "Energetika va kommunal",
       "en": "Energy & Utilities",
       "ru": "Энергетика и ЖКХ",
-      "count": 0
+      "count": 3
     },
     {
       "code": "ekologiya",
@@ -98,7 +98,7 @@
       "uz": "Ekologiya",
       "en": "Ecology & Environment",
       "ru": "Экология и природа",
-      "count": 0
+      "count": 1
     },
     {
       "code": "qishloq",
@@ -106,7 +106,7 @@
       "uz": "Qishloq xoʻjaligi",
       "en": "Agriculture",
       "ru": "Сельское хозяйство",
-      "count": 0
+      "count": 1
     },
     {
       "code": "turizm",
@@ -114,7 +114,7 @@
       "uz": "Turizm va madaniyat",
       "en": "Tourism & Culture",
       "ru": "Туризм и культура",
-      "count": 0
+      "count": 1
     },
     {
       "code": "sport",
@@ -122,7 +122,7 @@
       "uz": "Sport va yoshlar",
       "en": "Sport & Youth",
       "ru": "Спорт и молодёжь",
-      "count": 0
+      "count": 1
     },
     {
       "code": "sud",
@@ -146,10 +146,817 @@
       "uz": "Davlat boshqaruvi",
       "en": "Governance & Law",
       "ru": "Госуправление и право",
-      "count": 3
+      "count": 5
     }
   ],
   "documents": [
+    {
+      "doc_id": "-8672953",
+      "doc_number": "PQ-429",
+      "doc_type": "Oʻzbekiston Respublikasi Prezidentining qarori",
+      "title": "Fargʻona viloyatida “Oʻzbekiston-Turkiya” maxsus sanoat zonasini tashkil etish chora-tadbirlari toʻgʻrisida",
+      "adopted_date": "18.12.2026",
+      "effective_date": "18.12.2026",
+      "importance": 8,
+      "sector": "biznes",
+      "secondary_sectors": [
+        "energetika"
+      ],
+      "tags": [
+        "biznes",
+        "energetika",
+        "maxsussanoatzonasi",
+        "fargona",
+        "quva",
+        "turkiya",
+        "investitsiya"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8672953",
+      "url_ru": "https://lex.uz/ru/docs/8674402",
+      "url_en": "https://lex.uz/en/docs/8674441",
+      "url_uz_cyrl": "https://lex.uz/docs/8672953",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8672953",
+      "telegraph_en_url": "https://telegra.ph/PQ-429-Establishment-of-the-Uzbekistan-Turkey-Special-Industrial-Zone-in-Fergana-Region-12-22",
+      "telegraph_ru_url": "https://telegra.ph/PQ-429-Sozdanie-uzbeksko-tureckoj-specialnoj-industrialnoj-zony-v-Ferganskoj-oblasti-12-22",
+      "telegram_message_id": 26,
+      "telegram_url": "https://t.me/lextahlil/26",
+      "published_at": "2026-12-22T21:14:46+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Fargʻona viloyatida “Oʻzbekiston-Turkiya” maxsus sanoat zonasi tashkil etildi",
+        "one_liner": "Fargʻona viloyati Quva tumanida 25,6 gektar yerda Turkiya kompaniyalari ishtirokida maxsus sanoat zonasi tashkil etilib, 350 mln dollar investitsiya kiritiladi.",
+        "change_type": "new",
+        "what_changed": [
+          "Quva tumani “Turk” MFY hududida 25,6 gektar yerda “Oʻzbekiston — Turkiya” maxsus sanoat zonasi tashkil etildi.",
+          "Turkiyaning “Neyal Nolding” va “Nov Yönetim Danışmanlık” kompaniyalari tomonidan 2028-yil yakuniga qadar 350,0 million AQSH dollari miqdorida toʻgʻridan-toʻgʻri xorijiy investitsiyalar jalb qilinadi.",
+          "Sanoat zonasini boshqarish uchun “Turan Turk Fergana” MCHJ xoriy kompaniyasi tuzildi va binolarni koʻp qavatli (3-4 qavatli) qilib qurish, tabiiy gaz oʻrniga muqobil energiya manbalaridan foydalanish belgilaнди."
+        ],
+        "who_affected": "Fargʻona viloyati tadbirkorlari, xorijiy investorlar va Quva tumani aholisi",
+        "effective_date": "2026-yil 18-dekabrdan kuchga kirdi",
+        "key_numbers": [
+          "25,6 gektar",
+          "350,0 million AQSH dollari",
+          "2 mingta ish oʻrni",
+          "2028-yil"
+        ],
+        "action_required": "Hukumat komissiyasi bir oy muddatda Boshqaruv kompaniyasi bilan investitsiya bitimini imzolashi lozim."
+      },
+      "en": {
+        "headline": "Establishment of the Uzbekistan-Turkey Special Industrial Zone in Fergana Region",
+        "one_liner": "A new special industrial zone covering 25.6 hectares is established in Quva district, Fergana region, with Turkish investors injecting $350 million.",
+        "change_type": "new",
+        "what_changed": [
+          "The 'Uzbekistan-Turkey' special industrial zone was established on 25.6 hectares of vacant land in the 'Turk' MFY, Quva district, Fergana region.",
+          "Turkish companies 'Neyal Holding' and 'Nov Yönetim Danışmanlık' will attract $350.0 million in direct foreign investments by the end of 2028.",
+          "A management company 'Turan Turk Fergana' LLC was created; buildings will be constructed in 3-4 stories, prioritizing alternative energy sources instead of natural gas."
+        ],
+        "who_affected": "Entrepreneurs in Fergana region, foreign investors, and residents of Quva district",
+        "effective_date": "Entered into force on December 18, 2026",
+        "key_numbers": [
+          "25.6 hectares",
+          "$350.0 million",
+          "2,000 jobs",
+          "2028"
+        ],
+        "action_required": "The Government Commission must sign an investment agreement with the Management Company within one month."
+      },
+      "ru": {
+        "headline": "Создание узбекско-турецкой специальной индустриальной зоны в Ферганской области",
+        "one_liner": "В Кувинском районе Ферганской области на 25,6 га создана специальная индустриальная зона с участием турецких инвесторов и привлечением $350 млн.",
+        "change_type": "new",
+        "what_changed": [
+          "Создана специальная индустриальная зона «Узбекистан — Турция» на площади 25,6 га в махалле «Турк» Кувинского района.",
+          "Турецкие компании «Neyal Holding» и «Nov Yönetim Danışmanlık» привлекут прямые иностранные инвестиции в размере 350,0 млн долларов США до конца 2028 года.",
+          "Создана управляющая компания ООО «Turan Turk Fergana», предусмотрено строительство многоэтажных (3-4 этажа) производственных зданий и использование альтернативных источников энергии вместо природного газа."
+        ],
+        "who_affected": "Предприниматели Ферганской области, иностранные инвесторы и жители Кувинского района",
+        "effective_date": "Вступило в силу 18 декабря 2026 года",
+        "key_numbers": [
+          "25,6 гектара",
+          "350,0 млн долларов США",
+          "2 тысячи рабочих мест",
+          "2028 год"
+        ],
+        "action_required": "Правительственной комиссии в месячный срок необходимо подписать инвестиционное соглашение с управляющей компанией."
+      }
+    },
+    {
+      "doc_id": "-8644613",
+      "doc_number": "653",
+      "doc_type": "Oʻzbekiston Respublikasi Vazirlar Mahkamasining qarori",
+      "title": "Davlat xaridlarida manfaatlar toʻqnashuvi, affillanganlik, raqobatga qarshi kelishuvlarni aniqlash va bartaraf etish chora-tadbirlari toʻgʻrisida",
+      "adopted_date": "01.12.2026",
+      "effective_date": "02.12.2026",
+      "importance": 9,
+      "sector": "biznes",
+      "secondary_sectors": [
+        "davlat",
+        "soliq"
+      ],
+      "tags": [
+        "biznes",
+        "davlat",
+        "soliq",
+        "davlatxaridlari",
+        "manfaatlartoqnashuvi",
+        "affillanganlik",
+        "raqobat"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8644613",
+      "url_ru": "https://lex.uz/ru/docs/8655118",
+      "url_en": "https://lex.uz/en/docs/8655129",
+      "url_uz_cyrl": "https://lex.uz/docs/8644613",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8644613",
+      "telegraph_en_url": "https://telegra.ph/653-New-procedures-approved-to-prevent-conflicts-of-interest-and-anticompetitive-agreements-in-public-procurement-12-22",
+      "telegraph_ru_url": "https://telegra.ph/653-Utverzhden-poryadok-predotvrashcheniya-konflikta-interesov-i-ogranicheniya-konkurencii-v-goszakupkah-12-22",
+      "telegram_message_id": 25,
+      "telegram_url": "https://t.me/lextahlil/25",
+      "published_at": "2026-12-22T21:14:39+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Davlat xaridlarida manfaatlar to'qnashuvi va raqobatni cheklashga qarshi tartib tasdiqlandi",
+        "one_liner": "Davlat xaridlarida manfaatlar to'qnashuvi, affillanganlik va raqobatga qarshi kelishuvlarni aniqlash hamda oldini olish tartibi belgilandi.",
+        "change_type": "new",
+        "what_changed": [
+          "Davlat xaridlarida manfaatlar to'qnashuvi va affillanganlik holatlarini aniqlash hamda oldini olish tartibi to'g'risidagi nizom tasdiqlandi.",
+          "Davlat xaridlarida raqobatni cheklashga olib keladigan harakatlar va raqobatga qarshi kelishuvlarni aniqlash hamda oldini olish tartibi belgilandi.",
+          "Maxsus axborot portali va elektron tizimlarda xavf indikatorlari asosida avtomatik tekshirish va sun'iy intellekt modullarini joriy etish nazarda tutildi."
+        ],
+        "who_affected": "Davlat buyurtmachilari, xarid qilish tartib-taomillari ishtirokchilari, operatorlar, ekspertlar va davlat xaridlariga jalb etilgan boshqa shaxslar.",
+        "effective_date": "2026-yil 2-dekabrdan kuchga kiradi.",
+        "key_numbers": [
+          "653-son",
+          "3 oy",
+          "2 oy"
+        ],
+        "action_required": "Davlat buyurtmachilari va ishtirokchilar o'z faoliyatini yangi nizom talablari, xavf indikatorlari hamda axborot tizimlarining avtomatik cheklovlariga muvofiqlashtirishi lozim."
+      },
+      "en": {
+        "headline": "New procedures approved to prevent conflicts of interest and anticompetitive agreements in public procurement",
+        "one_liner": "Procedures for identifying and preventing conflicts of interest, affiliation, and anticompetitive agreements in public procurement have been established.",
+        "change_type": "new",
+        "what_changed": [
+          "Approved the regulation on the procedure for identifying and preventing conflicts of interest and affiliation in public procurement.",
+          "Approved the regulation on identifying and preventing actions restricting competition and anticompetitive agreements in public procurement.",
+          "Provided for automated checks based on risk indicators and the introduction of artificial intelligence modules in electronic procurement systems."
+        ],
+        "who_affected": "State procurers, procurement participants, operators, experts, and other entities involved in public procurement.",
+        "effective_date": "Takes effect on December 2, 2026.",
+        "key_numbers": [
+          "653",
+          "3 months",
+          "2 months"
+        ],
+        "action_required": "State procurers and participants must align their activities with the requirements of the new regulations, risk indicators, and automated electronic system restrictions."
+      },
+      "ru": {
+        "headline": "Утвержден порядок предотвращения конфликта интересов и ограничения конкуренции в госзакупках",
+        "one_liner": "Установлен порядок выявления и предотвращения конфликта интересов, аффилированности и антиконкурентных соглашений в государственных закупках.",
+        "change_type": "new",
+        "what_changed": [
+          "Утверждено положение о порядке выявления и предотвращения конфликта интересов и аффилированности в государственных закупках.",
+          "Утверждено положение о порядке выявления и предотвращения действий, ограничивающих конкуренцию, и антиконкурентных соглашений в госзакупках.",
+          "Предусмотрено внедрение автоматических проверок на основе индикаторов риска и модулей искусственного интеллекта в электронных системах госзакупок."
+        ],
+        "who_affected": "Государственные заказчики, участники процедур закупок, операторы, эксперты и другие лица, привлекаемые к госзакупкам.",
+        "effective_date": "Вступает в силу 2 декабря 2026 года.",
+        "key_numbers": [
+          "653",
+          "3 месяца",
+          "2 месяца"
+        ],
+        "action_required": "Государственным заказчикам и участникам необходимо привести свою деятельность в соответствие с требованиями новых положений, индикаторов риска и автоматических ограничений систем."
+      }
+    },
+    {
+      "doc_id": "-8633980",
+      "doc_number": "640",
+      "doc_type": "Oʻzbekiston Respublikasi Vazirlar Mahkamasining qarori",
+      "title": "Huquqbuzarlik holatlari haqida xabar qilish tartibi toʻgʻrisidagi nizomni tasdiqlash haqida",
+      "adopted_date": "25.11.2026",
+      "effective_date": "25.11.2026",
+      "importance": 9,
+      "sector": "ijtimoiy",
+      "secondary_sectors": [
+        "tibbiyot",
+        "talim"
+      ],
+      "tags": [
+        "ijtimoiy",
+        "tibbiyot",
+        "talim",
+        "huquqbuzarlik",
+        "zoravonlik",
+        "ertanikoh",
+        "homiladorlik",
+        "112"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8633980",
+      "url_ru": "https://lex.uz/ru/docs/8641496",
+      "url_en": "https://lex.uz/en/docs/8641481",
+      "url_uz_cyrl": "https://lex.uz/docs/8633980",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8633980",
+      "telegraph_en_url": "https://telegra.ph/640-New-procedure-for-reporting-offenses-and-violence-cases-approved-12-22",
+      "telegraph_ru_url": "https://telegra.ph/640-Utverzhden-novyj-poryadok-soobshcheniya-o-pravonarusheniyah-i-sluchayah-nasiliya-12-22",
+      "telegram_message_id": 24,
+      "telegram_url": "https://t.me/lextahlil/24",
+      "published_at": "2026-12-22T21:14:30+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Huquqbuzarliklar va zoʻravonlik holatlari haqida xabar berishning yangi tartibi tasdiqlandi",
+        "one_liner": "Tibbiyot va taʼlim muassasalari xotin-qizlar va voyaga yetmaganlarga nisbatan zoʻravonlik, erta nikoh hamda homiladorlik holatlari haqida ichki ishlar va ijtimoiy xizmatlarga zudlik bilan xabar berishi shart.",
+        "change_type": "new",
+        "what_changed": [
+          "Huquqbuzarliklar, tazyiq, zoʻravonlik, erta nikoh va 16 yoshgacha boʻlgan homiladorlik holatlari aniqlanganda ichki ishlar organlari va “Inson” ijtimoiy xizmatlar markazlariga xabar berish tartibi belgilandi.",
+          "Tibbiyot muassasalarida tegishli tashxislar aniqlanganda, xabarnomalarni inson omilisiz, avtomatik ravishda “112” va “E-material” tizimlari orqali yuborish mexanizmi joriy etildi.",
+          "Taʼlim, madaniyat, sport, sogʻliqni saqlash tashkilotlari hamda boshqa masʼul idoralarning huquqbuzarliklar haqida xabar berish boʻyicha majburiyatlari aniq belgilab qoʻyildi."
+        ],
+        "who_affected": "Barcha taʼlim, madaniyat, sport va sogʻliqni saqlash tashkilotlari, ichki ishlar organlari, “Inson” ijtimoiy xizmatlar markazlari hamda fuqarolar.",
+        "effective_date": "2026-yil 25-noyabrdan",
+        "key_numbers": [
+          "640-son",
+          "2026-yil 1-dekabr",
+          "16 yosh"
+        ],
+        "action_required": "Masʼul muassasalar xodimlari aniqlangan huququruzarlik, zoʻravonlik yoki erta homiladorlik holatlari boʻyicha belgilangan tartibda zudlik bilan ichki ishlar organlari va “Inson” ijtimoiy xizmatlar markazlarini xabardor qilishlari shart."
+      },
+      "en": {
+        "headline": "New procedure for reporting offenses and violence cases approved",
+        "one_liner": "Medical and educational institutions are now required to immediately report cases of violence, early marriage, and pregnancy among minors to internal affairs and social services.",
+        "change_type": "new",
+        "what_changed": [
+          "Established a procedure for reporting offenses, harassment, violence, early marriage, and pregnancy under 16 to internal affairs and 'Inson' social services centers.",
+          "Introduced an automated mechanism without human factor to send notifications through the '112' and 'E-material' systems when relevant diagnoses are detected in medical facilities.",
+          "Clarified the obligations of educational, cultural, sports, healthcare organizations, and other responsible agencies regarding reporting offenses."
+        ],
+        "who_affected": "All educational, cultural, sports, and healthcare organizations, internal affairs bodies, 'Inson' social services centers, and citizens.",
+        "effective_date": "From November 25, 2026",
+        "key_numbers": [
+          "No. 640",
+          "December 1, 2026",
+          "16 years old"
+        ],
+        "action_required": "Responsible institutional staff must promptly notify internal affairs and 'Inson' centers about detected offenses, violence, or early pregnancy cases in accordance with the established procedure."
+      },
+      "ru": {
+        "headline": "Утвержден новый порядок сообщения о правонарушениях и случаях насилия",
+        "one_liner": "Медучреждения и учебные заведения обязаны незамедлительно сообщать в органы внутренних дел и соцслужбы о фактах насилия, ранних браков и беременности несовершеннолетних.",
+        "change_type": "new",
+        "what_changed": [
+          "Установлен порядок информирования органов внутренних дел и центров социальных услуг «Инсон» о правонарушениях, притеснениях, насилии, ранних браках и случаях беременности у лиц до 16 лет.",
+          "Введен механизм автоматической отправки уведомлений без участия человеческого фактора через систему «112» и «E-material» при выявлении соответствующих диагнозов в медучреждениях.",
+          "Четко определены обязанности организаций образования, культуры, спорта, здравоохранения и других ответственных ведомств по информированию о правонарушениях."
+        ],
+        "who_affected": "Все организации образования, культуры, спорта и здравоохранения, органы внутренних дел, центры социальных услуг «Инсон» и граждане.",
+        "effective_date": "С 25 ноября 2026 года",
+        "key_numbers": [
+          "№ 640",
+          "1 декабря 2026 года",
+          "16 лет"
+        ],
+        "action_required": "Сотрудники ответственных учреждений обязаны в установленном порядке незамедлительно информировать органы внутренних дел и центры «Инсон» о выявленных фактах правонарушений, насилия или ранней беременности."
+      }
+    },
+    {
+      "doc_id": "-8651843",
+      "doc_number": "PQ-412",
+      "doc_type": "Oʻzbekiston Respublikasi Prezidentining qarori",
+      "title": "Gimnastika sport turlarini yanada rivojlantirishning qoʻshimcha chora-tadbirlari toʻgʻrisida",
+      "adopted_date": "03.12.2026",
+      "effective_date": "04.12.2026",
+      "importance": 8,
+      "sector": "sport",
+      "secondary_sectors": [
+        "talim",
+        "biznes"
+      ],
+      "tags": [
+        "sport",
+        "talim",
+        "biznes",
+        "gimnastika",
+        "prezidentqarori",
+        "jajjigimnast",
+        "gimnastikaakademiyasi"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8651843",
+      "url_ru": "https://lex.uz/ru/docs/8651847",
+      "url_en": "https://lex.uz/en/docs/8658997",
+      "url_uz_cyrl": "https://lex.uz/docs/8651843",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8651843",
+      "telegraph_en_url": "https://telegra.ph/PQ-412-Measures-for-further-development-of-gymnastics-sports-approved-12-22",
+      "telegraph_ru_url": "https://telegra.ph/PQ-412-Prinyaty-mery-po-dalnejshemu-razvitiyu-gimnasticheskih-vidov-sporta-12-22",
+      "telegram_message_id": 23,
+      "telegram_url": "https://t.me/lextahlil/23",
+      "published_at": "2026-12-22T21:14:21+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Gimnastika sport turlarini yanada rivojlantirish chora-tadbirlari belgilandi",
+        "one_liner": "Respublikada gimnastika turlarini ommalashtirish, bolalar bogʻchalari va maktablarda maxsus loyihalar hamda Oʻzbekiston gimnastika akademiyasi tashkil etiladi.",
+        "change_type": "new",
+        "what_changed": [
+          "2027-yil 1-sentabrdan har bir tuman va shahardagi kamida 5 tadan davlat bogʻchasida “Jajji gimnast” loyihasi boshlanadi.",
+          "Oʻzbekiston gimnastika federatsiyasi huzurida yuridik shaxs boʻlmagan Oʻzbekiston gimnastika akademiyasi tashkil etildi.",
+          "Gimnastika chempionatlari gʻoliblari uchun 10 million soʻmgacha bir martalik pul mukofotlari joriy etildi."
+        ],
+        "who_affected": "Sportchilar, trenerlar, maktabgacha va umumiy oʻrta taʼlim muassasalari, sport maktablari hamda xususiy sport klublari.",
+        "effective_date": "2026-yil 4-dekabrdan (ayrim bandlar 2027 va 2028 yillardan boshlab) kuchga kiradi.",
+        "key_numbers": [
+          "10 million soʻm",
+          "5 million soʻm",
+          "3 million soʻm",
+          "132 nafar"
+        ],
+        "action_required": "Tegishli vazirliklar, idoralar va tashkilotlar dasturda belgilangan chora-tadbirlar va xatlovdan oʻtkazish ishlarini oʻz vaqtida bajarishi shart."
+      },
+      "en": {
+        "headline": "Measures for further development of gymnastics sports approved",
+        "one_liner": "Special projects in kindergartens and schools, and the Uzbekistan Gymnastics Academy are established to popularize gymnastics.",
+        "change_type": "new",
+        "what_changed": [
+          "Starting September 1, 2027, the “Jajji gimnast” project will be launched in at least 5 state kindergartens in each district and city.",
+          "The Uzbekistan Gymnastics Academy, without a legal entity status, has been established under the Uzbekistan Gymnastics Federation.",
+          "One-time cash prizes up to 10 million soums were introduced for winners of gymnastics championships."
+        ],
+        "who_affected": "Athletes, coaches, preschool and secondary educational institutions, sports schools, and private sports clubs.",
+        "effective_date": "Takes effect on December 4, 2026 (with certain provisions starting in 2027 and 2028).",
+        "key_numbers": [
+          "10 million soums",
+          "5 million soums",
+          "3 million soums",
+          "132 people"
+        ],
+        "action_required": "Relevant ministries, departments, and organizations must timely implement the measures and inventories specified in the program."
+      },
+      "ru": {
+        "headline": "Приняты меры по дальнейшему развитию гимнастических видов спорта",
+        "one_liner": "В целях популяризации гимнастики запускаются специальные проекты в детсадах и школах, а также создается Академия гимнастики Узбекистана.",
+        "change_type": "new",
+        "what_changed": [
+          "С 1 сентября 2027 года в каждом районе и городе в не менее чем 5 госадминистрациях детсадов запускается проект «Jajji gimnast».",
+          "При Федерации гимнастики Узбекистана создана Академия гимнастики Узбекистана без образования юридического лица.",
+          "Введены единовременные денежные премии до 10 млн сумов для победителей чемпионатов по гимнастике."
+        ],
+        "who_affected": "Спортсмены, тренеры, дошкольные и общеобразовательные учреждения, спортивные школы и частные спортивные клубы.",
+        "effective_date": "Вступает в силу 4 декабря 2026 года (отдельные нормы вводятся с 2027 и 2028 годов).",
+        "key_numbers": [
+          "10 млн сумов",
+          "5 млн сумов",
+          "3 млн сумов",
+          "132 человека"
+        ],
+        "action_required": "Соответствующим министерствам, ведомствам и организациям необходимо своевременно реализовать мероприятия и инвентаризацию, предусмотренные программой."
+      }
+    },
+    {
+      "doc_id": "-8669184",
+      "doc_number": "681",
+      "doc_type": "Oʻzbekiston Respublikasi Vazirlar Mahkamasining qarori",
+      "title": "Oʻzbekiston Respublikasi Hukumatining ayrim qarorlariga madaniyat va sanʼat sohasini tartibga soluvchi qonunchilik hujjatlarini oʻzaro muvofiqlashtirishga qaratilgan oʻzgartirish va qoʻshimchalar kiritish toʻgʻrisida",
+      "adopted_date": "15.12.2026",
+      "effective_date": "16.12.2026",
+      "importance": 6,
+      "sector": "talim",
+      "secondary_sectors": [
+        "turizm",
+        "mehnat"
+      ],
+      "tags": [
+        "talim",
+        "turizm",
+        "mehnat",
+        "madaniyat",
+        "sanat",
+        "konservatoriya",
+        "mualliflikhaqi",
+        "apellyatsiya"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8669184",
+      "url_ru": "https://lex.uz/ru/docs/8674010",
+      "url_en": "https://lex.uz/en/docs/8674026",
+      "url_uz_cyrl": "https://lex.uz/docs/8669184",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8669184",
+      "telegraph_en_url": "https://telegra.ph/681-Amendments-introduced-to-government-decisions-in-culture-and-arts-12-22",
+      "telegraph_ru_url": "https://telegra.ph/681-Vneseny-izmeneniya-v-resheniya-pravitelstva-v-sfere-kultury-i-iskusstva-12-22",
+      "telegram_message_id": 22,
+      "telegram_url": "https://t.me/lextahlil/22",
+      "published_at": "2026-12-22T21:14:07+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Madaniyat va sanʼat sohasidagi hukumat qarorlariga oʻzgartirishlar kiritildi",
+        "one_liner": "Madaniyat va sanʼat sohasini tartibga soluvchi qonunchilik hujjatlari oʻzaro muvofiqlashtirilib, apellyatsiya tartibi va mehnat shartlari aniqlashtirildi.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Oʻzbekiston davlat konservatoriyasi Nukus filialining rahbar va professor-oʻqituvchilari mehnatiga haq toʻlash shartlari amaldagi tartibga muvofiqlashtirildi.",
+          "Hududiy komissiyalar va ishchi guruhlari qarorlari ustidan Madaniyat vazirligining Apellyatsiya komissiyasiga shikoyat qilish tartibi joriy etildi.",
+          "Ixtisoslashtirilgan sanʼat va madaniyat maktablariga qabul imtihonlarida ishtirok eta olmaslikning uzrli sabablari hamda baholash mezonlari aniq belgilandi."
+        ],
+        "who_affected": "Madaniyat va sanʼat taʼlim muassasalari xodimlari, oʻquvchilar, sanʼatkorlar, mualliflar hamda ijodiy nomzodlar.",
+        "effective_date": "2026-yil 16-dekabrdan",
+        "key_numbers": [
+          "681-son",
+          "3 ish kuni",
+          "5 ish kuni",
+          "5 nafar"
+        ],
+        "action_required": "Manfaatdor vazirlik va idoralar oʻz normativ-huquqiy hujjatlarini bir oy muddatda ushbu qarorga muvofiqlashtirishi lozim."
+      },
+      "en": {
+        "headline": "Amendments introduced to government decisions in culture and arts",
+        "one_liner": "Legislation regulating the culture and arts sector has been harmonized, clarifying appeal procedures and employment terms.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Remuneration terms for the management and teaching staff of the Nukus branch of the Uzbekistan State Conservatory were aligned with established regulations.",
+          "An appeals procedure to the Ministry of Culture's Appeals Commission against decisions of regional commissions and working groups was established.",
+          "Valid reasons for missing entrance exams and evaluation criteria in specialized art and culture schools were clearly defined."
+        ],
+        "who_affected": "Employees of cultural and educational institutions, students, artists, authors, and creative candidates.",
+        "effective_date": "From December 16, 2026",
+        "key_numbers": [
+          "No. 681",
+          "3 working days",
+          "5 working days",
+          "5 members"
+        ],
+        "action_required": "Interested ministries and agencies must bring their regulatory legal acts in line with this decision within one month."
+      },
+      "ru": {
+        "headline": "Внесены изменения в решения правительства в сфере культуры и искусства",
+        "one_liner": "Законодательство, регулирующее сферу культуры и искусства, приведено в соответствие, уточнены порядок апелляции и условия труда.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Условия оплаты труда руководства и профессорско-преподавательского состава Нукусского филиала Государственной консерватории Узбекистана приведены в соответствие с установленным порядком.",
+          "Введен порядок обжалования решений региональных комиссий и рабочих групп в Апелляционную комиссию Министерства культуры.",
+          "Четко определены уважительные причины пропуска вступительных экзаменов и критерии оценивания в специализированных школах искусства и культуры."
+        ],
+        "who_affected": "Работники учреждений культуры и образования, учащиеся, деятели искусства, авторы и творческие кандидаты.",
+        "effective_date": "С 16 декабря 2026 года",
+        "key_numbers": [
+          "№ 681",
+          "3 рабочих дня",
+          "5 рабочих дней",
+          "5 членов"
+        ],
+        "action_required": "Заинтересованным министерствам и ведомствам необходимо в месячный срок привести свои нормативно-правовые акты в соответствие с настоящим постановлением."
+      }
+    },
+    {
+      "doc_id": "-8655043",
+      "doc_number": "PQ-413",
+      "doc_type": "Oʻzbekiston Respublikasi Prezidentining qarori",
+      "title": "Suv xoʻjaligi sohasida 2027-yildagi ustuvor vazifalarni amalga oshirish boʻyicha qoʻshimcha chora-tadbirlar toʻgʻrisida",
+      "adopted_date": "04.12.2026",
+      "effective_date": "07.12.2026",
+      "importance": 9,
+      "sector": "qishloq",
+      "secondary_sectors": [
+        "biznes",
+        "energetika"
+      ],
+      "tags": [
+        "qishloq",
+        "biznes",
+        "energetika",
+        "suvxoʻjaligi",
+        "suvtejovchitexnologiyalar",
+        "raqamlashtirish",
+        "nasosstansiyalari",
+        "betonlashtirish"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8655043",
+      "url_ru": "https://lex.uz/ru/docs/8659952",
+      "url_en": "https://lex.uz/en/docs/8659948",
+      "url_uz_cyrl": "https://lex.uz/docs/8655043",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8655043",
+      "telegraph_en_url": "https://telegra.ph/PQ-413-Priority-tasks-and-digitalization-measures-in-water-management-for-2027-defined-12-22",
+      "telegraph_ru_url": "https://telegra.ph/PQ-413-Opredeleny-prioritetnye-zadachi-i-mery-cifrovizacii-v-vodnom-hozyajstve-na-2027-god-12-22",
+      "telegram_message_id": 21,
+      "telegram_url": "https://t.me/lextahlil/21",
+      "published_at": "2026-12-22T21:14:00+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Suv xoʻjaligida 2027-yilgi ustuvor vazifalar va raqamlashtirish chora-tadbirlari belgilandi",
+        "one_liner": "2027-yil suv xoʻjaligida “Suv xoʻjaligini raqamlashtirish yili” deb eʼlon qilinib, kanallarni betonlashtirish, nasoslarni modernizatsiya qilish va suv tejovchi texnologiyalarni joriy etish koʻlami keskin oshiriladi.",
+        "change_type": "new",
+        "what_changed": [
+          "Magistral kanallarning 1 060 km qismi betonlashtiriladi, 120 ta nasos stansiyasi modernizatsiya qilinadi.",
+          "Suv tejovchi texnologiyalar joriy qilingan maydonlar hajmi 3,2 mln gektarga (jumladan, tomchilatib sugʻorish 760 ming gektarga) yetkaziladi.",
+          "2027-yil “Suv xoʻjaligini raqamlashtirish yili” deb eʼlon qilinib, “Raqamli suv xoʻjaligi” yagona axborot tizimi va Idoralararo vaziyatlar markazi tashkil etiladi."
+        ],
+        "who_affected": "Suv xoʻjaligi vazirligi, fermer xoʻjaliklari, klasterlar, qishloq xoʻjaligi yerlari egalari va suv isteʼmolchilari.",
+        "effective_date": "2026-yil 7-dekabrdan kuchga kiradi.",
+        "key_numbers": [
+          "1 060 km kanal betonlashtirilishi",
+          "3,2 mln gektar suv tejovchi texnologiyalar",
+          "1,25 trln soʻm budjet mablagʻi",
+          "200 mln AQSH dollari xalqaro moliya institutlari mablagʻlari",
+          "177 mlrd soʻm raqamlashtirish uchun"
+        ],
+        "action_required": "Fermer xoʻjaliklari va klasterlar tasdiqlangan reja-grafiklarga muvofiq kanallarni betonlashtirish va suv tejovchi texnologiyalarni joriy etish choralarini koʻrishi lozim."
+      },
+      "en": {
+        "headline": "Priority tasks and digitalization measures in water management for 2027 defined",
+        "one_liner": "The year 2027 is declared the 'Year of Water Management Digitalization', significantly expanding canal concrete-lining, pump modernization, and water-saving technologies.",
+        "change_type": "new",
+        "what_changed": [
+          "1,060 km of main canals will be concrete-lined, and 120 pump stations will be modernized.",
+          "Water-saving technology areas will reach 3.2 million hectares (including 760 thousand hectares of drip irrigation).",
+          "2027 is declared the 'Year of Water Management Digitalization', launching a unified digital information system and an Interdepartmental Situation Center."
+        ],
+        "who_affected": "Ministry of Water Resources, farms, agricultural clusters, landowners, and water consumers.",
+        "effective_date": "Takes effect on December 7, 2026.",
+        "key_numbers": [
+          "1,060 km of canals",
+          "3.2 million hectares with water-saving tech",
+          "1.25 trillion UZS state budget",
+          "200 million USD from international financial institutions",
+          "177 billion UZS for digitalization"
+        ],
+        "action_required": "Farms and clusters must take measures to concrete-lining canals and implement water-saving technologies in accordance with approved schedules."
+      },
+      "ru": {
+        "headline": "Определены приоритетные задачи и меры цифровизации в водном хозяйстве на 2027 год",
+        "one_liner": "2027 год объявлен «Годом цифровизации водного хозяйства», что предусматривает масштабное бетонирование каналов, модернизацию насосов и внедрение водосберегающих технологий.",
+        "change_type": "new",
+        "what_changed": [
+          "Будет забетонировано 1 060 км магистральных каналов и модернизировано 120 насосных станций.",
+          "Площадь с внедренными водосберегающими технологиями будет доведена до 3,2 млн га (в том числе капельное орошение до 760 тыс. га).",
+          "2027 год объявлен «Годом цифровизации водного хозяйства», создаются единая информационная система «Цифровое водное хозяйство» и Межведомственный ситуационный центр."
+        ],
+        "who_affected": "Министерство водного хозяйства, фермерские хозяйства, кластеры, землевладельцы и потребители воды.",
+        "effective_date": "Вступает в силу 7 декабря 2026 года.",
+        "key_numbers": [
+          "1 060 км каналов",
+          "3,2 млн га с водосберегающими технологиями",
+          "1,25 трлн сумов из госбюджета",
+          "200 млн долларов США от МФИ",
+          "177 млрд сумов на цифровизацию"
+        ],
+        "action_required": "Фермерским хозяйствам и кластерам необходимо принять меры по бетонированию каналов и внедрению водосберегающих технологий согласно утвержденным графикам."
+      }
+    },
+    {
+      "doc_id": "-8655970",
+      "doc_number": "670",
+      "doc_type": "Oʻzbekiston Respublikasi Vazirlar Mahkamasining qarori",
+      "title": "Umumiy foydalanishdagi yashil hududlarni rivojlantirish jamgʻarmalarini tashkil etish chora-tadbirlari toʻgʻrisida",
+      "adopted_date": "04.12.2026",
+      "effective_date": "07.12.2026",
+      "importance": 8,
+      "sector": "ekologiya",
+      "secondary_sectors": [
+        "biznes",
+        "davlat"
+      ],
+      "tags": [
+        "ekologiya",
+        "biznes",
+        "davlat",
+        "yashilhudud",
+        "jamgʻarma",
+        "ekopark",
+        "xiyobon",
+        "vazirlarmahkamasi"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8655970",
+      "url_ru": "https://lex.uz/ru/docs/8660074",
+      "url_en": "https://lex.uz/en/docs/8660085",
+      "url_uz_cyrl": "https://lex.uz/docs/8655970",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8655970",
+      "telegraph_en_url": "https://telegra.ph/670-Green-areas-development-funds-established-12-22",
+      "telegraph_ru_url": "https://telegra.ph/670-Sozdany-fondy-razvitiya-zelenyh-zon-12-22",
+      "telegram_message_id": 20,
+      "telegram_url": "https://t.me/lextahlil/20",
+      "published_at": "2026-12-22T21:13:47+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Yashil hududlarni rivojlantirish jamgʻarmalari tashkil etildi",
+        "one_liner": "Qoraqalpogʻiston Respublikasi, viloyatlar va Toshkent shahrida yuridik shaxs tashkil etmagan holda yashil hududlarni rivojlantirish jamgʻarmalari tuzildi.",
+        "change_type": "new",
+        "what_changed": [
+          "Qoraqalpogʻiston Respublikasi Vazirlar Kengashi, viloyatlar va Toshkent shahar hokimliklari huzurida yashil hududlarni rivojlantirish jamgʻarmalari tashkil etildi.",
+          "Jamgʻarma mablagʻlari davlat mulki va yer uchastkalarini sotishdan tushadigan mablagʻlarning 10 foizi hamda mahalliy budjetlar qoʻshimcha manbalarining kamida 5 foizi hisobidan shakllantirilishi belgilandi.",
+          "2027–2030-yillarda hududlarda yashil hududlarni barpo etish boʻyicha maqsadli koʻrsatkichlar tasdiqlandi."
+        ],
+        "who_affected": "Qoraqalpogʻiston Respublikasi Vazirlar Kengashi, viloyatlar va Toshkent shahri hokimliklari, investitsiya kompaniyalari, mahalliy davlat hokimiyati organlari va aholi.",
+        "effective_date": "2026-yil 7-dekabr",
+        "key_numbers": [
+          "10 foiz",
+          "5 foiz",
+          "2027–2030-yillar"
+        ],
+        "action_required": "Hokimliklar va masʼul idoralar Jamgʻarma hisobvaraqlarini ochish, manzilli dasturlarni tasdiqlash va yashil hududlarni barpo etish choralarini koʻrishi shart."
+      },
+      "en": {
+        "headline": "Green areas development funds established",
+        "one_liner": "Green area development funds without forming a legal entity have been established in the Council of Ministers of Karakalpakstan, regional hokimiyats, and Tashkent city.",
+        "change_type": "new",
+        "what_changed": [
+          "Green area development funds were established under local executive authorities.",
+          "Fund resources are formed from 10% of revenues from the sale of state property and land plots, and at least 5% of additional sources of local budgets.",
+          "Target indicators for creating green areas in regions for 2027–2030 were approved."
+        ],
+        "who_affected": "Council of Ministers of Karakalpakstan, regional and Tashkent city hokimiyats, investment companies, local authorities, and the public.",
+        "effective_date": "December 7, 2026",
+        "key_numbers": [
+          "10 percent",
+          "5 percent",
+          "2027–2030"
+        ],
+        "action_required": "Hokimiyats and responsible agencies must ensure the opening of fund accounts, approve targeted programs, and implement green area projects."
+      },
+      "ru": {
+        "headline": "Созданы фонды развития зеленых зон",
+        "one_liner": "При Совета Министров Каракалпакстана, хокимиятах областей и города Ташкента созданы фонды развития зеленых зон без образования юридического лица.",
+        "change_type": "new",
+        "what_changed": [
+          "При местных органах власти образованы фонды развития общедоступных зеленых зон.",
+          "Средства фондов формируются за счет 10% поступлений от продажи госимущества и земельных участков, а также не менее 5% дополнительных источников местных бюджетов.",
+          "Утверждены целевые показатели по созданию зеленых зон в регионах на 2027–2030 годы."
+        ],
+        "who_affected": "Совет Министров Республики Каракалпакстан, хокимияты областей и города Ташкента, инвестиционные компании, местные органы власти и население.",
+        "effective_date": "7 декабря 2026 года",
+        "key_numbers": [
+          "10 процентов",
+          "5 процентов",
+          "2027–2030 годы"
+        ],
+        "action_required": "Хокимиятам и ответственным ведомствам необходимо обеспечить открытие счетов фондов, утверждение адресных программ и создание зеленых зон."
+      }
+    },
+    {
+      "doc_id": "-8641184",
+      "doc_number": "644",
+      "doc_type": "Oʻzbekiston Respublikasi Vazirlar Mahkamasining qarori",
+      "title": "Issiqlik taʼminoti sohasida bozor mexanizmlarini bosqichma-bosqich joriy etishning qoʻshimcha chora-tadbirlari toʻgʻrisida",
+      "adopted_date": "25.11.2026",
+      "effective_date": "25.11.2026",
+      "importance": 9,
+      "sector": "energetika",
+      "secondary_sectors": [
+        "biznes"
+      ],
+      "tags": [
+        "energetika",
+        "biznes",
+        "issiqliktaʼminoti",
+        "tariflar",
+        "kommunalxizmatlar",
+        "issiqlikenergiyasi"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8641184",
+      "url_ru": "https://lex.uz/ru/docs/8641730",
+      "url_en": "https://lex.uz/en/docs/8641719",
+      "url_uz_cyrl": "https://lex.uz/docs/8641184",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8641184",
+      "telegraph_en_url": "https://telegra.ph/644-New-tariffs-for-centralized-heating-services-approved-for-the-population-12-22",
+      "telegraph_ru_url": "https://telegra.ph/644-Utverzhdeny-novye-tarify-na-uslugi-centralizovannogo-teplosnabzheniya-dlya-naseleniya-12-22",
+      "telegram_message_id": 19,
+      "telegram_url": "https://t.me/lextahlil/19",
+      "published_at": "2026-12-22T21:13:39+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Aholiga markazlashgan issiqlik taʼminoti xizmatlari uchun yangi tariflar tasdiqlandi",
+        "one_liner": "Oʻzbekistonda 2026-yil 10-dekabrdan boshlab aholiga koʻrsatiladigan markazlashgan issiqlik taʼminoti xizmatlari uchun yangi tariflar joriy etiladi va kelgusida har yili indeksatsiya qilinishi belgilandi.",
+        "change_type": "amendment",
+        "what_changed": [
+          "2026-yil 10-dekabrdan boshlab hududlar kesimida aholiga koʻrsatiladigan markazlashgan issiqlik taʼminoti va issiq suv xizmatlarining yangi tariflari tasdiqlandi.",
+          "2028-yil 1-yanvardan boshlab issiqlik taʼminoti tariflari har yili 1-maydan bir marotaba yillik inflyatsiya darajasidan kelib chiqqan holda 10 foizdan yuqori boʻlmagan miqdorda indeksatsiya qilib borilishi belgilandi.",
+          "Idoralararo tarif komissiyasiga yuridik isteʼmolchilar uchun ham 2026-yil 10-dekabrdan boshlab yangi tariflarni tasdiqlash vazifasi yuklandi."
+        ],
+        "who_affected": "Respublika boʻylab markazlashgan issiqlik taʼminoti va issiq suvdan foydalanuvchi barcha aholi isteʼmolchilari hamda yuridik shaxslar.",
+        "effective_date": "2026-yil 10-dekabrdan (ayrim tashkiliy choralar koʻrsatilgan muddatlarda)",
+        "key_numbers": [
+          "2026-yil 10-dekabr",
+          "2028-yil 1-yanvar",
+          "10 foiz"
+        ],
+        "action_required": "Aholi isteʼmolchilari tasdiqlangan yangi tariflar asosida markazlashgan issiqlik taʼminoti va issiq suv xizmatlari uchun oʻz vaqtida toʻlovlarni amalga oshirishi shart."
+      },
+      "en": {
+        "headline": "New tariffs for centralized heating services approved for the population",
+        "one_liner": "New tariffs for centralized heating and hot water services for the population will be introduced in Uzbekistan starting December 10, 2026, with annual indexation planned for the future.",
+        "change_type": "amendment",
+        "what_changed": [
+          "New tariffs for centralized heating and hot water services provided to the population by region have been approved, effective from December 10, 2026.",
+          "Starting January 1, 2028, heating tariffs will be indexed annually once a year starting from May 1 based on the annual inflation rate, not exceeding 10 percent.",
+          "The Interdepartmental Tariff Commission was tasked with approving new tariffs for legal entities starting from December 10, 2026."
+        ],
+        "who_affected": "All residential consumers and legal entities using centralized heating and hot water services across the country.",
+        "effective_date": "December 10, 2026 (with certain organizational measures having their own deadlines)",
+        "key_numbers": [
+          "December 10, 2026",
+          "January 1, 2028",
+          "10 percent"
+        ],
+        "action_required": "Residential consumers must make timely payments for centralized heating and hot water services based on the newly approved tariffs."
+      },
+      "ru": {
+        "headline": "Утверждены новые тарифы на услуги централизованного теплоснабжения для населения",
+        "one_liner": "В Узбекистане с 10 декабря 2026 года вводятся новые тарифы на услуги централизованного теплоснабжения и горячей воды для населения с последующей ежегодной индексацией.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Утверждены новые тарифы на услуги централизованного теплоснабжения и горячей воды для населения в разрез регионов, вводимые в действие с 10 декабря 2026 года.",
+          "С 1 января 2028 года тарифы на теплоснабжение будут индексироваться ежегодно один раз в год с 1 мая исходя из уровня годовой инфляции в размере не более 10 процентов.",
+          "Межведомственной тарифной комиссии поручено утвердить новые тарифы для юридических потребителей с 10 декабря 2026 года."
+        ],
+        "who_affected": "Все бытовые потребители и юридические лица, пользующиеся услугами централизованного отопления и горячего водоснабжения по всей республике.",
+        "effective_date": "С 10 декабря 2026 года (организационные меры имеют собственные сроки)",
+        "key_numbers": [
+          "10 декабря 2026 года",
+          "1 января 2028 года",
+          "10 процентов"
+        ],
+        "action_required": "Бытовым потребителям необходимо своевременно производить оплату за услуги централизованного теплоснабжения и горячей воды на основе вновь утвержденных тарифов."
+      }
+    },
+    {
+      "doc_id": "-8671307",
+      "doc_number": "PQ-427",
+      "doc_type": "Oʻzbekiston Respublikasi Prezidentining qarori",
+      "title": "Yangi yil bayrami munosabati bilan ijtimoiy himoyaga muhtoj bolalarni qoʻshimcha qoʻllab-quvvatlash toʻgʻrisida",
+      "adopted_date": "17.12.2026",
+      "effective_date": "18.12.2026",
+      "importance": 8,
+      "sector": "ijtimoiy",
+      "secondary_sectors": [
+        "bank"
+      ],
+      "tags": [
+        "ijtimoiy",
+        "bank",
+        "yangiyil",
+        "bolalar",
+        "ijtimoiyyordam",
+        "pulmukofoti",
+        "depozit"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8671307",
+      "url_ru": "https://lex.uz/ru/docs/8671316",
+      "url_en": "https://lex.uz/en/docs/8671340",
+      "url_uz_cyrl": "https://lex.uz/docs/8671307",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8671307",
+      "telegraph_en_url": "https://telegra.ph/PQ-427-Children-in-need-of-social-protection-to-receive-500-for-New-Year-12-22",
+      "telegraph_ru_url": "https://telegra.ph/PQ-427-Deti-nuzhdayushchiesya-v-soczashchite-poluchat-po-500-k-Novomu-godu-12-22",
+      "telegram_message_id": 18,
+      "telegram_url": "https://t.me/lextahlil/18",
+      "published_at": "2026-12-22T21:13:29+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Ijtimoiy himoyaga muhtoj bolalarga Yangi yil uchun 500 dollar beriladi",
+        "one_liner": "Ayrim toifadagi ijtimoiy himoyaga muhtoj bolalarning nomiga 500 AQSH dollari miqdorida bir martalik pul mukofoti omonatga qo'yiladi.",
+        "change_type": "new",
+        "what_changed": [
+          "Yetim bolalar, ota-ona qaramog'idan mahrum bo'lganlar, oilaviy bolalar uylari tarbiyalanuvchilari, halok bo'lgan xodimlarning farzandlari va onkologik shifoxonadagilarga 500 AQSH dollari miqdorida bir martalik pul mukofoti beriladi.",
+          "Pul mukofoti \"Aloqabank\"da bolalar nomiga ochilgan muddatli depozit hisobvaraqlariga omonatga qo'yiladi.",
+          "Jamg'arilgan mablag'lar bolalar 18 yoshga to'lgandan so'ng ijtimoiy kartaga o'tkazib beriladi (onkologik shifoxonadagilar bundan mustasno)."
+        ],
+        "who_affected": "Yetim bolalar, ota-ona qaramog'idan mahrum bo'lgan bolalar, oilaviy bolalar uylari tarbiyalanuvchilari, xizmat burchini bajarish chog'ida halok bo'lgan xodimlarning farzandlari va bolalar onkologik shifoxonasida davolanayotgan bolalar.",
+        "effective_date": "2026-yil 18-dekabrdan kuchga kiradi.",
+        "key_numbers": [
+          "500 AQSH dollari",
+          "18 yosh",
+          "PQ-427"
+        ],
+        "action_required": "Ijtimoiy himoya milliy agentligi bir hafta muddatda bolalarning dastlabki ro'yxatini shakllantirib, moliyaviy agentga taqdim etishi va mablag'larni omonatga qo'yishi shart."
+      },
+      "en": {
+        "headline": "Children in need of social protection to receive $500 for New Year",
+        "one_liner": "A one-time cash award of 500 US dollars will be deposited into time deposit accounts opened in the name of certain categories of children in need of social protection.",
+        "change_type": "new",
+        "what_changed": [
+          "Orphans, children deprived of parental care, pupils of family orphanages, children of fallen officers, and children in the pediatric oncological hospital will receive a one-time cash award of 500 US dollars.",
+          "The cash award is placed as a deposit in time deposit accounts opened in the name of the children at 'Aloqabank'.",
+          "The accumulated funds will be transferred to a social card after the children reach the age of 18 (with exceptions for children in the oncological hospital)."
+        ],
+        "who_affected": "Orphans, children without parental care, family orphanage residents, children of deceased military/law enforcement personnel, and children treated at the pediatric oncological hospital.",
+        "effective_date": "Enters into force on December 18, 2026.",
+        "key_numbers": [
+          "500 US dollars",
+          "18 years",
+          "PQ-427"
+        ],
+        "action_required": "The National Agency for Social Protection must form the initial list of children and transfer funds to deposits within one week."
+      },
+      "ru": {
+        "headline": "Дети, нуждающиеся в соцзащите, получат по $500 к Новому году",
+        "one_liner": "На имя определенных категорий детей, нуждающихся в социальной защите, в качестве разового денежного вознаграждения будут внесены вклады в размере 500 долларов США.",
+        "change_type": "new",
+        "what_changed": [
+          "Сироты, дети, оставшиеся без попечения родителей, воспитанники семейных детских домов, дети погибших сотрудников и пациенты детской онкологической больницы получат разовое денежное вознаграждение в размере 500 долларов США.",
+          "Денежное вознаграждение размещается во вклады на срочных депозитных счетах, открытых на имя детей в АТ «Алоқабанк».",
+          "Накопленные средства перечисляются на социальную карту после достижения детьми 18-летнего возраста (за исключением детей в онкологической больнице)."
+        ],
+        "who_affected": "Дети-сироты, дети без попечения родителей, воспитанники детских домов, дети погибших военнослужащих и сотрудников правоохранительных органов, а также дети, проходящие лечение в детской онкологической больнице.",
+        "effective_date": "Вступает в силу 18 декабря 2026 года.",
+        "key_numbers": [
+          "500 долларов США",
+          "18 лет",
+          "ПК-427"
+        ],
+        "action_required": "Национальному агентству социальной защиты поручено в недельный срок сформировать список детей и перечислить средства на депозиты."
+      }
+    },
     {
       "doc_id": "8659643",
       "doc_number": "",
