@@ -1,0 +1,366 @@
+{
+  "generated_at": "2026-12-22T18:53:23+00:00",
+  "channel": "@lextahlil",
+  "channel_url": "https://t.me/lextahlil",
+  "total_documents": 3,
+  "sectors": [
+    {
+      "code": "it",
+      "emoji": "💻",
+      "uz": "IT va raqamlashtirish",
+      "en": "IT & Digitalization",
+      "ru": "IT и цифровизация",
+      "count": 0
+    },
+    {
+      "code": "soliq",
+      "emoji": "💰",
+      "uz": "Soliq va moliya",
+      "en": "Tax & Finance",
+      "ru": "Налоги и финансы",
+      "count": 1
+    },
+    {
+      "code": "biznes",
+      "emoji": "🏢",
+      "uz": "Biznes va tadbirkorlik",
+      "en": "Business & Entrepreneurship",
+      "ru": "Бизнес и предпринимательство",
+      "count": 3
+    },
+    {
+      "code": "bank",
+      "emoji": "🏦",
+      "uz": "Bank va kredit",
+      "en": "Banking & Credit",
+      "ru": "Банки и кредиты",
+      "count": 0
+    },
+    {
+      "code": "talim",
+      "emoji": "🎓",
+      "uz": "Taʼlim va fan",
+      "en": "Education & Science",
+      "ru": "Образование и наука",
+      "count": 0
+    },
+    {
+      "code": "tibbiyot",
+      "emoji": "🏥",
+      "uz": "Sogʻliqni saqlash",
+      "en": "Healthcare",
+      "ru": "Здравоохранение",
+      "count": 0
+    },
+    {
+      "code": "avto",
+      "emoji": "🚗",
+      "uz": "Transport va avto",
+      "en": "Transport & Auto",
+      "ru": "Транспорт и авто",
+      "count": 0
+    },
+    {
+      "code": "uyjoy",
+      "emoji": "🏠",
+      "uz": "Uy-joy va qurilish",
+      "en": "Housing & Construction",
+      "ru": "Жильё и строительство",
+      "count": 0
+    },
+    {
+      "code": "mehnat",
+      "emoji": "👷",
+      "uz": "Mehnat va bandlik",
+      "en": "Labor & Employment",
+      "ru": "Труд и занятость",
+      "count": 0
+    },
+    {
+      "code": "ijtimoiy",
+      "emoji": "🤝",
+      "uz": "Ijtimoiy himoya",
+      "en": "Social Protection",
+      "ru": "Социальная защита",
+      "count": 0
+    },
+    {
+      "code": "energetika",
+      "emoji": "⚡",
+      "uz": "Energetika va kommunal",
+      "en": "Energy & Utilities",
+      "ru": "Энергетика и ЖКХ",
+      "count": 0
+    },
+    {
+      "code": "ekologiya",
+      "emoji": "🌿",
+      "uz": "Ekologiya",
+      "en": "Ecology & Environment",
+      "ru": "Экология и природа",
+      "count": 0
+    },
+    {
+      "code": "qishloq",
+      "emoji": "🌾",
+      "uz": "Qishloq xoʻjaligi",
+      "en": "Agriculture",
+      "ru": "Сельское хозяйство",
+      "count": 0
+    },
+    {
+      "code": "turizm",
+      "emoji": "✈️",
+      "uz": "Turizm va madaniyat",
+      "en": "Tourism & Culture",
+      "ru": "Туризм и культура",
+      "count": 0
+    },
+    {
+      "code": "sport",
+      "emoji": "🏅",
+      "uz": "Sport va yoshlar",
+      "en": "Sport & Youth",
+      "ru": "Спорт и молодёжь",
+      "count": 0
+    },
+    {
+      "code": "sud",
+      "emoji": "⚖️",
+      "uz": "Sud va huquq-tartibot",
+      "en": "Courts & Law Enforcement",
+      "ru": "Суд и правопорядок",
+      "count": 0
+    },
+    {
+      "code": "xalqaro",
+      "emoji": "🌍",
+      "uz": "Xalqaro munosabatlar",
+      "en": "International Relations",
+      "ru": "Международные отношения",
+      "count": 0
+    },
+    {
+      "code": "davlat",
+      "emoji": "🏛",
+      "uz": "Davlat boshqaruvi",
+      "en": "Governance & Law",
+      "ru": "Госуправление и право",
+      "count": 0
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "-8673610",
+      "doc_number": "PF-272",
+      "doc_type": "Oʻzbekiston Respublikasi Prezidentining Farmoni",
+      "title": "Qimmatbaho metallar asosida yuqori qoʻshilgan qiymat zanjirini rivojlantirish chora-tadbirlari toʻgʻrisida",
+      "adopted_date": "18.12.2026",
+      "effective_date": "21.12.2026",
+      "importance": 9,
+      "sector": "soliq",
+      "secondary_sectors": [
+        "biznes"
+      ],
+      "tags": [
+        "soliq",
+        "biznes",
+        "qimmatbahometallar",
+        "zargarlik",
+        "investitsiya",
+        "agentlik"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8673610",
+      "url_ru": "https://lex.uz/ru/docs/8673627",
+      "url_en": "https://lex.uz/en/docs/8673638",
+      "url_uz_cyrl": "https://lex.uz/docs/8673610",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8673610",
+      "telegraph_en_url": "https://telegra.ph/PF-272-Measures-to-develop-the-precious-metals-and-jewelry-industry-12-22",
+      "telegraph_ru_url": "https://telegra.ph/PF-272-Mery-po-razvitiyu-rynka-dragocennyh-metallov-i-yuvelirnoj-promyshlennosti-12-22",
+      "telegram_message_id": 5,
+      "telegram_url": "https://t.me/lextahlil/5",
+      "published_at": "2026-12-22T17:23:40+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Qimmatbaho metallar va zargarlik sanoatini rivojlantirish chora-tadbirlari",
+        "one_liner": "Qimmatbaho metallar aylanmasini boshqarishning yagona tizimi yaratilib, zargarlik va investitsiya yo‘nalishida yangi soliq imtiyozlari hamda talablar joriy etildi.",
+        "change_type": "new",
+        "what_changed": [
+          "Qimmatbaho metallar boʻyicha milliy kengash va Qimmatbaho metallar va qimmatbaho toshlar bozorini nazorat qilish agentligi tashkil etildi.",
+          "2027-yil 1-iyulga qadar Qimmatbaho metallar yagona raqamli reyestri ishga tushirilishi belgilandi.",
+          "Jismoniy shaxslarning eskirgan zargarlik buyumlari va parchalarni sotishidan olingan daromadiga 1 foiz miqdorida daromad solig‘i belgilandi hamda FaceID orqali shaxsni aniqlash joriy etildi."
+        ],
+        "who_affected": "Zargarlik buyumlari ishlab chiqaruvchilar, qimmatbaho metallarni qazib oluvchi, qayta ishlovchi va affinaj qiluvchi korxonalar, tijorat banklari hamda qimmatbaho metallar sotuvchi jismoniy shaxslar.",
+        "effective_date": "2026-yil 21-dekabr",
+        "key_numbers": [
+          "2030 yilgacha eksportni 4 baravarga oshirish",
+          "Eskirgan buyumlar sotishdagi soliq stavkasi: 1%",
+          "Yagona reyestr ishga tushish muddati: 2027-yil 1-iyul"
+        ],
+        "action_required": "Soha tadbirkorlari va ishtirokchilari qimmatbaho metallar aylanmasi bo‘yicha yangi talablar, Yagona reyestr va komplayens qoidalariga rioya qilishga tayyorgarlik ko‘rishi lozim."
+      },
+      "en": {
+        "headline": "Measures to develop the precious metals and jewelry industry",
+        "one_liner": "A unified precious metals management system was established along with new tax benefits and requirements for jewelry and investment sectors.",
+        "change_type": "new",
+        "what_changed": [
+          "The National Council for Precious Metals and the Precious Metals and Gemstones Market Regulatory Agency were established.",
+          "A Single Digital Register of Precious Metals is to be launched by July 1, 2027.",
+          "A 1% income tax rate was set for individuals selling scrap jewelry and precious metal waste, introduced via FaceID biometric identification."
+        ],
+        "who_affected": "Jewelry manufacturers, precious metal mining, processing and refining enterprises, commercial banks, and individuals dealing with precious metals.",
+        "effective_date": "December 21, 2026",
+        "key_numbers": [
+          "4x increase in exports by 2030",
+          "Tax rate on scrap sales: 1%",
+          "Single Register launch deadline: July 1, 2027"
+        ],
+        "action_required": "Industry participants must prepare to comply with new turnover requirements, the Single Register, and compliance standards."
+      },
+      "ru": {
+        "headline": "Меры по развитию рынка драгоценных металлов и ювелирной промышленности",
+        "one_liner": "Создана единая система управления оборотом драгоценных металлов, введены новые налоговые льготы и требования для ювелирной и инвестиционной сфер.",
+        "change_type": "new",
+        "what_changed": [
+          "Созданы Национальный совет по драгоценным металлам и Агентство по регулированию рынка драгоценных металлов и драгоценных камней.",
+          "До 1 июля 2027 года будет запущен Единый цифровой реестр драгоценных металлов.",
+          "Для физических лиц при продаже лома и отходов драгоценных металлов установлена ставка подоходного налога в размере 1% с идентификацией через FaceID."
+        ],
+        "who_affected": "Производители ювелирных изделий, предприятия по добыче, переработке и аффинажу драгметаллов, коммерческие банки и граждане, сдающие драгметаллы.",
+        "effective_date": "21 декабря 2026 года",
+        "key_numbers": [
+          "Рост экспорта в 4 раза к 2030 году",
+          "Налоговая ставка при продаже лома: 1%",
+          "Запуск Единого реестра: 1 июля 2027 года"
+        ],
+        "action_required": "Субъектам рынка необходимо подготовиться к соблюдению новых требований оборота, использованию Единого реестра и комплаенс-контроля."
+      }
+    },
+    {
+      "doc_id": "-8673283",
+      "doc_number": "O‘RQ-1208",
+      "doc_type": "Oʻzbekiston Respublikasining Qonuni",
+      "title": "Bozor nazorati toʻgʻrisida",
+      "adopted_date": "",
+      "effective_date": "20.12.2027",
+      "importance": 5,
+      "sector": "biznes",
+      "secondary_sectors": [],
+      "tags": [
+        "biznes",
+        "lexuz",
+        "qonunchilik"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8673283",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8673283",
+      "telegraph_en_url": "https://telegra.ph/ORQ-1208-Bozor-nazorati-toʻgʻrisida-12-22",
+      "telegraph_ru_url": "https://telegra.ph/ORQ-1208-Bozor-nazorati-toʻgʻrisida-12-22-2",
+      "telegram_message_id": 3,
+      "telegram_url": "https://t.me/lextahlil/3",
+      "published_at": "2026-12-22T17:19:06+00:00",
+      "is_fallback": true,
+      "uz": {
+        "headline": "Bozor nazorati toʻgʻrisida",
+        "one_liner": "Oʻzbekiston Respublikasining Qonuni №O‘RQ-1208. Qabul qilingan sana 18.12.2026. Kuchga kirish sanasi 20.12.2027",
+        "change_type": "info",
+        "what_changed": [
+          "Oʻzbekiston Respublikasining Qonuni №O‘RQ-1208. Qabul qilingan sana 18.12.2026. Kuchga kirish sanasi 20.12.2027"
+        ],
+        "who_affected": "Hujjat doirasidagi shaxslar va tashkilotlar",
+        "effective_date": "20.12.2027",
+        "key_numbers": [],
+        "action_required": ""
+      },
+      "en": {
+        "headline": "Bozor nazorati toʻgʻrisida",
+        "one_liner": "Oʻzbekiston Respublikasining Qonuni №O‘RQ-1208. Qabul qilingan sana 18.12.2026. Kuchga kirish sanasi 20.12.2027",
+        "change_type": "info",
+        "what_changed": [
+          "Official document published on lex.uz. Open the official link below for full details."
+        ],
+        "who_affected": "Entities and citizens covered by the act",
+        "effective_date": "20.12.2027",
+        "key_numbers": [],
+        "action_required": ""
+      },
+      "ru": {
+        "headline": "Bozor nazorati toʻgʻrisida",
+        "one_liner": "Oʻzbekiston Respublikasining Qonuni №O‘RQ-1208. Qabul qilingan sana 18.12.2026. Kuchga kirish sanasi 20.12.2027",
+        "change_type": "info",
+        "what_changed": [
+          "Официальный документ опубликован на lex.uz. Откройте ссылку ниже для подробностей."
+        ],
+        "who_affected": "Лица и организации, на которых распространяется акт",
+        "effective_date": "20.12.2027",
+        "key_numbers": [],
+        "action_required": ""
+      }
+    },
+    {
+      "doc_id": "-8673278",
+      "doc_number": "O‘RQ-1207",
+      "doc_type": "Oʻzbekiston Respublikasining Qonuni",
+      "title": "Mahsulotlarning umumiy xavfsizligi toʻgʻrisida",
+      "adopted_date": "",
+      "effective_date": "20.12.2027",
+      "importance": 5,
+      "sector": "biznes",
+      "secondary_sectors": [],
+      "tags": [
+        "biznes",
+        "lexuz",
+        "qonunchilik"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8673278",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8673278",
+      "telegraph_en_url": "https://telegra.ph/ORQ-1207-Mahsulotlarning-umumiy-xavfsizligi-toʻgʻrisida-12-22",
+      "telegraph_ru_url": "https://telegra.ph/ORQ-1207-Mahsulotlarning-umumiy-xavfsizligi-toʻgʻrisida-12-22-2",
+      "telegram_message_id": 2,
+      "telegram_url": "https://t.me/lextahlil/2",
+      "published_at": "2026-12-22T17:18:56+00:00",
+      "is_fallback": true,
+      "uz": {
+        "headline": "Mahsulotlarning umumiy xavfsizligi toʻgʻrisida",
+        "one_liner": "Oʻzbekiston Respublikasining Qonuni №O‘RQ-1207. Qabul qilingan sana 18.12.2026. Kuchga kirish sanasi 20.12.2027",
+        "change_type": "info",
+        "what_changed": [
+          "Oʻzbekiston Respublikasining Qonuni №O‘RQ-1207. Qabul qilingan sana 18.12.2026. Kuchga kirish sanasi 20.12.2027"
+        ],
+        "who_affected": "Hujjat doirasidagi shaxslar va tashkilotlar",
+        "effective_date": "20.12.2027",
+        "key_numbers": [],
+        "action_required": ""
+      },
+      "en": {
+        "headline": "Mahsulotlarning umumiy xavfsizligi toʻgʻrisida",
+        "one_liner": "Oʻzbekiston Respublikasining Qonuni №O‘RQ-1207. Qabul qilingan sana 18.12.2026. Kuchga kirish sanasi 20.12.2027",
+        "change_type": "info",
+        "what_changed": [
+          "Official document published on lex.uz. Open the official link below for full details."
+        ],
+        "who_affected": "Entities and citizens covered by the act",
+        "effective_date": "20.12.2027",
+        "key_numbers": [],
+        "action_required": ""
+      },
+      "ru": {
+        "headline": "Mahsulotlarning umumiy xavfsizligi toʻgʻrisida",
+        "one_liner": "Oʻzbekiston Respublikasining Qonuni №O‘RQ-1207. Qabul qilingan sana 18.12.2026. Kuchga kirish sanasi 20.12.2027",
+        "change_type": "info",
+        "what_changed": [
+          "Официальный документ опубликован на lex.uz. Откройте ссылку ниже для подробностей."
+        ],
+        "who_affected": "Лица и организации, на которых распространяется акт",
+        "effective_date": "20.12.2027",
+        "key_numbers": [],
+        "action_required": ""
+      }
+    }
+  ]
+}
