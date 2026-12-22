@@ -1033,6 +1033,16 @@
 
       // Telegram WebApp integration (gracefully ignored outside Telegram)
       const tg = window.Telegram && window.Telegram.WebApp ? window.Telegram.WebApp : null;
+      const startParam = (
+        (tg && tg.initDataUnsafe && tg.initDataUnsafe.start_param) ||
+        params.get("tgWebAppStartParam") ||
+        ""
+      ).trim().toLowerCase();
+      if (startParam.startsWith("sector_") && state.sector === "all") {
+        state.sector = startParam.slice(7);
+      } else if (startParam.startsWith("lang_") && ["uz", "en", "ru"].includes(startParam.slice(5))) {
+        state.lang = startParam.slice(5);
+      }
       if (tg) {
         try {
           tg.ready();
