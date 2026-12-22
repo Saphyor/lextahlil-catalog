@@ -875,7 +875,7 @@
           subtitle: "Oʻzbekiston qonunchiligi katalogi",
           searchPlaceholder: "Hujjat raqami, soʻz yoki mavzu boʻyicha qidirish (masalan: PF-272, soliq, IT)...",
           allSectors: "Barchasi",
-          showAllSectors: "Barcha 18 soha",
+          showAllSectors: (n) => `Barcha ${n} soha`,
           hideEmptySectors: "Qisqartirish",
           impAll: "Muhimlik: barchasi",
           imp8: "8+ — Juda muhim",
@@ -923,7 +923,7 @@
           subtitle: "Uzbekistan Legislation Catalog",
           searchPlaceholder: "Search by document number, keyword, or sector (e.g. PF-272, tax, IT)...",
           allSectors: "All",
-          showAllSectors: "All 18 sectors",
+          showAllSectors: (n) => `All ${n} sectors`,
           hideEmptySectors: "Compact",
           impAll: "Importance: all",
           imp8: "8+ — High impact",
@@ -971,7 +971,7 @@
           subtitle: "Каталог законодательства Узбекистана",
           searchPlaceholder: "Поиск по номеру документа, слову или сфере (например: PF-272, налог, IT)...",
           allSectors: "Все",
-          showAllSectors: "Все 18 сфер",
+          showAllSectors: (n) => `Все ${n} сфер`,
           hideEmptySectors: "Свернуть",
           impAll: "Важность: все",
           imp8: "8+ — Важные",
@@ -1172,7 +1172,7 @@
         if (visible.length < allSectors.length || state.showAllSectors) {
           parts.push(
             `<button type="button" class="toggle-sectors-btn" id="toggle-sectors-btn">` +
-              `${esc(state.showAllSectors ? t.hideEmptySectors : t.showAllSectors)}</button>`
+              `${esc(state.showAllSectors ? t.hideEmptySectors : t.showAllSectors(allSectors.length))}</button>`
           );
         }
 

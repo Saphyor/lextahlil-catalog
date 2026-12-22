@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-22T21:14:49+00:00",
+  "generated_at": "2026-12-22T21:27:21+00:00",
   "channel": "@lextahlil",
   "channel_url": "https://t.me/lextahlil",
-  "total_documents": 20,
+  "total_documents": 25,
   "sectors": [
     {
       "code": "it",
@@ -26,7 +26,7 @@
       "uz": "Biznes va tadbirkorlik",
       "en": "Business & Entrepreneurship",
       "ru": "Бизнес и предпринимательство",
-      "count": 15
+      "count": 17
     },
     {
       "code": "bank",
@@ -82,7 +82,7 @@
       "uz": "Ijtimoiy himoya",
       "en": "Social Protection",
       "ru": "Социальная защита",
-      "count": 4
+      "count": 5
     },
     {
       "code": "energetika",
@@ -127,10 +127,34 @@
     {
       "code": "sud",
       "emoji": "⚖️",
-      "uz": "Sud va huquq-tartibot",
-      "en": "Courts & Law Enforcement",
-      "ru": "Суд и правопорядок",
-      "count": 0
+      "uz": "Sud va advokatura",
+      "en": "Courts & Bar",
+      "ru": "Суд и адвокатура",
+      "count": 2
+    },
+    {
+      "code": "jinoyat",
+      "emoji": "🚔",
+      "uz": "Jinoyat va JPK",
+      "en": "Criminal Law & Procedure",
+      "ru": "Уголовное право и УПК",
+      "count": 1
+    },
+    {
+      "code": "prokuratura",
+      "emoji": "🛡",
+      "uz": "Prokuratura va tergov",
+      "en": "Prosecution & Investigation",
+      "ru": "Прокуратура и следствие",
+      "count": 1
+    },
+    {
+      "code": "kodeks",
+      "emoji": "📚",
+      "uz": "Kodekslar va nazariya",
+      "en": "Codes & Legal Theory",
+      "ru": "Кодексы и теория права",
+      "count": 4
     },
     {
       "code": "xalqaro",
@@ -146,10 +170,455 @@
       "uz": "Davlat boshqaruvi",
       "en": "Governance & Law",
       "ru": "Госуправление и право",
-      "count": 5
+      "count": 8
     }
   ],
   "documents": [
+    {
+      "doc_id": "8659180",
+      "doc_number": "",
+      "doc_type": "Oʻzbekiston Respublikasi Ichki ishlar vazirligi, Oʻzbekiston Respublikasi Iqtisodiyot va moliya vazirligining qarori рег",
+      "title": "Jazoni ijro etish muassasalarida uzoq muddatli uchrashuvlar, masofali video-uchrashuvlar va telefon orqali soʻzlashuvlar uchun toʻlovlarni amalga oshirish hamda tushgan mablagʻlardan foydalanish tartibi toʻgʻrisidagi nizomni tasdiqlash haqida",
+      "adopted_date": "10.12.2026",
+      "effective_date": "10.12.2026",
+      "importance": 6,
+      "sector": "ijtimoiy",
+      "secondary_sectors": [
+        "kodeks"
+      ],
+      "tags": [
+        "ijtimoiy",
+        "kodeks",
+        "jazoniijroetish",
+        "uchrashuv",
+        "telefon",
+        "videouchrashuv",
+        "toʻlov"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8659180",
+      "url_ru": "https://lex.uz/ru/docs/8660772",
+      "url_en": "",
+      "url_uz_cyrl": "https://lex.uz/docs/-8659180",
+      "pdf_url": "https://lex.uz/uz/pdfs/8659180",
+      "telegraph_en_url": "https://telegra.ph/Payment-procedures-for-meetings-and-communication-services-in-penitentiary-institutions-approved-12-22",
+      "telegraph_ru_url": "https://telegra.ph/Utverzhden-poryadok-oplaty-vstrech-i-uslug-svyazi-v-uchrezhdeniyah-po-ispolneniyu-nakazaniya-12-22",
+      "telegram_message_id": 31,
+      "telegram_url": "https://t.me/lextahlil/31",
+      "published_at": "2026-12-22T21:27:18+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Jazoni ijro etish muassasalarida uchrashuv va aloqa xizmatlari uchun toʻlov tartibi tasdiqlandi",
+        "one_liner": "Jazoni ijro etish muassasalarida uzoq muddatli uchrashuvlar, masofali video-uchrashuvlar va telefon orqali soʻzlashuvlar uchun toʻlovlarni amalga oshirish hamda mablagʻlardan foydalanish tartibi belgilandi.",
+        "change_type": "new",
+        "what_changed": [
+          "Uzoq muddatli uchrashuv xonalaridan foydalanganlik uchun sutkalik toʻlovlar xonaning sigʻimiga qarab BHMning 20 foizidan 30 foizigacha etib belgilandi.",
+          "Masofali video-uchrashuv uchun 1 daqiqaga BHMning 0,5 foizi, telefon orqali soʻzlashuv uchun esa BHMning 0,1 foizi miqdorida haq undirilishi belgilandi.",
+          "Ayrim shaxslarga (mahkumlar, 16 yoshgacha bolalar, I guruh nogironlari, Ijtimoiy reyestrga kiritilgan oilalar) uzoq muddatli uchrashuv xonalaridan foydalanishda toʻlovdan ozod qilish imtiyozlari berildi."
+        ],
+        "who_affected": "Jazoni ijro etish muassasalaridagi mahkumlar, ularning yaqin qarindoshlari va boshqa tashrif buyuruvchilar",
+        "effective_date": "2026-yil 10-dekabrdan",
+        "key_numbers": [
+          "20%",
+          "25%",
+          "30%",
+          "0,5%",
+          "0,1%",
+          "3988"
+        ],
+        "action_required": "Xizmatlardan foydalanishda belgilangan tariflar va imtiyozlar bilan tanishib chiqish, toʻlovlarni naqd pulsiz shaklda amalga oshirish."
+      },
+      "en": {
+        "headline": "Payment procedures for meetings and communication services in penitentiary institutions approved",
+        "one_liner": "A regulation on making payments and using funds for long-term visits, remote video meetings, and telephone conversations in penitentiary institutions has been approved.",
+        "change_type": "new",
+        "what_changed": [
+          "Daily fees for long-term meeting rooms were set from 20% to 30% of the basic calculation amount (BHM) depending on room capacity.",
+          "Fees for remote video meetings were set at 0.5% of BHM per minute, and telephone conversations at 0.1% of BHM per minute.",
+          "Privileges exempting certain categories of persons (inmates, children under 16, Group I disabled persons, low-income families from the Social Register) from paying for long-term meeting rooms were introduced."
+        ],
+        "who_affected": "Inmates in penitentiary institutions, their close relatives, and other visitors",
+        "effective_date": "December 10, 2026",
+        "key_numbers": [
+          "20%",
+          "25%",
+          "30%",
+          "0.5%",
+          "0.1%",
+          "3988"
+        ],
+        "action_required": "Review established tariffs and exemptions, and make payments via cashless methods."
+      },
+      "ru": {
+        "headline": "Утвержден порядок оплаты встреч и услуг связи в учреждениях по исполнению наказания",
+        "one_liner": "Установлен порядок осуществления платы и использования средств за долгосрочные свидания, дистанционные видеовстречи и телефонные разговоры в учреждениях по исполнению наказания.",
+        "change_type": "new",
+        "what_changed": [
+          "Суточная плата за пользование комнатами долгосрочных свиданий установлена в размере от 20% до 30% от базовой расчетной величины (БРВ) в зависимости от вместимости комнаты.",
+          "Стоимость дистанционных видеовстреч установлена в размере 0,5% от БРВ за минуту, а телефонных разговоров — 0,1% от БРВ за минуту.",
+          "Введены льготы по освобождению от платы за комнаты долгосрочных свиданий для отдельных лиц (осужденных, детей до 16 лет, инвалидов I группы, членов семей из Социального реестра)."
+        ],
+        "who_affected": "Осужденные в учреждениях по исполнению наказания, их близкие родственники и другие посетители",
+        "effective_date": "С 10 декабря 2026 года",
+        "key_numbers": [
+          "20%",
+          "25%",
+          "30%",
+          "0,5%",
+          "0,1%",
+          "3988"
+        ],
+        "action_required": "Ознакомиться с установленными тарифами и льготами, осуществлять платежи в безналичной форме."
+      }
+    },
+    {
+      "doc_id": "-8641744",
+      "doc_number": "KSQ-11",
+      "doc_type": "Oʻzbekiston Respublikasi Konstitutsiyaviy sudining qarori",
+      "title": "“Oʻzbekiston Respublikasi Prezidenti Administratsiyasi toʻgʻrisida”gi Oʻzbekiston Respublikasi Konstitutsiyaviy Qonuni normalariga sharh berish haqida",
+      "adopted_date": "27.11.2026",
+      "effective_date": "30.11.2026",
+      "importance": 9,
+      "sector": "davlat",
+      "secondary_sectors": [
+        "kodeks",
+        "biznes"
+      ],
+      "tags": [
+        "davlat",
+        "kodeks",
+        "biznes",
+        "prezidentadministratsiyasi",
+        "konstitutsiyaviysud",
+        "sharh",
+        "konstitutsiyaviyqonun"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8641744",
+      "url_ru": "https://lex.uz/ru/docs/8647926",
+      "url_en": "",
+      "url_uz_cyrl": "https://lex.uz/docs/8641744",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8641744",
+      "telegraph_en_url": "https://telegra.ph/KSQ-11-Official-commentary-on-the-Constitutional-Law-on-the-Presidential-Administration-issued-12-22",
+      "telegraph_ru_url": "https://telegra.ph/KSQ-11-Dano-oficialnoe-tolkovanie-Konstitucionnogo-zakona-ob-Administracii-Prezidenta-12-22",
+      "telegram_message_id": 30,
+      "telegram_url": "https://t.me/lextahlil/30",
+      "published_at": "2026-12-22T21:27:07+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Prezident Administratsiyasi to‘g‘risidagi Konstitutsiyaviy qonunga rasmiy sharh berildi",
+        "one_liner": "Konstitutsiyaviy sud “O‘zbekiston Respublikasi Prezidenti Administratsiyasi to‘g‘risida”gi Konstitutsiyaviy qonun normalariga moddama-modda rasmiy sharh berdi.",
+        "change_type": "new",
+        "what_changed": [
+          "Prezident Administratsiyasining huquqiy maqomi, vazifalari va vakolatlari mazmun-mohiyati aniq ochib berildi.",
+          "Administratsiya Rahbarining vakolatlari, uning tuzilmasi, faoliyatini tashkil etish va moliyalashtirish tartiblari tushuntirildi.",
+          "Administratsiya hujjatlari va xodimlarining harakatlari ustidan shikoyat qilish hamda qonunchilikni buzganlik uchun javobgarlik masalalari belgilandi."
+        ],
+        "who_affected": "Davlat organlari va tashkilotlari, Administratsiya mansabdor shaxslari, barcha darajadagi rahbarlar, shuningdek huquqshunoslar va tadbirkorlar",
+        "effective_date": "2026-yil 30-noyabrdan boshlab kuchga kiradi",
+        "key_numbers": [
+          "KSQ-11",
+          "27.11.2026",
+          "30.11.2026"
+        ],
+        "action_required": "Davlat organlari va mansabdor shaxslar Administratsiya faoliyatiga oid normalarni tatbiq etishda ushbu rasmiy sharh talablariga amal qilishlari lozim."
+      },
+      "en": {
+        "headline": "Official commentary on the Constitutional Law on the Presidential Administration issued",
+        "one_liner": "The Constitutional Court provided an official article-by-article commentary on the norms of the Constitutional Law \"On the Presidential Administration of the Republic of Uzbekistan\".",
+        "change_type": "new",
+        "what_changed": [
+          "The legal status, tasks, and powers of the Presidential Administration were clearly clarified.",
+          "The powers of the Head of the Administration, its structure, organization, and financing procedures were explained.",
+          "Matters regarding appealing the acts and actions of Administration officials and liability for violating legislation were defined."
+        ],
+        "who_affected": "State bodies and organizations, Administration officials, executives at all levels, lawyers, and entrepreneurs",
+        "effective_date": "Takes effect from November 30, 2026",
+        "key_numbers": [
+          "KSQ-11",
+          "27.11.2026",
+          "30.11.2026"
+        ],
+        "action_required": "State bodies and officials must comply with the requirements of this official commentary when applying norms related to the Administration's activities."
+      },
+      "ru": {
+        "headline": "Дано официальное толкование Конституционного закона об Администрации Президента",
+        "one_liner": "Конституционный суд дал постатейное официальное толкование норм Конституционного закона «Об Администрации Президента Республики Узбекистан».",
+        "change_type": "new",
+        "what_changed": [
+          "Четко раскрыты содержание и суть правового статуса, задач и полномочий Администрации Президента.",
+          "Разъяснены полномочия Руководителя Администрации, структура, порядок организации деятельности и финансирования.",
+          "Определены вопросы обжалования актов и действий должностных лиц Администрации, а также ответственности за нарушение законодательства."
+        ],
+        "who_affected": "Государственные органы и организации, должностные лица Администрации, руководители всех уровней, юристы и предприниматели",
+        "effective_date": "Вступает в силу с 30 ноября 2026 года",
+        "key_numbers": [
+          "KSQ-11",
+          "27.11.2026",
+          "30.11.2026"
+        ],
+        "action_required": "Государственным органам и должностным лицам необходимо руководствоваться требованиями данного официального толкования при применении норм."
+      }
+    },
+    {
+      "doc_id": "8667659",
+      "doc_number": "SQ-420-V",
+      "doc_type": "Oʻzbekiston Respublikasi Oliy Majlisi Senatining qarori",
+      "title": "“Fuqarolarning va yuridik shaxslarning huquqlari Oʻzbekiston Respublikasi Konstitutsiyaviy sudi tomonidan himoya qilinishi takomillashtirilishi munosabati bilan Oʻzbekiston Respublikasining ayrim qonun hujjatlariga qoʻshimcha va oʻzgartirishlar kiritish toʻgʻrisida”gi Oʻzbekiston Respublikasi Qonuni haqida",
+      "adopted_date": "10.12.2026",
+      "effective_date": "10.12.2026",
+      "importance": 7,
+      "sector": "sud",
+      "secondary_sectors": [
+        "kodeks",
+        "davlat"
+      ],
+      "tags": [
+        "sud",
+        "kodeks",
+        "davlat",
+        "senat",
+        "konstitutsiyaviysud",
+        "qonun",
+        "radetish"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8667659",
+      "url_ru": "https://lex.uz/ru/docs/8667662",
+      "url_en": "",
+      "url_uz_cyrl": "https://lex.uz/docs/-8667659",
+      "pdf_url": "",
+      "telegraph_en_url": "https://telegra.ph/SQ-420-V-Senate-rejected-the-law-on-improving-Constitutional-Court-protection-of-rights-12-22",
+      "telegraph_ru_url": "https://telegra.ph/SQ-420-V-Senat-otklonil-zakon-o-sovershenstvovanii-zashchity-prav-Konstitucionnym-sudom-12-22",
+      "telegram_message_id": 29,
+      "telegram_url": "https://t.me/lextahlil/29",
+      "published_at": "2026-12-22T21:26:53+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Konstitutsiyaviy sud himoyasini kuchaytirishga qaratilgan qonun Senat tomonidan rad etildi",
+        "one_liner": "Senat fuqarolar va yuridik shaxslarning Konstitutsiyaviy sudga murojaat qilishini takomillashtirishga qaratilgan qonunni rad etish haqida qaror qabul qildi.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Fuqarolar va yuridik shaxslarning huquqlarini Konstitutsiyaviy sud tomonidan himoya qilishni takomillashtirishga qaratilgan qonun Senatning Sud-huquq masalalari va korrupsiyaga qarshi kurashish qoʻmitasining xulosasiga koʻra rad etildi.",
+          "Qaror Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasiga yuborildi."
+        ],
+        "who_affected": "Oliy Majlis Qonunchilik palatasi, Senat, fuqarolar va yuridik shaxslar",
+        "effective_date": "2026-yil 10-dekabrdan",
+        "key_numbers": [
+          "SQ-420-V",
+          "2026-yil 10-dekabr"
+        ],
+        "action_required": "Qonunchilik palatasi qoʻmita xulosasi asosida qonun yuzidan tegishli chora-tadbirlarni amalga oshiradi."
+      },
+      "en": {
+        "headline": "Senate rejected the law on improving Constitutional Court protection of rights",
+        "one_liner": "The Senate decided to reject the law aimed at improving the protection of citizens' and legal entities' rights by the Constitutional Court.",
+        "change_type": "amendment",
+        "what_changed": [
+          "The law aimed at improving the protection of rights of citizens and legal entities by the Constitutional Court was rejected based on the conclusion of the Senate Committee on Judicial and Legal Issues and Anti-Corruption.",
+          "The decision was sent to the Legislative Chamber of the Oliy Majlis."
+        ],
+        "who_affected": "Legislative Chamber, Senate, citizens, and legal entities",
+        "effective_date": "December 10, 2026",
+        "key_numbers": [
+          "SQ-420-V",
+          "December 10, 2026"
+        ],
+        "action_required": "The Legislative Chamber will take appropriate measures regarding the law based on the committee's conclusion."
+      },
+      "ru": {
+        "headline": "Сенат отклонил закон о совершенствовании защиты прав Конституционным судом",
+        "one_liner": "Сенат принял решение отклонить закон, направленный на совершенствование защиты прав граждан и юридических лиц Конституционным судом.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Закон, направленный на совершенствование защиты прав граждан и юридических лиц Конституционным судом, отклонен на основании заключения Комитета Сената по судебно-правовым вопросам и противодействию коррупции.",
+          "Постановление направлено в Законодательную палату Олий Мажлиса."
+        ],
+        "who_affected": "Законодательная палата, Сенат, граждане и юридические лица",
+        "effective_date": "С 10 декабря 2026 года",
+        "key_numbers": [
+          "SQ-420-V",
+          "10 декабря 2026 года"
+        ],
+        "action_required": "Законодательной палате необходимо принять соответствующие меры по закону на основе заключения комитета."
+      }
+    },
+    {
+      "doc_id": "8647795",
+      "doc_number": "SQ-386-V",
+      "doc_type": "Ўзбекистон Республикаси Олий Мажлиси Сенатининг қарори",
+      "title": "Oʻzbekiston Respublikasi Bosh prokurorining prokuratura organlarining 2025-yildagi faoliyati toʻgʻrisidagi hisoboti haqida",
+      "adopted_date": "28.11.2026",
+      "effective_date": "28.11.2026",
+      "importance": 9,
+      "sector": "prokuratura",
+      "secondary_sectors": [
+        "biznes",
+        "sud"
+      ],
+      "tags": [
+        "prokuratura",
+        "biznes",
+        "sud",
+        "boshprokuror",
+        "senat",
+        "hisobot",
+        "korrupsiya"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8647795",
+      "url_ru": "https://lex.uz/ru/docs/8647798",
+      "url_en": "",
+      "url_uz_cyrl": "https://lex.uz/docs/-8647795",
+      "pdf_url": "",
+      "telegraph_en_url": "https://telegra.ph/SQ-386-V-Report-on-the-activities-of-the-Prosecutor-Generals-Office-for-2025-approved-12-22",
+      "telegraph_ru_url": "https://telegra.ph/SQ-386-V-Utverzhden-otchet-Generalnogo-prokurora-o-deyatelnosti-za-2025-god-12-22",
+      "telegram_message_id": 28,
+      "telegram_url": "https://t.me/lextahlil/28",
+      "published_at": "2026-12-22T21:26:48+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Bosh prokurorning 2025-yildagi faoliyati toʻgʻrisidagi hisoboti maʼqullandi",
+        "one_liner": "Oliy Majlis Senati Bosh prokurorning 2025-yildagi faoliyati yuzasidan hisobotini eshitib, aniqlangan kamchiliklarni bartaraf etish boʻyicha vazifalarni belgiladi.",
+        "change_type": "organizational",
+        "what_changed": [
+          "Bosh prokurorning 2025-yildagi faoliyati toʻgʻrisidagi hisoboti maʼlumot uchun qabul qilindi.",
+          "Bandlik, onalik va bolalikni muhofaza qilish, voyaga yetmaganlar bilan ishlash, kommunal va tadbirkorlik yoʻnalishlaridagi kamchiliklarni bartaraf etish yuzasidan aniq vazifalar yuklandi.",
+          "Ichki ishlar vazirligi va Sogʻliqni saqlash vazirligiga ikki oy muddatda mavjud muammolarni bartaraf etish choralarini koʻrish topshirildi."
+        ],
+        "who_affected": "Bosh prokuratura, Ichki ishlar vazirligi, Sogʻliqni saqlash vazirligi, mahalliy Kengashlar va prokuratura organlari",
+        "effective_date": "2026-yil 28-noyabrdan",
+        "key_numbers": [
+          "22,7 trln soʻm qoʻshimcha budjet tushumi",
+          "5 258 nafar mansabdor shaxs jinoiy javobgarlikka tortilgan",
+          "2,3 trln soʻm zarar undirilgan",
+          "2027-yil 20-yanvar"
+        ],
+        "action_required": "Bosh prokuratura, IIV va SSV 2027-yilning 20-yanvariga qadar Senatga ijro yuzasidan axborot taqdim etishi shart."
+      },
+      "en": {
+        "headline": "Report on the activities of the Prosecutor General's Office for 2025 approved",
+        "one_liner": "The Senate of the Oliy Majlis heard the report of the Prosecutor General on the activities of prosecutor's offices in 2025 and outlined tasks to address identified shortcomings.",
+        "change_type": "organizational",
+        "what_changed": [
+          "The report of the Prosecutor General on the activities for 2025 was taken into information.",
+          "Specific tasks were assigned to address shortcomings in employment, maternal and child health, work with minors, utilities, and entrepreneurship.",
+          "The Ministry of Internal Affairs and the Ministry of Health were instructed to take measures to eliminate existing problems within two months."
+        ],
+        "who_affected": "Prosecutor General's Office, Ministry of Internal Affairs, Ministry of Health, local Councils, and prosecutor's offices",
+        "effective_date": "November 28, 2026",
+        "key_numbers": [
+          "22.7 trillion UZS additional budget revenue",
+          "5,258 officials brought to criminal responsibility",
+          "2.3 trillion UZS damage recovered",
+          "January 20, 2027"
+        ],
+        "action_required": "The Prosecutor General's Office, MIA, and Ministry of Health must submit information on implementation to the Senate by January 20, 2027."
+      },
+      "ru": {
+        "headline": "Утвержден отчет Генерального прокурора о деятельности за 2025 год",
+        "one_liner": "Сенат Олий Мажлиса заслушал отчет Генерального прокурора о деятельности органов прокуратуры в 2025 году и определил задачи по устранению выявленных недостатков.",
+        "change_type": "organizational",
+        "what_changed": [
+          "Принят к сведению отчет Генерального прокурора о деятельности органов прокуратуры в 2025 году.",
+          "Поставлены конкретные задачи по устранению недостатков в сферах занятости, охраны материнства и детства, работы с несовершеннолетними, коммунального хозяйства и предпринимательства.",
+          "Министерству внутренних дел и Министерству здравоохранения поручено в двухмесячный срок принять меры по устранению имеющихся проблем."
+        ],
+        "who_affected": "Генеральная прокуратура, Министерство внутренних дел, Министерство здравоохранения, местные Кенгаши и органы прокуратуры",
+        "effective_date": "С 28 ноября 2026 года",
+        "key_numbers": [
+          "22,7 трлн сумов дополнительных поступлений в бюджет",
+          "5 258 должностных лиц привлечены к уголовной ответственности",
+          "2,3 трлн сумов возмещенного ущерба",
+          "20 января 2027 года"
+        ],
+        "action_required": "Генеральной прокуратуре, МВД и Минздраву представить информацию об исполнении в Сенат до 20 января 2027 года."
+      }
+    },
+    {
+      "doc_id": "8671580",
+      "doc_number": "2789-V",
+      "doc_type": "Oʻzbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi Kengashining qarori",
+      "title": "«Oʻzbekiston Respublikasining Jinoyat kodeksiga hamda Oʻzbekiston Respublikasining Maʼmuriy javobgarlik toʻgʻrisidagi kodeksiga oʻzgartirish va qoʻshimchalar kiritish haqida»gi Oʻzbekiston Respublikasi qonuni loyihasi toʻgʻrisida",
+      "adopted_date": "23.11.2026",
+      "effective_date": "23.11.2026",
+      "importance": 7,
+      "sector": "jinoyat",
+      "secondary_sectors": [
+        "kodeks",
+        "davlat"
+      ],
+      "tags": [
+        "jinoyat",
+        "kodeks",
+        "davlat",
+        "jinoyatkodeksi",
+        "mamuriyjavobgarlik",
+        "qonunloyihasi",
+        "qonunchilikpalatasi"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8671580",
+      "url_ru": "https://lex.uz/ru/docs/8678101",
+      "url_en": "",
+      "url_uz_cyrl": "https://lex.uz/docs/-8671580",
+      "pdf_url": "",
+      "telegraph_en_url": "https://telegra.ph/2789-V-Bills-on-amending-the-Criminal-Code-and-the-Administrative-Responsibility-Code-were-merged-12-22",
+      "telegraph_ru_url": "https://telegra.ph/2789-V-Zakonoproekty-ob-izmeneniyah-v-Ugolovnyj-kodeks-i-KoAO-byli-obedineny-12-22",
+      "telegram_message_id": 27,
+      "telegram_url": "https://t.me/lextahlil/27",
+      "published_at": "2026-12-22T21:26:41+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Jinoyat kodeksi va MJtKga o'zgartirishlar kiritish bo'yicha qonun loyihalari birlashtirildi",
+        "one_liner": "Tinchlik va xavfsizlikka qarshi jinoyatlar uchun javobgarlikni kuchaytirish hamda huquqbuzarlik haqida xabar bermaganlik uchun ma'muriy javobgarlik belgilash qonun loyihalari bittaga birlashtirildi.",
+        "change_type": "organizational",
+        "what_changed": [
+          "Ikkita alohida qonun loyihasi bitta qonun loyihasiga birlashtirildi",
+          "Yangi loyihaning nomi tasdiqlandi",
+          "Qonun loyihasi Qonunchilik palatasining navbatdagi majlisi kun tartibiga kiritilishi belgilandi"
+        ],
+        "who_affected": "Oliy Majlis Qonunchilik palatasi deputatlari, huquqshunoslar va qonun ijodkorlari",
+        "effective_date": "2026-yil 23-noyabrdan",
+        "key_numbers": [
+          "2789-V",
+          "QL-297",
+          "QL-303"
+        ],
+        "action_required": ""
+      },
+      "en": {
+        "headline": "Bills on amending the Criminal Code and the Administrative Responsibility Code were merged",
+        "one_liner": "Bills on strengthening liability for crimes against peace and security and establishing administrative liability for failure to report offenses were merged into a single draft law.",
+        "change_type": "organizational",
+        "what_changed": [
+          "Two separate draft laws were merged into a single bill",
+          "The title of the new combined bill was approved",
+          "The draft law was included in the agenda of the next meeting of the Legislative Chamber"
+        ],
+        "who_affected": "Members of the Legislative Chamber, lawyers, and law enforcement agencies",
+        "effective_date": "From November 23, 2026",
+        "key_numbers": [
+          "2789-V",
+          "QL-297",
+          "QL-303"
+        ],
+        "action_required": ""
+      },
+      "ru": {
+        "headline": "Законопроекты об изменениях в Уголовный кодекс и КоАО были объединены",
+        "one_liner": "Законопроекты об усилении ответственности за преступления против мира и безопасности и установлении административной ответственности за несообщение о правонарушениях были объединены в один документ.",
+        "change_type": "organizational",
+        "what_changed": [
+          "Два отдельных законопроекта объединены в один единый проект закона",
+          "Утверждено новое название объединенного законопроекта",
+          "Законопроект включен в проект повестки дня очередного заседания Законодательной палаты"
+        ],
+        "who_affected": "Депутаты Законодательной палаты, юристы и субъекты законотворческой деятельности",
+        "effective_date": "С 23 ноября 2026 года",
+        "key_numbers": [
+          "2789-V",
+          "QL-297",
+          "QL-303"
+        ],
+        "action_required": ""
+      }
+    },
     {
       "doc_id": "-8672953",
       "doc_number": "PQ-429",
