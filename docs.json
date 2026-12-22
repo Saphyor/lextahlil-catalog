@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-22T21:05:29+00:00",
+  "generated_at": "2026-12-22T21:12:22+00:00",
   "channel": "@lextahlil",
   "channel_url": "https://t.me/lextahlil",
-  "total_documents": 3,
+  "total_documents": 11,
   "sectors": [
     {
       "code": "it",
@@ -10,7 +10,7 @@
       "uz": "IT va raqamlashtirish",
       "en": "IT & Digitalization",
       "ru": "IT и цифровизация",
-      "count": 0
+      "count": 3
     },
     {
       "code": "soliq",
@@ -18,7 +18,7 @@
       "uz": "Soliq va moliya",
       "en": "Tax & Finance",
       "ru": "Налоги и финансы",
-      "count": 3
+      "count": 6
     },
     {
       "code": "biznes",
@@ -26,7 +26,7 @@
       "uz": "Biznes va tadbirkorlik",
       "en": "Business & Entrepreneurship",
       "ru": "Бизнес и предпринимательство",
-      "count": 3
+      "count": 9
     },
     {
       "code": "bank",
@@ -34,7 +34,7 @@
       "uz": "Bank va kredit",
       "en": "Banking & Credit",
       "ru": "Банки и кредиты",
-      "count": 0
+      "count": 1
     },
     {
       "code": "talim",
@@ -42,7 +42,7 @@
       "uz": "Taʼlim va fan",
       "en": "Education & Science",
       "ru": "Образование и наука",
-      "count": 0
+      "count": 2
     },
     {
       "code": "tibbiyot",
@@ -50,7 +50,7 @@
       "uz": "Sogʻliqni saqlash",
       "en": "Healthcare",
       "ru": "Здравоохранение",
-      "count": 0
+      "count": 1
     },
     {
       "code": "avto",
@@ -58,7 +58,7 @@
       "uz": "Transport va avto",
       "en": "Transport & Auto",
       "ru": "Транспорт и авто",
-      "count": 0
+      "count": 1
     },
     {
       "code": "uyjoy",
@@ -66,7 +66,7 @@
       "uz": "Uy-joy va qurilish",
       "en": "Housing & Construction",
       "ru": "Жильё и строительство",
-      "count": 0
+      "count": 1
     },
     {
       "code": "mehnat",
@@ -74,7 +74,7 @@
       "uz": "Mehnat va bandlik",
       "en": "Labor & Employment",
       "ru": "Труд и занятость",
-      "count": 0
+      "count": 1
     },
     {
       "code": "ijtimoiy",
@@ -82,7 +82,7 @@
       "uz": "Ijtimoiy himoya",
       "en": "Social Protection",
       "ru": "Социальная защита",
-      "count": 0
+      "count": 2
     },
     {
       "code": "energetika",
@@ -146,10 +146,715 @@
       "uz": "Davlat boshqaruvi",
       "en": "Governance & Law",
       "ru": "Госуправление и право",
-      "count": 2
+      "count": 3
     }
   ],
   "documents": [
+    {
+      "doc_id": "8659643",
+      "doc_number": "",
+      "doc_type": "Oʻzbekiston Respublikasi kambagʻallikni qisqartirish va bandlik vazirining buyrugʻi рег",
+      "title": "Alohida asoslarga koʻra mehnat shartnomasi bekor qilinganda ishdan boʻshatilgan xodimlarga muddatidan oldin pensiya tayinlash tartibi toʻgʻrisidagi yoʻriqnoma, shuningdek unga oʻzgartirishlarni oʻz kuchini yoʻqotgan deb topish toʻgʻrisida",
+      "adopted_date": "10.12.2026",
+      "effective_date": "11.12.2026",
+      "importance": 6,
+      "sector": "mehnat",
+      "secondary_sectors": [
+        "soliq"
+      ],
+      "tags": [
+        "mehnat",
+        "soliq",
+        "mehnatshartnomasi",
+        "muddatidanoldinpensiya",
+        "ishdanboshatish",
+        "yoriqnoma"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8659643",
+      "url_ru": "https://lex.uz/ru/docs/8664212",
+      "url_en": "",
+      "url_uz_cyrl": "https://lex.uz/docs/-8659643",
+      "pdf_url": "https://lex.uz/uz/pdfs/8659643",
+      "telegraph_en_url": "https://telegra.ph/Old-instruction-on-early-retirement-assignment-is-repealed-12-22",
+      "telegraph_ru_url": "https://telegra.ph/Utratila-silu-staraya-instrukciya-o-naznachenii-dosrochnoj-pensii-12-22",
+      "telegram_message_id": 17,
+      "telegram_url": "https://t.me/lextahlil/17",
+      "published_at": "2026-12-22T21:12:19+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Muddatidan oldin pensiya tayinlash bo'yicha eski yo'riqnoma o'z kuchini yo'qotdi",
+        "one_liner": "Alohida asoslarga ko'ra mehnat shartnomasi bekor qilinganda muddatidan oldin pensiya tayinlash tartibini belgilovchi eski idoraviy hujjatlar bekor qilindi.",
+        "change_type": "repeal",
+        "what_changed": [
+          "1998-yilda tasdiqlangan muddatidan oldin pensiya tayinlash tartibi to'g'risidagi yo'riqnoma o'z kuchini yo'qotdi.",
+          "Ushbu yo'riqnomaga keyingi yillarda kiritilgan barcha o'zgartirish va qo'shimchalarni tasdiqlovchi idoraviy buyruqlar bekor qilindi.",
+          "O'zgarishlar Vazirlar Mahkamasining 2026-yil 28-sentabrdagi 519-sonli qaroriga muvofiq amalga oshirildi."
+        ],
+        "who_affected": "Mehnat shartnomasi alohida asoslarga ko'ra bekor qilingan xodimlar va kadrlar bo'limlari",
+        "effective_date": "2026-yil 11-dekabrdan",
+        "key_numbers": [
+          "588-6"
+        ],
+        "action_required": "Muddatidan oldin pensiya tayinlashda Vazirlar Mahkamasining 2026-yil 28-sentabrdagi 519-sonli qaroriga asosan tasdiqlangan ma'muriy reglamentlarga amal qilish lozim."
+      },
+      "en": {
+        "headline": "Old instruction on early retirement assignment is repealed",
+        "one_liner": "Previous departmental acts regulating early retirement for employees dismissed under specific grounds have been annulled.",
+        "change_type": "repeal",
+        "what_changed": [
+          "The instruction on early retirement assignment approved in 1998 was declared invalid.",
+          "All departmental orders introducing amendments to this instruction over the years were canceled.",
+          "The changes were implemented in accordance with the Cabinet of Ministers Resolution No. 519 dated September 28, 2026."
+        ],
+        "who_affected": "Employees dismissed under specific grounds and HR departments",
+        "effective_date": "From December 11, 2026",
+        "key_numbers": [
+          "588-6"
+        ],
+        "action_required": "Administrative regulations approved by Cabinet of Ministers Resolution No. 519 dated September 28, 2026, must be followed for early retirement."
+      },
+      "ru": {
+        "headline": "Утратила силу старая инструкция о назначении досрочной пенсии",
+        "one_liner": "Аннулированы прежние ведомственные акты, регулирующие порядок назначения досрочной пенсии работникам при расторжении трудового договора по особым основаниям.",
+        "change_type": "repeal",
+        "what_changed": [
+          "Признана утратившей силу инструкция о порядке назначения досрочной пенсии, утвержденная в 1998 году.",
+          "Отменены все ведомственные приказы, вносившие изменения и дополнения в данную инструкцию в последующие годы.",
+          "Изменения приняты в соответствии с постановлением Кабинета Министров № 519 от 28 сентября 2026 года."
+        ],
+        "who_affected": "Работники, уволенные по особым основаниям, и отделы кадров",
+        "effective_date": "С 11 декабря 2026 года",
+        "key_numbers": [
+          "588-6"
+        ],
+        "action_required": "При назначении досрочной пенсии необходимо руководствоваться административными регламентами, утвержденными постановлением Кабинета Министров № 519 от 28 сентября 2026 года."
+      }
+    },
+    {
+      "doc_id": "8655082",
+      "doc_number": "",
+      "doc_type": "Oʻzbekiston Respublikasi Urbanizatsiya va uy-joy bozorini barqaror rivojlantirish milliy qoʻmitasi huzuridagi Kadastr agentligi direktorining buyrugʻi рег",
+      "title": "Koʻchmas mulkni texnik inventarizatsiyadan oʻtkazishni tayinlash asoslari va koʻchmas mulkni texnik inventarizatsiyadan oʻtkazish tartibi toʻgʻrisidagi yoʻriqnomaga oʻzgartirish kiritish haqida",
+      "adopted_date": "05.12.2026",
+      "effective_date": "07.12.2026",
+      "importance": 5,
+      "sector": "biznes",
+      "secondary_sectors": [
+        "uyjoy"
+      ],
+      "tags": [
+        "biznes",
+        "uyjoy",
+        "koʻchmasmulk",
+        "texnikinventarizatsiya",
+        "kadastr",
+        "yertoʻla"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8655082",
+      "url_ru": "https://lex.uz/ru/docs/8658457",
+      "url_en": "",
+      "url_uz_cyrl": "https://lex.uz/docs/-8655082",
+      "pdf_url": "https://lex.uz/uz/pdfs/8655082",
+      "telegraph_en_url": "https://telegra.ph/Amendments-made-to-the-instruction-on-technical-inventory-of-immovable-property-12-22",
+      "telegraph_ru_url": "https://telegra.ph/Vneseny-izmeneniya-v-instrukciyu-po-tehnicheskoj-inventarizacii-nedvizhimosti-12-22",
+      "telegram_message_id": 16,
+      "telegram_url": "https://t.me/lextahlil/16",
+      "published_at": "2026-12-22T21:12:13+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Koʻchmas mulkni texnik inventarizatsiya qilish yoʻriqnomasiga oʻzgartirish kiritildi",
+        "one_liner": "Koʻchmas mulkni texnik inventarizatsiyadan oʻtkazish tartibidagi yertoʻlalarga oid qoidaga balandlik mezoni kiritildi.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Yoʻriqnomaning 1-bandidagi yertoʻlalarga oid istnoseklar oʻzgartirildi.",
+          "“Yertoʻlalar bundan mustasno” degan soʻzlar “balandligi 1,8 m dan kam boʻlgan yertoʻlalar bundan mustasno” degan soʻzlar bilan almashtirildi."
+        ],
+        "who_affected": "Koʻchmas mulk egalari, kadastr xizmatlari va tadbirkorlar",
+        "effective_date": "2026-yil 7-dekabr",
+        "key_numbers": [
+          "1,8 m"
+        ],
+        "action_required": "Koʻchmas mulkni texnik inventarizatsiyadan oʻtkazishda yangi balandlik mezonini hisobga olish."
+      },
+      "en": {
+        "headline": "Amendments made to the instruction on technical inventory of immovable property",
+        "one_liner": "A height criterion was introduced for basements in the procedure for technical inventory of immovable property.",
+        "change_type": "amendment",
+        "what_changed": [
+          "The exception provision regarding basements in clause 1 of the instruction was amended.",
+          "The words 'excluding basements' were replaced with 'excluding basements with a height of less than 1.8 m'."
+        ],
+        "who_affected": "Owners of immovable property, cadastral services, and businesses",
+        "effective_date": "December 7, 2026",
+        "key_numbers": [
+          "1.8 m"
+        ],
+        "action_required": "Take into account the new height criterion when conducting technical inventory of immovable property."
+      },
+      "ru": {
+        "headline": "Внесены изменения в инструкцию по технической инвентаризации недвижимости",
+        "one_liner": "В порядок технической инвентаризации объектов недвижимости добавлен критерий высоты для подвальных помещений.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Изменено положение о подвалах в пункте 1 инструкции.",
+          "Слова «за исключением подвалов» заменены на «за исключением подвалов высотой менее 1,8 м»."
+        ],
+        "who_affected": "Владельцы недвижимости, кадастровые службы и предприниматели",
+        "effective_date": "7 декабря 2026 года",
+        "key_numbers": [
+          "1,8 м"
+        ],
+        "action_required": "Учитывать новый критерий высоты при проведении технической инвентаризации недвижимости."
+      }
+    },
+    {
+      "doc_id": "-8655113",
+      "doc_number": "664",
+      "doc_type": "Oʻzbekiston Respublikasi Vazirlar Mahkamasining qarori",
+      "title": "Shahar yoʻlovchilar transportidan bepul foydalanish tizimini yanada takomillashtirishga doir chora-tadbirlar toʻgʻrisida",
+      "adopted_date": "04.12.2026",
+      "effective_date": "07.12.2026",
+      "importance": 8,
+      "sector": "ijtimoiy",
+      "secondary_sectors": [
+        "avto",
+        "it"
+      ],
+      "tags": [
+        "ijtimoiy",
+        "avto",
+        "it",
+        "ijtimoiykarta",
+        "bepultransport",
+        "imtiyozlar"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8655113",
+      "url_ru": "https://lex.uz/ru/docs/8658965",
+      "url_en": "https://lex.uz/en/docs/8658967",
+      "url_uz_cyrl": "https://lex.uz/docs/8655113",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8655113",
+      "telegraph_en_url": "https://telegra.ph/664-Free-travel-in-city-transport-will-be-provided-exclusively-via-social-cards-12-22",
+      "telegraph_ru_url": "https://telegra.ph/664-Besshumnyj-proezd-v-gorodskom-transporte-perevoditsya-na-socialnye-karty-12-22",
+      "telegram_message_id": 15,
+      "telegram_url": "https://t.me/lextahlil/15",
+      "published_at": "2026-12-22T21:12:07+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Shahar transportida bepul yurish faqat ijtimoiy karta orqali amalga oshiriladi",
+        "one_liner": "2027-yil 1-martdan boshlab shahar yoʻlovchilar transportida imtiyozli yurish faqat ijtimoiy karta asosida taqdim etiladi va eskicha transport kartalarini berish toʻxtatiladi.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Shahar yoʻlovchilar transportida ayrim toifadagi fuqarolarga bepul yurish huquqi faqat ijtimoiy karta orqali amalga oshirilishi belgilandi.",
+          "Transport vazirligi tomonidan imtiyozli transport kartalarini berish amaliyoti tugatildi.",
+          "Muddatli harbiy xizmatchilar va kontrakt boʻyicha oddiy askar hamda serjantlar harbiy guvohnomasi yoki shaxsiy guvohnomasi orqali bepul yurish huquqidan foydalanishi belgilandi."
+        ],
+        "who_affected": "Shahar yoʻlovchilar transportida bepul yurish huquqiga ega boʻlgan fuqarolar, harbiy xizmatchilar, Transport vazirligi va mutasaddi idoralar.",
+        "effective_date": "2027-yil 1-martdan boshlab (qarorning oʻzi 2026-yil 7-dekabrdan kuchga kirgan).",
+        "key_numbers": [
+          "2027-yil 1-mart"
+        ],
+        "action_required": "Imtiyozli toifadagi fuqarolar shahar transportidan bepul foydalanishlari uchun ijtimoiy kartani rasmiylashtirib olishlari lozim."
+      },
+      "en": {
+        "headline": "Free travel in city transport will be provided exclusively via social cards",
+        "one_liner": "Starting March 1, 2027, free travel rights in urban passenger transport will be implemented solely through social cards, and issuing old transport cards will cease.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Free travel rights for certain categories of citizens in urban passenger transport will be executed exclusively via social cards.",
+          "The practice of issuing preferential transport cards by the Ministry of Transport has been terminated.",
+          "Active-duty military servicemen and contract privates and sergeants will use military IDs or personal IDs to exercise their free travel rights."
+        ],
+        "who_affected": "Citizens entitled to free travel in urban transport, military personnel, the Ministry of Transport, and relevant state agencies.",
+        "effective_date": "March 1, 2027 (the resolution itself entered into force on December 7, 2026).",
+        "key_numbers": [
+          "March 1, 2027"
+        ],
+        "action_required": "Eligible citizens should obtain a social card to use free urban transport services."
+      },
+      "ru": {
+        "headline": "Бесшумный проезд в городском транспорте переводится на социальные карты",
+        "one_liner": "С 1 марта 2027 года бесплатный проезд в городском пассажирском транспорте будет осуществляться исключительно через социальные карты, а выдача старых транспортных карт прекращается.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Право на бесплатный проезд определенных категорий граждан в городском пассажирском транспорте будет реализовываться только через социальную карту.",
+          "Прекращена практика выдачи льготных транспортных карт Министерством транспорта.",
+          "Военнослужащие срочной военной службы и военнослужащие по контракту рядового и сержантского состава пользуются правом бесплатного проезда по военному или личному удостоверению."
+        ],
+        "who_affected": "Граждане, имеющие право на бесплатный проезд в городском транспорте, военнослужащие, Министерство транспорта и профильные ведомства.",
+        "effective_date": "С 1 марта 2027 года (само постановление вступило в силу 7 декабря 2026 года).",
+        "key_numbers": [
+          "1 марта 2027 года"
+        ],
+        "action_required": "Гражданам льготных категорий необходимо оформить социальную карту для бесплатного пользования городским транспортом."
+      }
+    },
+    {
+      "doc_id": "-8678070",
+      "doc_number": "PQ-426",
+      "doc_type": "Oʻzbekiston Respublikasi Prezidentining qarori",
+      "title": "Tibbiyot va farmatsevtika xodimlarini qoʻllab-quvvatlashning qoʻshimcha choralari toʻgʻrisida",
+      "adopted_date": "17.12.2026",
+      "effective_date": "22.12.2026",
+      "importance": 9,
+      "sector": "tibbiyot",
+      "secondary_sectors": [
+        "biznes",
+        "ijtimoiy"
+      ],
+      "tags": [
+        "tibbiyot",
+        "biznes",
+        "ijtimoiy",
+        "shifokor",
+        "imtiyoz",
+        "kredit",
+        "startap"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8678070",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8678070",
+      "telegraph_en_url": "https://telegra.ph/PQ-426-Additional-support-measures-for-medical-and-pharmaceutical-workers-12-22",
+      "telegraph_ru_url": "https://telegra.ph/PQ-426-Dopolnitelnye-mery-podderzhki-medicinskih-i-farmacevticheskih-rabotnikov-12-22",
+      "telegram_message_id": 14,
+      "telegram_url": "https://t.me/lextahlil/14",
+      "published_at": "2026-12-22T21:12:00+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Tibbiyot va farmatsevtika xodimlarini qo'llab-quvvatlash chora-tadbirlari",
+        "one_liner": "Tibbiyot xodimlariga ipoteka, ta'lim krediti, ustamalar va majburiy sug'urta tizimi joriy etiladi.",
+        "change_type": "new",
+        "what_changed": [
+          "Ipoteka krediti boshlang'ich badalining 25 foizi (bazaviy hisoblash miqdorining 50 barobaridan oshmagan qismi) Jamg'arma mablag'lari hisobidan qoplab beriladi.",
+          "Olis va chekka hududlarda ishlayotgan shifokorlarga 50 million so'm bir martalik kompensatsiya va bazaviy hisoblash miqdorining 10 barobari miqdorida oylik ustama beriladi.",
+          "2027 yil 1 sentyabrdan tibbiyot xodimlarining kasbiy javobgarligini majburiy sug'urta qilish tizimi joriy etiladi."
+        ],
+        "who_affected": "Davlat tibbiyot muassasalari shifokorlari, farmatsevtika xodimlari va yosh mutaxassislar.",
+        "effective_date": "2027 yil 1 yanvardan (ayrim bandlar 2027 yil 1 sentyabrdan)",
+        "key_numbers": [
+          "25 foiz",
+          "50 barobar",
+          "1000 nafar",
+          "500 nafar",
+          "50 million so'm",
+          "10 barobar"
+        ],
+        "action_required": "Tibbiyot muassasalari xodimlari belgilangan imtiyozlar, ipoteka kompensatsiyalari va startap tanlovlarida qatnashish uchun tegishli tashkilotlarga murojaat qilishlari mumkin."
+      },
+      "en": {
+        "headline": "Additional support measures for medical and pharmaceutical workers",
+        "one_liner": "Mortgage, education loans, salary bonuses, and mandatory professional liability insurance are introduced for medical staff.",
+        "change_type": "new",
+        "what_changed": [
+          "25% of the initial mortgage loan payment (up to 50 times the base calculation amount) will be covered from Fund resources.",
+          "Doctors working in remote areas receive a one-time compensation of 50 million sums and monthly bonuses equal to 10 times the base calculation amount.",
+          "A mandatory professional liability insurance system for medical workers will be introduced starting September 1, 2027."
+        ],
+        "who_affected": "Doctors, pharmaceutical workers, and young specialists in state medical institutions.",
+        "effective_date": "January 1, 2027 (some provisions from September 1, 2027)",
+        "key_numbers": [
+          "25%",
+          "50 times",
+          "1000 people",
+          "500 people",
+          "50 million sums",
+          "10 times"
+        ],
+        "action_required": "Medical staff can apply to relevant organizations to benefit from mortgage compensations, bonuses, and startup programs."
+      },
+      "ru": {
+        "headline": "Дополнительные меры поддержки медицинских и фармацевтических работников",
+        "one_liner": "Для медиков вводятся компенсации по ипотеке, образовательным кредитам, надбавки и обязательное страхование.",
+        "change_type": "new",
+        "what_changed": [
+          "25% первоначального взноса по ипотечному кредиту (не превышающее 50-кратного размера БРВ) покрывается за счет средств Фонда.",
+          "Врачи, работающие в отдаленных районах, получают единовременную компенсацию в размере 50 млн сумов и ежемесячную надбавку в 10-кратном размере БРВ.",
+          "С 1 сентября 2027 года вводится система обязательного страхования профессиональной ответственности медицинских работников."
+        ],
+        "who_affected": "Работники государственных медицинских учреждений, фармацевты и молодые специалисты.",
+        "effective_date": "С 1 января 2027 года (отдельные нормы с 1 сентября 2027 года)",
+        "key_numbers": [
+          "25%",
+          "50 раз",
+          "1000 человек",
+          "500 человек",
+          "50 млн сумов",
+          "10 раз"
+        ],
+        "action_required": "Медицинским работникам следует обращаться в уполномоченные органы для получения ипотечных компенсаций, надбавок и участия в стартап-программах."
+      }
+    },
+    {
+      "doc_id": "-8662934",
+      "doc_number": "PF-265",
+      "doc_type": "Oʻzbekiston Respublikasi Prezidentining Farmoni",
+      "title": "Maktabgacha va umumiy oʻrta taʼlimni yanada rivojlantirish hamda sohada nodavlat sektorni qoʻllab-quvvatlash boʻyicha qoʻshimcha chora-tadbirlar toʻgʻrisida",
+      "adopted_date": "10.12.2026",
+      "effective_date": "14.12.2026",
+      "importance": 9,
+      "sector": "talim",
+      "secondary_sectors": [
+        "biznes",
+        "soliq"
+      ],
+      "tags": [
+        "talim",
+        "biznes",
+        "soliq",
+        "taʼlim",
+        "maktab",
+        "bogʻcha",
+        "nodavlatsektor",
+        "vaucher"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8662934",
+      "url_ru": "https://lex.uz/ru/docs/8662950",
+      "url_en": "https://lex.uz/en/docs/8672728",
+      "url_uz_cyrl": "https://lex.uz/docs/8662934",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8662934",
+      "telegraph_en_url": "https://telegra.ph/PF-265-Measures-for-the-development-of-preschool-and-secondary-education-and-support-for-the-non-state-sector-12-22",
+      "telegraph_ru_url": "https://telegra.ph/PF-265-Mery-po-razvitiyu-doshkolnogo-i-obshchego-srednego-obrazovaniya-i-podderzhke-negosudarstvennogo-sektora-12-22",
+      "telegram_message_id": 13,
+      "telegram_url": "https://t.me/lextahlil/13",
+      "published_at": "2026-12-22T21:11:46+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Maktabgacha va umumiy oʻrta taʼlimni rivojlantirish hamda nodavlat sektorni qoʻllab-quvvatlash chora-tadbirlari",
+        "one_liner": "Taʼlimda yagona baholash tizimi, vaucher asosida malaka oshirish va nodavlat taʼlim tashkilotlari uchun keng imtiyozlar joriy etiladi.",
+        "change_type": "new",
+        "what_changed": [
+          "Oʻquvchilar uchun 4, 7, 9 va 11-sinflarda bosqichma-bosqich yagona baholash hamda imtihonlar tizimi joriy etiladi.",
+          "2027/2028 oʻquv yilidan Sirdaryo va Xorazm viloyatlarida pedagoglar uchun vaucher asosida malaka oshirish tizimi tajriba tariqasida boshlanadi.",
+          "Nodavlat umumiy oʻrta taʼlim tashkilotlarini qoʻllab-quvvatlash uchun hududlar toifalanib, imtiyozli kreditlar, subsidiyalar va soliq imtiyozlari beriladi."
+        ],
+        "who_affected": "Maktabgacha va umumiy oʻrta taʼlim tashkilotlari oʻquvchilari, oʻqituvchilar, rahbar kadrlar va nodavlat taʼlim xizmatlarini koʻrsatuvchi tadbirkorlar.",
+        "effective_date": "2026-yil 14-dekabr (ayrim bandlar 2027-yil va 2027/2028 oʻquv yilidan boshlab kuchga kiradi).",
+        "key_numbers": [
+          "30 million soʻm (Yetakchi oʻqituvchi mukofoti)",
+          "1,5 milliard soʻm gacha (Subsidiya)",
+          "6 million soʻmgacha (Ota-onalar uchun JShDSdan ozod qilinadigan summa)",
+          "7 yil (Imtiyozli kredit muddati)"
+        ],
+        "action_required": "Pedagoglar, rahbarlar va nodavlat taʼlim tashkilotlari rahbarlari yangi tartiblar, reyestrlar va ochiq tanlov tizimlarida qatnashish shartlari bilan tanishib chiqishlari kerak."
+      },
+      "en": {
+        "headline": "Measures for the development of preschool and secondary education and support for the non-state sector",
+        "one_liner": "A unified assessment system, voucher-based teacher training, and broad incentives for non-state educational organizations are being introduced.",
+        "change_type": "new",
+        "what_changed": [
+          "A unified student assessment and examination system is introduced for grades 4, 7, 9, and 11 on a pilot basis.",
+          "Starting from the 2027/2028 academic year, a voucher-based teacher professional development system will be piloted in the Syrdarya and Khorezm regions.",
+          "Non-state general secondary educational organizations will be supported through categorization of regions, offering soft loans, subsidies, and tax exemptions."
+        ],
+        "who_affected": "Students, teachers, administrative staff of preschool and secondary schools, and entrepreneurs in the non-state education sector.",
+        "effective_date": "December 14, 2026 (certain provisions take effect starting in 2027 and the 2027/2028 academic year).",
+        "key_numbers": [
+          "30 million soums (Leading teacher award)",
+          "Up to 1.5 billion soums (Subsidy)",
+          "Up to 6 million soums (Monthly income tax exemption for parents)",
+          "7 years (Soft loan term)"
+        ],
+        "action_required": "Teachers, school leaders, and non-state education providers should review the new regulations, registries, and open competition terms."
+      },
+      "ru": {
+        "headline": "Меры по развитию дошкольного и общего среднего образования и поддержке негосударственного сектора",
+        "one_liner": "Внедряются единая система оценивания, ваучерная система повышения квалификации учителей и широкие льготы для негосударственных образовательных организаций.",
+        "change_type": "new",
+        "what_changed": [
+          "Поэтапно вводится единая система оценивания и экзаменов для учащихся 4, 7, 9 и 11 классов.",
+          "С 2027/2028 учебного года в Сырдарьинской и Хорезмской областях в качестве эксперимента вводится система повышения квалификации педагогов на основе ваучеров.",
+          "Для поддержки негосударственных общеобразовательных организаций вводится категоризация регионов с предоставлением льготных кредитов, субсидий и налоговых льгот."
+        ],
+        "who_affected": "Учащиеся и педагоги дошкольных и общеобразовательных организаций, руководтящие кадры, а также предприниматели в сфере негосударственного образования.",
+        "effective_date": "14 декабря 2026 года (дельные положения вступают в силу в 2027 году и с 2027/2028 учебного года).",
+        "key_numbers": [
+          "30 млн сумов (премия ведущему учителю)",
+          "До 1,5 млрд сумов (субсидия)",
+          "До 6 млн сумов (сумма освобождения от НДФЛ для родителей)",
+          "7 лет (срок льготного кредита)"
+        ],
+        "action_required": "Педагогам, руководителям и представителям негосударственного секторов следует ознакомиться с новыми правилами, реестрами и условиями открытых конкурсов."
+      }
+    },
+    {
+      "doc_id": "-8669174",
+      "doc_number": "680",
+      "doc_type": "Oʻzbekiston Respublikasi Vazirlar Mahkamasining qarori",
+      "title": "Bojxona maʼmuriyatchiligi va tashqi savdo tartibotlari yanada soddalashtirilishi munosabati bilan Vazirlar Mahkamasining 2025-yil 6-noyabrdagi 700-son qarori bilan tasdiqlangan Bojxona auditini oʻtkazish tartibi toʻgʻrisidagi nizomga oʻzgartirish kiritish haqida",
+      "adopted_date": "15.12.2026",
+      "effective_date": "17.03.2027",
+      "importance": 8,
+      "sector": "biznes",
+      "secondary_sectors": [
+        "soliq",
+        "davlat"
+      ],
+      "tags": [
+        "biznes",
+        "soliq",
+        "davlat",
+        "bojxonaauditi",
+        "tashqisavdo",
+        "tadbirkorlik",
+        "maslahatchiauditor"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8669174",
+      "url_ru": "https://lex.uz/ru/docs/8675788",
+      "url_en": "https://lex.uz/en/docs/8675790",
+      "url_uz_cyrl": "https://lex.uz/docs/8669174",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8669174",
+      "telegraph_en_url": "https://telegra.ph/680-Customs-audit-procedures-simplified-with-a-new-regulation-approved-12-22",
+      "telegraph_ru_url": "https://telegra.ph/680-Utverzhden-novyj-poryadok-provedeniya-tamozhennogo-audita-i-uproshcheny-procedury-12-22",
+      "telegram_message_id": 12,
+      "telegram_url": "https://t.me/lextahlil/12",
+      "published_at": "2026-12-22T21:11:36+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Bojxona auditini oʻtkazish tartibi soddalashtirilib, yangi nizom tasdiqlandi",
+        "one_liner": "Tashqi iqtisodiy faoliyat qatnashchilari uchun bojxona auditini oʻtkazish boʻyicha yangi tartib, turlar va “maslahatchi-auditor” tamoyili joriy etildi.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Bojxona organlari va tadbirkorlar oʻrtasidagi hamkorlik “maslahatchi-auditor” tamoyili asosida yoʻlga qoʻyilib, xatolarni ixtiyoriy bartaraf etish imkoniyati berildi.",
+          "Bojxona auditi rejali va rejadan tashqari koʻrinishlarga, shuningdek kompleks, maqsadli va individual turlarga ajratildi.",
+          "Audit natijalari boʻyicha ijobiy baholangan tadbirkorlar ragʻbatlantirilishi, salbiy baholanganlar boʻyicha esa nazorat kuchaytirilishi belgilandi."
+        ],
+        "who_affected": "Tashqi iqtisodiy faoliyat bilan shugʻullanuvchi tadbirkorlik subyektlari, deklarantlar, tashuvchilar va bojxona brokerlari.",
+        "effective_date": "2027-yil 17-mart",
+        "key_numbers": [
+          "2026-yil 15-dekabr",
+          "680-son",
+          "2027-yil 17-mart"
+        ],
+        "action_required": "Tashqi savdo operatsiyalarini amalga oshiruvchi tadbirkorlar bojxona auditining yangi turlari, talablari va baholash mezonlari bilan tanishib chiqishlari zarur."
+      },
+      "en": {
+        "headline": "Customs audit procedures simplified with a new regulation approved",
+        "one_liner": "A new procedure, types, and the 'consultant-auditor' principle for conducting customs audits were introduced for foreign economic activity participants.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Cooperation between customs authorities and entrepreneurs was established based on the 'consultant-auditor' principle, allowing voluntary elimination of errors.",
+          "Customs audits were divided into planned and unscheduled forms, as well as complex, targeted, and individual types.",
+          "Entrepreneurs with positive evaluations based on audit results will be incentivized, while control over those with negative evaluations will be tightened."
+        ],
+        "who_affected": "Business entities engaged in foreign economic activity, declarants, carriers, and customs brokers.",
+        "effective_date": "March 17, 2027",
+        "key_numbers": [
+          "December 15, 2026",
+          "No. 680",
+          "March 17, 2027"
+        ],
+        "action_required": "Entrepreneurs engaged in foreign trade operations must familiarize themselves with the new types, requirements, and evaluation criteria of customs audits."
+      },
+      "ru": {
+        "headline": "Утвержден новый порядок проведения таможенного аудита и упрощены процедуры",
+        "one_liner": "Для участников ВЭД внедрены новый порядок, виды таможенного аудита и принцип «консультант-аудитор».",
+        "change_type": "amendment",
+        "what_changed": [
+          "Взаимодействие между таможенными органами и предпринимателями налажено на основе принципа «консультант-аудитор» с возможностью добровольного устранения ошибок.",
+          "Таможенный аудит подразделен на плановый и внеплановый, а также на комплексный, целевой и индивидуальный виды.",
+          "Предусмотрено стимулирование предпринимателей, получивших положительную оценку по итогам аудита, и усиление контроля в отношении получивших отрицательную оценку."
+        ],
+        "who_affected": "Субъекты предпринимательства, осуществляющие внешнеэкономическую деятельность, декларанты, перевозчики и таможенные брокеры.",
+        "effective_date": "17 марта 2027 года",
+        "key_numbers": [
+          "15 декабря 2026 года",
+          "№ 680",
+          "17 марта 2027 года"
+        ],
+        "action_required": "Предпринимателям, осуществляющим внешнеторговую деятельность, необходимо ознакомиться с новыми видами, требованиями и критериями оценки таможенного аудита."
+      }
+    },
+    {
+      "doc_id": "8668016",
+      "doc_number": "",
+      "doc_type": "Oʻzbekiston Respublikasi Markaziy banki boshqaruvining qarori рег",
+      "title": "Oʻzbekiston Respublikasi Markaziy banki nazorati ostidagi tashkilotlarning axborotlashtirish obyektlarini axborot xavfsizligi va kiberxavfsizlik auditidan oʻtkazish tartibi toʻgʻrisidagi nizomni tasdiqlash haqida",
+      "adopted_date": "15.12.2026",
+      "effective_date": "17.03.2027",
+      "importance": 9,
+      "sector": "bank",
+      "secondary_sectors": [
+        "biznes",
+        "it"
+      ],
+      "tags": [
+        "bank",
+        "biznes",
+        "it",
+        "kiberxavfsizlik",
+        "audit",
+        "markaziybank",
+        "kredittashkilotlari",
+        "tolovtizimi"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8668016",
+      "url_ru": "https://lex.uz/ru/docs/8674331",
+      "url_en": "",
+      "url_uz_cyrl": "https://lex.uz/docs/-8668016",
+      "pdf_url": "https://lex.uz/uz/pdfs/8668016",
+      "telegraph_en_url": "https://telegra.ph/Procedure-for-cybersecurity-audit-of-organizations-under-Central-Bank-control-approved-12-22",
+      "telegraph_ru_url": "https://telegra.ph/Utverzhden-poryadok-kiberbezopasnogo-audita-organizacij-pod-kontrolem-Centrobanka-12-22",
+      "telegram_message_id": 11,
+      "telegram_url": "https://t.me/lextahlil/11",
+      "published_at": "2026-12-22T21:11:25+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Markaziy bank nazoratidagi tashkilotlarni kiberxavfsizlik auditidan o'tkazish tartibi tasdiqlandi",
+        "one_liner": "Kredit va to'lov tashkilotlari, valyuta birjalari hamda kredit byurolarining axborotlashtirish obyektlarini kiberxavfsizlik auditidan o'tkazish tartibi belgilandi.",
+        "change_type": "new",
+        "what_changed": [
+          "Markaziy bank nazoratidagi tashkilotlarda axborot xavfsizligi va kiberxavfsizlik auditini o'tkazish tartibi tasdiqlandi.",
+          "Audit Markaziy bank tomonidan murojaat asosida yoki har yili 1-fevralgacha tasdiqlanadigan reja-grafikka muvofiq o'tkaziladi.",
+          "Aniqlangan kamchiliklar xavflilik darajasiga qarab o'ta yuqori, yuqori, o'rta va past darajalarga bo'linib, ularni bartaraf etish muddatlari belgilandi."
+        ],
+        "who_affected": "Markaziy bank nazorati ostidagi kredit va to'lov tashkilotlari, to'lov tizimi operatorlari, valyuta birjalari hamda kredit byurolari.",
+        "effective_date": "2027-yil 17-martdan boshlab kuchga kiradi (rasmiy e'lon qilingan kundan e'tiboran uch oydan keyin).",
+        "key_numbers": [
+          "3995-son",
+          "17.03.2027",
+          "30 ish kuni",
+          "20 ish kuni"
+        ],
+        "action_required": "Nazorat ostidagi tashkilotlar o'z axborotlashtirish obyektlarini kiberxavfsizlik talablariga muvofiqlashtirishi va audit jarayonlari uchun shart-sharoit yaratishi shart."
+      },
+      "en": {
+        "headline": "Procedure for cybersecurity audit of organizations under Central Bank control approved",
+        "one_liner": "The procedure for conducting cybersecurity and information security audits of credit and payment organizations, payment system operators, currency exchanges, and credit bureaus has been established.",
+        "change_type": "new",
+        "what_changed": [
+          "The procedure for conducting information security and cybersecurity audits of organizations under the Central Bank's control was approved.",
+          "Audits are conducted by the Central Bank based on applications or an approved schedule by February 1 of each year.",
+          "Identified deficiencies are categorized into critical, high, medium, and low levels with established deadlines for remediation."
+        ],
+        "who_affected": "Credit and payment organizations, payment system operators, currency exchanges, and credit bureaus under the control of the Central Bank.",
+        "effective_date": "Takes effect on March 17, 2027 (three months after official publication).",
+        "key_numbers": [
+          "3995",
+          "17.03.2027",
+          "30 working days",
+          "20 working days"
+        ],
+        "action_required": "Supervised organizations must align their informatization objects with cybersecurity requirements and ensure conditions for audit processes."
+      },
+      "ru": {
+        "headline": "Утвержден порядок кибербезопасного аудита организаций под контролем Центробанка",
+        "one_liner": "Установлен порядок проведения аудита информационной безопасности и кибербезопасности кредитных и платежных организаций, операторов платежных систем, валютных бирж и кредитных бюро.",
+        "change_type": "new",
+        "what_changed": [
+          "Утвержден порядок проведения аудита информационной безопасности и кибербезопасности объектов информатизации поднадзорных организаций.",
+          "Аудит проводится Центробанком на основании обращений или по утвержденному графику ежегодно до 1 февраля.",
+          "Выявленные недостатки подразделяются на уровни (особо высокий, высокий, средний, низкий) с установлением конкретных сроков их устранения."
+        ],
+        "who_affected": "Кредитные и платежные организации, операторы платежных систем, валютные биржи и кредитные бюро, находящиеся под контролем Центрального банка.",
+        "effective_date": "Вступает в силу с 17 марта 2027 года (через три месяца со дня официального опубликования).",
+        "key_numbers": [
+          "3995",
+          "17.03.2027",
+          "30 рабочих дней",
+          "20 рабочих дней"
+        ],
+        "action_required": "Поднадзорным организациям необходимо привести свои объекты информатизации в соответствие с требованиями кибербезопасности и обеспечить условия для проведения аудита."
+      }
+    },
+    {
+      "doc_id": "-8663348",
+      "doc_number": "PQ-419",
+      "doc_type": "Oʻzbekiston Respublikasi Prezidentining qarori",
+      "title": "Raqamli taʼlimni rivojlantirish va sunʼiy intellekt texnologiyalarini keng joriy etish chora-tadbirlari toʻgʻrisida",
+      "adopted_date": "10.12.2026",
+      "effective_date": "14.12.2026",
+      "importance": 9,
+      "sector": "talim",
+      "secondary_sectors": [
+        "it",
+        "biznes"
+      ],
+      "tags": [
+        "talim",
+        "it",
+        "biznes",
+        "suniyintellekt",
+        "raqamlitalim",
+        "informatika",
+        "ustama",
+        "stipendiya"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8663348",
+      "url_ru": "https://lex.uz/ru/docs/8663357",
+      "url_en": "https://lex.uz/en/docs/8666879",
+      "url_uz_cyrl": "https://lex.uz/docs/8663348",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8663348",
+      "telegraph_en_url": "https://telegra.ph/PQ-419-Measures-for-developing-digital-education-and-artificial-intelligence-technologies-12-22",
+      "telegraph_ru_url": "https://telegra.ph/PQ-419-Mery-po-razvitiyu-cifrovogo-obrazovaniya-i-tehnologij-iskusstvennogo-intellekta-12-22",
+      "telegram_message_id": 10,
+      "telegram_url": "https://t.me/lextahlil/10",
+      "published_at": "2026-12-22T21:11:18+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Raqamli taʼlim va sunʼiy intellekt texnologiyalarini rivojlantirish chora-tadbirlari",
+        "one_liner": "Taʼlim tizimida sunʼiy intellekt va raqamli texnologiyalarni keng joriy etish, oʻqituvchilar va iqtidorli yoshlarni moddiy qoʻllab-quvvatlash tartiblari belgilandi.",
+        "change_type": "new",
+        "what_changed": [
+          "Informatika fani oʻqituvchilari uchun milliy sertifikatlash tizimi joriy etilib, sertifikatga ega oʻqituvchilarning bazaviy tarif stavkasiga 50 foiz oylik ustama toʻlanadi.",
+          "2027-yil 1-martdan boshlab 10 ming nafar iqtidorli yoshga noutbuk xarid qilish qiymatining 50 foizi (BHMning 20 baravarigacha) qoplab beriladigan “Mening birinchi noutbukim” tashabbusi boshlanadi.",
+          "Sunʼiy intellekt va AKT yoʻnalishidagi iqtidorli talabalar uchun Muhammad al-Xorazmiy nomidagi davlat stipendiyasi taʼsis etildi."
+        ],
+        "who_affected": "Umumiy oʻrta taʼlim muassasalari va oliy taʼlim tashkilotlari oʻqituvchilari, oʻquvchilar, talabalar hamda IT oʻquv markazlari mentorlari.",
+        "effective_date": "2026-yil 14-dekabrdan kuchga kiradi (ayrim bandlar 2027-yildan boshlab bosqichma-bosqich amalga oshiriladi).",
+        "key_numbers": [
+          "50%",
+          "800 BHM",
+          "5 million",
+          "10 ming",
+          "20 BHM",
+          "50 million AQSH dollari"
+        ],
+        "action_required": "Informatika oʻqituvchilari milliy sertifikat olishga tayyorgarlik koʻrishi, iqtidorli yoshlar esa raqamli taʼlim loyihalarida qatnashishi mumkin."
+      },
+      "en": {
+        "headline": "Measures for developing digital education and artificial intelligence technologies",
+        "one_liner": "Procedures for introducing AI and digital technologies in education and providing financial support for teachers and talented youth were established.",
+        "change_type": "new",
+        "what_changed": [
+          "A national certification system for computer science teachers is introduced, providing a 50% monthly bonus to the base tariff rate for certified teachers.",
+          "Starting March 1, 2027, the 'My First Laptop' initiative will cover 50% of the purchase price (up to 20 times the baseline calculation amount) of laptops for 10,000 talented youths.",
+          "The Muhammad al-Khwarizmi State Scholarship was established for talented students in AI and ICT fields."
+        ],
+        "who_affected": "Teachers of secondary and higher education institutions, pupils, students, and IT training center mentors.",
+        "effective_date": "Takes effect on December 14, 2026 (certain provisions are implemented gradually from 2027).",
+        "key_numbers": [
+          "50%",
+          "800 BCA",
+          "5 million",
+          "10,000",
+          "20 BCA",
+          "50 million USD"
+        ],
+        "action_required": "Computer science teachers should prepare for national certification, and talented youth can participate in digital education projects."
+      },
+      "ru": {
+        "headline": "Меры по развитию цифрового образования и технологий искусственного интеллекта",
+        "one_liner": "Установлен порядок внедрения ИИ и цифровых технологий в образование, а также финансовой поддержки педагогов и талантливой молодежи.",
+        "change_type": "new",
+        "what_changed": [
+          "Вводится национальная система сертификации учителей информатики, предусматривающая выплату ежемесячной надбавки в размере 50% к базовой тарифной ставке сертифицированным преподавателям.",
+          "С 1 марта 2027 года запускается инициатива «Мой первый ноутбук», покрывающая 50% стоимости приобретения ноутбуков (до 20 базовых расчетных величин) для 10 тысяч талантливых молодых людей.",
+          "Учреждена государственная стипендия имени Мухаммада ал-Хоразми для талантливых студентов в сфере ИИ и ИКТ."
+        ],
+        "who_affected": "Преподаватели школ и вузов, учащиеся, студенты и менторы IT-учебных центров.",
+        "effective_date": "Вступает в силу 14 декабря 2026 года (отдельные положения внедряются поэтапно с 2027 года).",
+        "key_numbers": [
+          "50%",
+          "800 БРВ",
+          "5 миллионов",
+          "10 тысяч",
+          "20 БРВ",
+          "50 миллионов долларов США"
+        ],
+        "action_required": "Учителям информатики следует подготовиться к национальной сертификации, а талантливой молодежи — участвовать в проектах цифрового образования."
+      }
+    },
     {
       "doc_id": "-8673283",
       "doc_number": "O‘RQ-1208",
