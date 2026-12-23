@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23T11:58:33+00:00",
+  "generated_at": "2026-12-23T18:53:23+00:00",
   "channel": "@lextahlil",
   "channel_url": "https://t.me/lextahlil",
-  "total_documents": 26,
+  "total_documents": 36,
   "sectors": [
     {
       "code": "it",
@@ -26,7 +26,7 @@
       "uz": "Biznes va tadbirkorlik",
       "en": "Business & Entrepreneurship",
       "ru": "Бизнес и предпринимательство",
-      "count": 18
+      "count": 22
     },
     {
       "code": "bank",
@@ -50,7 +50,7 @@
       "uz": "Sogʻliqni saqlash",
       "en": "Healthcare",
       "ru": "Здравоохранение",
-      "count": 2
+      "count": 3
     },
     {
       "code": "avto",
@@ -58,7 +58,7 @@
       "uz": "Transport va avto",
       "en": "Transport & Auto",
       "ru": "Транспорт и авто",
-      "count": 2
+      "count": 5
     },
     {
       "code": "uyjoy",
@@ -130,7 +130,7 @@
       "uz": "Sud va advokatura",
       "en": "Courts & Bar",
       "ru": "Суд и адвокатура",
-      "count": 2
+      "count": 3
     },
     {
       "code": "jinoyat",
@@ -138,7 +138,7 @@
       "uz": "Jinoyat va JPK",
       "en": "Criminal Law & Procedure",
       "ru": "Уголовное право и УПК",
-      "count": 1
+      "count": 4
     },
     {
       "code": "prokuratura",
@@ -146,7 +146,7 @@
       "uz": "Prokuratura va tergov",
       "en": "Prosecution & Investigation",
       "ru": "Прокуратура и следствие",
-      "count": 1
+      "count": 2
     },
     {
       "code": "kodeks",
@@ -154,7 +154,7 @@
       "uz": "Kodekslar va nazariya",
       "en": "Codes & Legal Theory",
       "ru": "Кодексы и теория права",
-      "count": 4
+      "count": 7
     },
     {
       "code": "xalqaro",
@@ -162,7 +162,7 @@
       "uz": "Xalqaro munosabatlar",
       "en": "International Relations",
       "ru": "Международные отношения",
-      "count": 0
+      "count": 3
     },
     {
       "code": "davlat",
@@ -170,10 +170,832 @@
       "uz": "Davlat boshqaruvi",
       "en": "Governance & Law",
       "ru": "Госуправление и право",
-      "count": 8
+      "count": 16
     }
   ],
   "documents": [
+    {
+      "doc_id": "-8680796",
+      "doc_number": "696",
+      "doc_type": "Oʻzbekiston Respublikasi Vazirlar Mahkamasining qarori",
+      "title": "Ichki ishlar organlarining qoʻriqlash boʻlinmalari tomonidan obyektlarni mavsumiy jismoniy qoʻriqlash va xavfli yuklarni avtomobil transportida qoʻriqlash-kuzatish xizmatini tashkil etish tartibi toʻgʻrisidagi nizomni tasdiqlash haqida",
+      "adopted_date": "23.12.2026",
+      "effective_date": "23.12.2026",
+      "importance": 7,
+      "sector": "davlat",
+      "secondary_sectors": [
+        "biznes",
+        "avto"
+      ],
+      "tags": [
+        "davlat",
+        "biznes",
+        "avto",
+        "qoʻriqlash",
+        "xavfliyuklar",
+        "mavsumiyqoʻriqlash",
+        "ichkiishlar"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8680796",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8680796",
+      "telegraph_en_url": "https://telegra.ph/696-Rules-for-seasonal-physical-security-and-escorting-hazardous-goods-approved-12-23",
+      "telegraph_ru_url": "https://telegra.ph/696-Utverzhden-poryadok-sezonnoj-ohrany-obektov-i-soprovozhdeniya-opasnyh-gruzov-12-23",
+      "telegram_message_id": 43,
+      "telegram_url": "https://t.me/lextahlil/43",
+      "published_at": "2026-12-23T18:53:23+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Obyektlarni mavsumiy qoʻriqlash va xavfli yuklarni kuzatish tartibi tasdiqlandi",
+        "one_liner": "Ichki ishlar organlarining qoʻriqlash boʻlinmalari tomonidan obyektlarni mavsumiy jismoniy qoʻriqlash va xavfli yuklarni avtomobil transportida qoʻriqlash-kuzatish xizmatlarini koʻrsatish tartibi belgilandi.",
+        "change_type": "new",
+        "what_changed": [
+          "Qoʻriqlash departamentiga qoʻshimcha shtat kiritmasdan, shartnoma asosida mavsumiy jismoniy qoʻriqlash xizmatini koʻrsatishga ruxsat berildi.",
+          "Avtomobil transportida xavfli yuklarni tashish jarayonida qoʻriqlash-kuzatish xizmatini tashkil etish tartibi belgilandi.",
+          "Qoʻshimcha xizmatga jalb etilgan xodimlarga soatbay haq toʻlash va qoʻshimcha haq ajratish shartlari aniqlandi."
+        ],
+        "who_affected": "Tadbirkorlar, davlat organlari, xoʻjalik birlashmalari, xavfli yuk tashuvchilar va IIV qoʻriqlash boʻlinmalari xodimlari",
+        "effective_date": "2026-yil 23-dekabrdan",
+        "key_numbers": [
+          "2026-yil 23-dekabr",
+          "696-son"
+        ],
+        "action_required": "Mavsumiy qoʻriqlash yoki xavfli yuklarni kuzatish xizmatidan foydalanish uchun hududiy qoʻriqlash boʻlinmalariga ariza bilan murojaat qilish zarur."
+      },
+      "en": {
+        "headline": "Rules for seasonal physical security and escorting hazardous goods approved",
+        "one_liner": "The procedure for providing seasonal physical security of objects and escorting hazardous goods by road transport security units of internal affairs bodies has been established.",
+        "change_type": "new",
+        "what_changed": [
+          "Security departments are permitted to provide seasonal physical security services based on contracts without introducing additional staff units.",
+          "The procedure for organizing security and escort services during the transportation of hazardous goods by road was established.",
+          "Conditions for hourly remuneration and additional payments to employees involved in additional services were defined."
+        ],
+        "who_affected": "Entrepreneurs, state bodies, economic associations, hazardous cargo carriers, and internal affairs security unit personnel",
+        "effective_date": "December 23, 2026",
+        "key_numbers": [
+          "December 23, 2026",
+          "No. 696"
+        ],
+        "action_required": "To use seasonal security or hazardous cargo escort services, apply to regional security units."
+      },
+      "ru": {
+        "headline": "Утвержден порядок сезонной охраны объектов и сопровождения опасных грузов",
+        "one_liner": "Определен порядок оказания подразделениями охраны органов внутренних дел услуг по сезонной физической охране объектов и сопровождению опасных грузов автомобильным транспортом.",
+        "change_type": "new",
+        "what_changed": [
+          "Департаменту охраны разрешено оказывать услуги сезонной физической охраны на договорной основе без введения дополнительных штатных единиц.",
+          "Установлен порядок организации услуг охраны и сопровождения при перевозке опасных грузов автомобильным транспортом.",
+          "Определены условия почасовой оплаты труда и дополнительных выплат сотрудникам, привлеченным к дополнительным услугам."
+        ],
+        "who_affected": "Предприниматели, государственные органы, хозяйственные объединения, перевозчики опасных грузов и сотрудники подразделений охраны ОВД",
+        "effective_date": "С 23 декабря 2026 года",
+        "key_numbers": [
+          "23 декабря 2026 года",
+          "№ 696"
+        ],
+        "action_required": "Для получения услуг сезонной охраны или сопровождения опасных грузов необходимо обратиться в территориальные подразделения охраны."
+      }
+    },
+    {
+      "doc_id": "-8680768",
+      "doc_number": "694",
+      "doc_type": "Oʻzbekiston Respublikasi Vazirlar Mahkamasining qarori",
+      "title": "Oʻzbekiston Respublikasi Hukumatining ayrim qarorlariga oʻzgartirish va qoʻshimchalar kiritish toʻgʻrisida",
+      "adopted_date": "23.12.2026",
+      "effective_date": "23.12.2026",
+      "importance": 7,
+      "sector": "tibbiyot",
+      "secondary_sectors": [
+        "biznes",
+        "sud"
+      ],
+      "tags": [
+        "tibbiyot",
+        "biznes",
+        "sud",
+        "farmatsevtikaagentligi",
+        "notariat",
+        "kadastr",
+        "samarqandforumi",
+        "vazirlarmahkamasi"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8680768",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8680768",
+      "telegraph_en_url": "https://telegra.ph/694-Amendments-introduced-to-government-resolutions-regarding-pharmaceuticals-notaries-and-real-estate-cadastre-12-23",
+      "telegraph_ru_url": "https://telegra.ph/694-Vneseny-izmeneniya-v-resheniya-pravitelstva-v-sfere-farmacevtiki-notariata-i-kadastra-nedvizhimosti-12-23",
+      "telegram_message_id": 42,
+      "telegram_url": "https://t.me/lextahlil/42",
+      "published_at": "2026-12-23T18:53:03+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Hukumat qarorlari bilan farmatsevtika, notariat va kadastr tizimlariga oʻzgartirishlar kiritildi",
+        "one_liner": "Ayrim hukumat qarorlariga muvofiqlashtirish xarakteridagi oʻzgartirish va qoʻshimchalar kiritilib, Tibbiyot va farmatsevtika tarmogʻini rivojlantirish agentligi nizomi tasdiqlandi.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Sogʻliqni saqlash vazirligi huzuridagi Farmatsevtika tarmogʻini rivojlantirish agentligi nomi Tibbiyot va farmatsevtika tarmogʻini rivojlantirish agentligi etib oʻzgartirilib, uning yangi nizomi tasdiqlandi.",
+          "Kadastr va koʻchmas mulkni roʻyxatdan oʻtkazish integratsion axborot tizimi (UZKAD) orqali koʻp kvartirali uylardagi xonadonlar (2027-yil 1-fevraldan) va yakka tartibdagi turar/noturar joylar (2028-yil 1-yanvardan) real vaqt rejimida avtomatik roʻyxatdan oʻtkazila boshlanishi belgilaнди.",
+          "Xususiy amaliyot bilan shugʻullanuvchi notariuslar faoliyatida masofadan turib (videokonferensaloqa yoki elektron shaklda) notarial harakatlarni amalga oshirish tartibi joriy etildi."
+        ],
+        "who_affected": "Tibbiyot va farmatsevtika korxonalari, tadbirkorlar, notariuslar, kadastr organlari va koʻchmas mulk egalari.",
+        "effective_date": "2026-yil 23-dekabrdan (ayrim qoidalar 2027-yil 1-fevraldan va 2028-yil 1-yanvardan).",
+        "key_numbers": [
+          "694-son",
+          "2026-yil 23-dekabr",
+          "2027-yil 1-fevral",
+          "2028-yil 1-yanvar"
+        ],
+        "action_required": "Tegishli davlat organlari va tadbirkorlar yangilangan nizomlar, elektron xizmatlar hamda masofaviy notariat tartib-qoidalariga amal qilishlari kerak."
+      },
+      "en": {
+        "headline": "Amendments introduced to government resolutions regarding pharmaceuticals, notaries, and real estate cadastre",
+        "one_liner": "Certain government resolutions were amended for harmonization, including the approval of the new statute of the Medical and Pharmaceutical Industry Development Agency.",
+        "change_type": "amendment",
+        "what_changed": [
+          "The Pharmaceutical Industry Development Agency under the Ministry of Health was renamed to the Medical and Pharmaceutical Industry Development Agency, and its new statute was approved.",
+          "Real-time state registration of apartments in multi-apartment buildings (starting February 1, 2027) and individual residential/non-residential premises (starting January 1, 2028) through the UZKAD system was established.",
+          "Procedures for performing certain notarial acts remotely (via videoconferencing or electronic form) for private practice notaries were introduced."
+        ],
+        "who_affected": "Pharmaceutical companies, businesses, notaries, cadastre authorities, and real estate owners.",
+        "effective_date": "From December 23, 2026 (with certain provisions starting February 1, 2027, and January 1, 2028).",
+        "key_numbers": [
+          "No. 694",
+          "December 23, 2026",
+          "February 1, 2027",
+          "January 1, 2028"
+        ],
+        "action_required": "Relevant state bodies and businesses must comply with the updated statutes, electronic services, and remote notarization procedures."
+      },
+      "ru": {
+        "headline": "Внесены изменения в решения правительства в сфере фармацевтики, нотариата и кадастра недвижимости",
+        "one_liner": "В ряд постановлений правительства внесены изменения и дополнения привязочного характера, а также утверждено новое положение Агентства по развитию медицинской и фармацевтической отрасли.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Агентство по развитию фармацевтической отрасли при Министерстве здравоохранения переименовано в Агентство по развитию медицинской и фармацевтической отрасли, а также утверждено его новое положение.",
+          "Установлен порядок государственной регистрации квартир в многоквартирных домах (с 1 февраля 2027 года) и индивидуальных жилых/нежилых помещений (с 1 января 2028 года) в режиме реального времени через систему УЗКАД.",
+          "Введен порядок совершения нотариальных действий дистанционно (по видеоконференцсвязи или в электронной форме) для нотариусов, занимающихся частной практикой."
+        ],
+        "who_affected": "Фармацевтические предприятия, предприниматели, нотариусы, органы кадастра и владельцы недвижимости.",
+        "effective_date": "С 23 декабря 2026 года (отдельные нормы вводятся с 1 февраля 2027 года и 1 января 2028 года).",
+        "key_numbers": [
+          "№ 694",
+          "23 декабря 2026 г.",
+          "1 февраля 2027 г.",
+          "1 января 2028 г."
+        ],
+        "action_required": "Соответствующим государственным органам и предпринимателям необходимо руководствоваться обновленными положениями, электронными услугами и правилами дистанционного нотариата."
+      }
+    },
+    {
+      "doc_id": "8678150",
+      "doc_number": "KQ-438-V",
+      "doc_type": "Oʻzbekicton Respublikasi Oliy Majlisi Senati Kengashining qarori",
+      "title": "Xalq deputatlari Kengashida tegishli hududdagi ijro etuvchi hokimiyat organlari rahbarlarining Kengash deputatlari savollariga javoblarini eshitishning namunaviy tartibini tasdiqlash toʻgʻrisida",
+      "adopted_date": "17.12.2026",
+      "effective_date": "17.12.2026",
+      "importance": 7,
+      "sector": "davlat",
+      "secondary_sectors": [
+        "biznes"
+      ],
+      "tags": [
+        "davlat",
+        "biznes",
+        "kengashsoati",
+        "senatkengashi",
+        "xalqdeputatlari",
+        "ijroetuvchihokimiyat",
+        "namunaviytartib"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8678150",
+      "url_ru": "https://lex.uz/ru/docs/8678170",
+      "url_en": "",
+      "url_uz_cyrl": "https://lex.uz/docs/-8678150",
+      "pdf_url": "",
+      "telegraph_en_url": "https://telegra.ph/KQ-438-V-Model-procedure-approved-for-hearing-executive-heads-answers-to-deputies-questions-in-Peoples-Deputies-Councils-12-23",
+      "telegraph_ru_url": "https://telegra.ph/KQ-438-V-Utverzhden-tipovoj-poryadok-zaslushivaniya-otvetov-rukovoditelej-ispolnitelnoj-vlasti-na-voprosy-deputatov-v-Sovetah-12-23",
+      "telegram_message_id": 41,
+      "telegram_url": "https://t.me/lextahlil/41",
+      "published_at": "2026-12-23T18:52:49+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Xalq deputatlari Kengashlarida ijro etuvchi hokimiyat rahbarlarini eshitish tartibi tasdiqlandi",
+        "one_liner": "Viloyat, tuman va shahar Kengashlarida hokimiyat organlari rahbarlarining deputatlar savollariga javob berishini (“Kengash soati”) tashkil etishning namunaviy tartibi belgilandi.",
+        "change_type": "new",
+        "what_changed": [
+          "Xalq deputatlari Kengashida hududiy ijro etuvchi hokimiyat organlari rahbarlarining deputatlar savollariga javoblarini eshitish («Kengash soati») namunaviy tartibi tasdiqlandi.",
+          "“Kengash soati”ni oʻtkazish boʻyicha tashabbuskorlar, taklif kiritish, savollarni shakllantirish va ularni kamida 5 kun oldin yuborish tartibi belgilandi.",
+          "Hududiy ijro etuvchi hokimiyat rahbari “Kengash soati”da shaxshon ishtirok etishi shartligi va uning javoblari qoniqarsiz boʻlsa yuqori turuvchi organga xabar qilinishi belgilandi."
+        ],
+        "who_affected": "Xalq deputatlari viloyat, tuman, shahar Kengashlari deputatlari, hududiy ijro etuvchi hokimiyat organlari rahbarlari va Kengash kotibiyatlari.",
+        "effective_date": "17.12.2026",
+        "key_numbers": [
+          "KQ-438-V",
+          "5 kun",
+          "3 kun",
+          "30 daqiqa"
+        ],
+        "action_required": "Viloyat, tuman va shahar Kengashlariga ushbu namunaviy tartibdan kelib chiqib oʻz sessiyalarida mahalliy tartiblarni tasdiqlash tavsiya etildi."
+      },
+      "en": {
+        "headline": "Model procedure approved for hearing executive heads' answers to deputies' questions in People's Deputies Councils",
+        "one_liner": "A model procedure for organizing 'Council Hour' where executive power heads answer deputies' questions in regional, district, and city Councils was established.",
+        "change_type": "new",
+        "what_changed": [
+          "Approved the model procedure for hearing responses of local executive authority heads to deputies' questions («Council Hour») in People's Deputies Councils.",
+          "Established rules for initiators, submitting proposals, formulating questions, and sending them at least 5 days in advance.",
+          "Mandated the personal participation of executive heads in the 'Council Hour' and set provisions for notifying higher authorities if answers are deemed unsatisfactory."
+        ],
+        "who_affected": "Deputies of regional, district, and city Councils of People's Deputies, heads of local executive authorities, and Council secretariats.",
+        "effective_date": "17.12.2026",
+        "key_numbers": [
+          "KQ-438-V",
+          "5 days",
+          "3 days",
+          "30 minutes"
+        ],
+        "action_required": "Regional, district, and city Councils are recommended to approve their own local procedures at their sessions based on this model."
+      },
+      "ru": {
+        "headline": "Утвержден типовой порядок заслушивания ответов руководителей исполнительной власти на вопросы депутатов в Советах",
+        "one_liner": "Установлен типовой порядок организации «Часа Совета» в областных, районных и городских Советах для ответов руководителей органов исполнительной власти на вопросы депутатов.",
+        "change_type": "new",
+        "what_changed": [
+          "Утвержден типовой порядок заслушивания ответов руководителей территориальных органов исполнительной власти на вопросы депутатов («Час Совета») в Советах народных депутатов.",
+          "Определены правила инициаторов, внесения предложений, формирования вопросов и направления их не менее чем за 5 дней до сессии.",
+          "Закреплено требование об обязательном личном участии руководителя исполнительного органа и возможность информирования вышестоящего органа при неудовлетворительных ответах."
+        ],
+        "who_affected": "Депутаты областных, районных и городских Советов народных депутатов, руководители территориальных органов исполнительной власти и секретариаты Советов.",
+        "effective_date": "17.12.2026",
+        "key_numbers": [
+          "KQ-438-V",
+          "5 дней",
+          "3 дня",
+          "30 минут"
+        ],
+        "action_required": "Областным, районным и городским Советам рекомендуется утвердить местный порядок на своих сессиях на основе данного типового порядка."
+      }
+    },
+    {
+      "doc_id": "8677196",
+      "doc_number": "KQ-437-V",
+      "doc_type": "Oʻzbekicton Respublikasi Oliy Majlisi Senati Kengashining qarori",
+      "title": "Xalq deputatlari viloyat, tuman, shahar Kengashining namunaviy reglamentini tasdiqlash toʻgʻrisida",
+      "adopted_date": "17.12.2026",
+      "effective_date": "17.12.2026",
+      "importance": 8,
+      "sector": "davlat",
+      "secondary_sectors": [
+        "biznes"
+      ],
+      "tags": [
+        "davlat",
+        "biznes",
+        "mahalliykengash",
+        "namunaviyreglament",
+        "senatkengashi",
+        "xalqdeputatlari",
+        "sessiya"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8677196",
+      "url_ru": "https://lex.uz/ru/docs/8677200",
+      "url_en": "",
+      "url_uz_cyrl": "https://lex.uz/docs/-8677196",
+      "pdf_url": "",
+      "telegraph_en_url": "https://telegra.ph/KQ-437-V-New-standard-regulations-for-regional-district-and-city-Councils-of-Peoples-Deputies-approved-12-23",
+      "telegraph_ru_url": "https://telegra.ph/KQ-437-V-Utverzhden-novyj-tipovoj-reglament-oblastnyh-rajonnyh-i-gorodskih-Kengashej-narodnyh-deputatov-12-23",
+      "telegram_message_id": 40,
+      "telegram_url": "https://t.me/lextahlil/40",
+      "published_at": "2026-12-23T18:52:27+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Xalq deputatlari viloyat, tuman va shahar Kengashining yangi namunaviy reglamenti tasdiqlandi",
+        "one_liner": "Mahalliy Kengashlar faoliyatini tashkil etish, sessiyalar oʻtkazish va qarorlar qabul qilish tartibini belgilovchi yangi namunaviy reglament tasdiqlandi.",
+        "change_type": "new",
+        "what_changed": [
+          "Xalq deputatlari viloyat, tuman, shahar Kengashining yangi namunaviy reglamenti tasdiqlandi.",
+          "Mahalliy Kengashlarga ushbu namunaviy reglament asosida oʻz reglamentlarini qayta koʻrib chiqish va tasdiqlash tavsiya etildi.",
+          "Senat Kengashining 2024-yil 21-oktabrdagi KQ-835-IV-sonli qarorining 1-bandi oʻz kuchini yoʻqotdi."
+        ],
+        "who_affected": "Viloyat, tuman va shahar xalq deputatlari Kengashlari, Kengash raislari, deputatlar va Kengash kotibiyatlari.",
+        "effective_date": "17.12.2026",
+        "key_numbers": [
+          "KQ-437-V",
+          "5 yil"
+        ],
+        "action_required": "Mahalliy Kengashlar tasdiqlangan namunaviy reglament asosida oʻz reglamentlarini qayta koʻrib chiqib tasdiqlashi kerak."
+      },
+      "en": {
+        "headline": "New standard regulations for regional, district, and city Councils of People's Deputies approved",
+        "one_liner": "A new standard regulation was approved, defining the procedure for organizing the activities of local Councils, holding sessions, and making decisions.",
+        "change_type": "new",
+        "what_changed": [
+          "The new standard regulations for regional, district, and city Councils of People's Deputies were approved.",
+          "Local Councils are recommended to review and approve their own regulations based on this standard document.",
+          "Paragraph 1 of the Senate Council Resolution No. KQ-835-IV dated October 21, 2024, was invalidated."
+        ],
+        "who_affected": "Regional, district, and city Councils of People's Deputies, Council chairpersons, deputies, and Council secretariats.",
+        "effective_date": "17.12.2026",
+        "key_numbers": [
+          "KQ-437-V",
+          "5 years"
+        ],
+        "action_required": "Local Councils must review and approve their internal regulations based on the new standard regulation."
+      },
+      "ru": {
+        "headline": "Утвержден новый типовой регламент областных, районных и городских Кенгашей народных депутатов",
+        "one_liner": "Утвержден новый типовой регламент, определяющий порядок организации деятельности местных Кенгашей, проведения сессий и принятия решений.",
+        "change_type": "new",
+        "what_changed": [
+          "Утвержден новый типовой регламент областных, районных и городских Кенгашей народных депутатов.",
+          "Местным Кенгашам рекомендовано пересмотреть и утвердить собственные регламенты на основе данного типового документа.",
+          "Пункт 1 постановления Кенгаша Сената от 21 октября 2024 года № KQ-835-IV признан утратившим силу."
+        ],
+        "who_affected": "Областные, районные и городские Кенгаши народных депутатов, председатели Кенгашей, депутаты и секретариаты Кенгашей.",
+        "effective_date": "17.12.2026",
+        "key_numbers": [
+          "KQ-437-V",
+          "5 лет"
+        ],
+        "action_required": "Местным Кенгашам необходимо пересмотреть и утвердить свои регламенты на основе утвержденного типового регламента."
+      }
+    },
+    {
+      "doc_id": "8674733",
+      "doc_number": "2804-V",
+      "doc_type": "Oʻzbekiston Respublikasi Oliy Majlisi Qonunchilik palatasining qarori",
+      "title": "«Huquqbuzarlik holatlari haqida xabar bermaganlik uchun javobgarlik choralari belgilanishi munosabati bilan Oʻzbekiston Respublikasining Maʼmuriy javobgarlik toʻgʻrisidagi kodeksiga qoʻshimchalar kiritish haqida»gi QL-303-sonli Oʻzbekiston Respublikasi qonuni loyihasi toʻgʻrisida",
+      "adopted_date": "24.11.2026",
+      "effective_date": "24.11.2026",
+      "importance": 7,
+      "sector": "kodeks",
+      "secondary_sectors": [
+        "jinoyat",
+        "prokuratura"
+      ],
+      "tags": [
+        "kodeks",
+        "jinoyat",
+        "prokuratura",
+        "maʼmuriyjavobgarlik",
+        "huquqbuzarlik",
+        "qonunloyihasi",
+        "qonunchilikpalatasi"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8674733",
+      "url_ru": "https://lex.uz/ru/docs/8676387",
+      "url_en": "",
+      "url_uz_cyrl": "https://lex.uz/docs/-8674733",
+      "pdf_url": "",
+      "telegraph_en_url": "https://telegra.ph/2804-V-Administrative-liability-for-failure-to-report-offenses-is-being-introduced-12-23",
+      "telegraph_ru_url": "https://telegra.ph/2804-V-Vvoditsya-administrativnaya-otvetstvennost-za-nesoobshchenie-o-pravonarusheniyah-12-23",
+      "telegram_message_id": 39,
+      "telegram_url": "https://t.me/lextahlil/39",
+      "published_at": "2026-12-23T18:52:17+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Huquqbuzarlik haqida xabar bermaganlik uchun maʼmuriy javobgarlik belgilanmoqda",
+        "one_liner": "Maʼmuriy javobgarlik toʻgʻrisidagi kodeksiga huquqbuzarliklar haqida xabar bermaganlik uchun javobgarlik qoʻshishni nazarda tutuvchi qonun loyihasi birinchi oʻqishda qabul qilindi.",
+        "change_type": "new",
+        "what_changed": [
+          "Bosh prokuratura tomonidan kiritilgan QL-303-sonli qonun loyihasi birinchi oʻqishda qabul qilindi.",
+          "Loyihaga koʻra, Maʼmuriy javobgarlik toʻgʻrisidagi kodeksiga qoʻshimchalar kiritilib, huquqbuzarlik holatlari haqida xabar bermaganlik uchun javobgarlik choralari belgilanmoqda.",
+          "Masʼul qoʻmita kelib tushgan tuzatishlarni hisobga olgan holda loyihani ikkinchi oʻqishga tayyorlaydi."
+        ],
+        "who_affected": "Barcha fuqarolar, mansabdor shaxslar va huquqni muhofaza qiluvchi organlar",
+        "effective_date": "2024-yil 24-noyabrdan kuchga kirdi",
+        "key_numbers": [
+          "2804-V",
+          "QL-303",
+          "17.11.2026",
+          "24.11.2026"
+        ],
+        "action_required": "Qonun loyihasi hali qabul qilinmagani sababli, uning ikkinchi oʻqishdagi muhokamalari va yakuniy qabul qilinishini kuzatib borish tavsiya etiladi."
+      },
+      "en": {
+        "headline": "Administrative liability for failure to report offenses is being introduced",
+        "one_liner": "A draft law introducing administrative liability for failing to report offenses has been adopted in the first reading.",
+        "change_type": "new",
+        "what_changed": [
+          "Draft law No. QL-303 submitted by the Prosecutor General's Office was adopted in the first reading.",
+          "Additions are being made to the Administrative Responsibility Code to establish liability measures for failure to report offenses.",
+          "The responsible committee will finalize the draft law for the second reading."
+        ],
+        "who_affected": "All citizens, officials, and law enforcement agencies",
+        "effective_date": "Took effect on November 24, 2026",
+        "key_numbers": [
+          "2804-V",
+          "QL-303",
+          "17.11.2026",
+          "24.11.2026"
+        ],
+        "action_required": "Monitor the further discussions and final adoption of the draft law."
+      },
+      "ru": {
+        "headline": "Вводится административная ответственность за несообщение о правонарушениях",
+        "one_liner": "Законопроект о внесении дополнений в Кодекс об административной ответственности за несообщение о правонарушениях принят в первом чтении.",
+        "change_type": "new",
+        "what_changed": [
+          "Законопроект № QL-303, внесенный Генеральной прокуратурой, принят в первом чтении.",
+          "В Кодекс об административной ответственности добавляются меры ответственности за несообщение о фактах правонарушений.",
+          "Ответственный комитет доработает законопроект ко второму чтению с учетом поступивших поправок."
+        ],
+        "who_affected": "Все граждане, должностные лица и правоохранительные органы",
+        "effective_date": "Вступило в силу 24 ноября 2026 года",
+        "key_numbers": [
+          "2804-V",
+          "QL-303",
+          "17.11.2026",
+          "24.11.2026"
+        ],
+        "action_required": "Следить за дальнейшим обсуждением и принятием законопроекта во втором чтении."
+      }
+    },
+    {
+      "doc_id": "8674701",
+      "doc_number": "2803-V",
+      "doc_type": "Oʻzbekiston Respublikasi Oliy Majlisi Qonunchilik palatasining qarori",
+      "title": "«Havo kemalarining qonunga xilof tarzda bosib olinishiga qarshi kurashish toʻgʻrisidagi Konvensiyani toʻldiruvchi Bayonnomaga (Pekin, 2010-yil 10-sentabr) Oʻzbekiston Respublikasining qoʻshilishi haqida»gi Oʻzbekiston Respublikasi Qonuni toʻgʻrisida",
+      "adopted_date": "24.11.2026",
+      "effective_date": "24.11.2026",
+      "importance": 5,
+      "sector": "xalqaro",
+      "secondary_sectors": [
+        "avto",
+        "davlat"
+      ],
+      "tags": [
+        "xalqaro",
+        "avto",
+        "davlat",
+        "pekinbayonnomasi",
+        "havokemalari",
+        "konvensiya",
+        "qonunchilikpalatasi"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8674701",
+      "url_ru": "https://lex.uz/ru/docs/8676376",
+      "url_en": "",
+      "url_uz_cyrl": "https://lex.uz/docs/-8674701",
+      "pdf_url": "",
+      "telegraph_en_url": "https://telegra.ph/2803-V-Law-on-accession-to-the-Beijing-Protocol-adopted-12-23",
+      "telegraph_ru_url": "https://telegra.ph/2803-V-Prinyat-zakon-o-prisoedinenii-k-Pekinskomu-protokolu-12-23",
+      "telegram_message_id": 38,
+      "telegram_url": "https://t.me/lextahlil/38",
+      "published_at": "2026-12-23T18:52:07+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Pekin bayonnomasiga qoʻshilish haqidagi qonun qabul qilindi",
+        "one_liner": "Oʻzbekiston havo kemalarini noqonuniy egallashga qarshi Pekin bayonnomasiga qoʻshilmoqda.",
+        "change_type": "new",
+        "what_changed": [
+          "Havo kemalarining qonunga xilof tarzda bosib olinishiga qarshi kurashish toʻgʻrisidagi Konvensiyani toʻldiruvchi Bayonnomaga (Pekin, 2010-yil 10-sentabr) Oʻzbekiston Respublikasining qoʻshilishi haqidagi Qonun qabul qilindi.",
+          "Qonun loyihasi Oʻzbekiston Respublikasi Oliy Majlisining Senatiga koʻrib chiqish uchun yuborildi."
+        ],
+        "who_affected": "Aviatsiya sohasi xodimlari, davlat organlari va xalqaro huquq subyektlari",
+        "effective_date": "2026-yil 24-noyabrdan",
+        "key_numbers": [],
+        "action_required": "Fuqarolar yoki biznes uchun qoʻshimcha harakat talab etilmaydi."
+      },
+      "en": {
+        "headline": "Law on accession to the Beijing Protocol adopted",
+        "one_liner": "Uzbekistan is acceding to the Beijing Protocol supplementing the Convention for the Suppression of Unlawful Seizure of Aircraft.",
+        "change_type": "new",
+        "what_changed": [
+          "The Law on the accession of the Republic of Uzbekistan to the Protocol supplementing the Convention for the Suppression of Unlawful Seizure of Aircraft (Beijing, September 10, 2010) was adopted.",
+          "The law was sent to the Senate of the Oliy Majlis of the Republic of Uzbekistan."
+        ],
+        "who_affected": "Aviation sector, state authorities, and international law entities",
+        "effective_date": "November 24, 2026",
+        "key_numbers": [],
+        "action_required": "No action required from citizens or businesses."
+      },
+      "ru": {
+        "headline": "Принят закон о присоединении к Пекинскому протоколу",
+        "one_liner": "Узбекистан присоединяется к Пекинскому протоколу, дополняющему Конвенцию о борьбе с незаконным захватом воздушных судов.",
+        "change_type": "new",
+        "what_changed": [
+          "Принят Закон о присоединении Республики Узбекистан к Протоколу, дополняющему Конвенцию о борьбе с незаконным захватом воздушных судов (Пекин, 10 сентября 2010 года).",
+          "Закон направлен в Сенат Олий Мажлиса Республики Узбекистан."
+        ],
+        "who_affected": "Работники авиационной сферы, государственные органы и субъекты международного права",
+        "effective_date": "С 24 ноября 2026 года",
+        "key_numbers": [],
+        "action_required": "Никаких дополнительных действий от граждан или бизнеса не требуется."
+      }
+    },
+    {
+      "doc_id": "8674687",
+      "doc_number": "2802-V",
+      "doc_type": "Oʻzbekiston Respublikasi Oliy Majlisi Qonunchilik palatasining qarori",
+      "title": "«Havo kemalarining qonunga xilof tarzda bosib olinishiga qarshi kurashish toʻgʻrisidagi Konvensiyani toʻldiruvchi Bayonnomaga (Pekin, 2010-yil 10-sentabr) Oʻzbekiston Respublikasining qoʻshilishi haqida»gi QL-302-sonli Oʻzbekiston Respublikasi qonuni loyihasi toʻgʻrisida",
+      "adopted_date": "24.11.2026",
+      "effective_date": "24.11.2026",
+      "importance": 5,
+      "sector": "xalqaro",
+      "secondary_sectors": [
+        "avto",
+        "davlat"
+      ],
+      "tags": [
+        "xalqaro",
+        "avto",
+        "davlat",
+        "havokemalari",
+        "konvensiya",
+        "pekinbayonnomasi",
+        "qonunloyihasi",
+        "qonunchilikpalatasi"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8674687",
+      "url_ru": "https://lex.uz/ru/docs/8676365",
+      "url_en": "",
+      "url_uz_cyrl": "https://lex.uz/docs/-8674687",
+      "pdf_url": "",
+      "telegraph_en_url": "https://telegra.ph/2802-V-Draft-law-on-accession-to-the-Beijing-Protocol-adopted-in-the-first-reading-12-23",
+      "telegraph_ru_url": "https://telegra.ph/2802-V-Zakonoproekt-o-prisoedinenii-k-Pekinskomu-protokolu-prinyat-v-pervom-chtenii-12-23",
+      "telegram_message_id": 37,
+      "telegram_url": "https://t.me/lextahlil/37",
+      "published_at": "2026-12-23T18:52:02+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Pekin bayonnomasiga qoʻshilish haqidagi qonun loyihasi birinchi oʻqishda qabul qilindi",
+        "one_liner": "Havo kemalarini noqonuniy egallashga qarshi kurashish boʻyicha Pekin bayonnomasiga Oʻzbekistonning qoʻshilishi haqidagi qonun loyihasi maʼqullandi.",
+        "change_type": "new",
+        "what_changed": [
+          "Havo kemalarining qonunga xilof tarzda bosib olinishiga qarshi kurashish toʻgʻrisidagi Konvensiyani toʻldiruvchi Bayonnomaga (Pekin, 2010-yil 10-sentabr) qoʻshilish haqidagi qonun loyihasi birinchi oʻqishda qabul qilindi."
+        ],
+        "who_affected": "Davlat organlari va fuqaro aviatsiyasi sohasi mutasaddilari",
+        "effective_date": "2024-yil 24-noyabrdan kuchga kirdi",
+        "key_numbers": [],
+        "action_required": ""
+      },
+      "en": {
+        "headline": "Draft law on accession to the Beijing Protocol adopted in the first reading",
+        "one_liner": "The draft law on Uzbekistan's accession to the Beijing Protocol supplementing the Convention for the Suppression of Unlawful Seizure of Aircraft has been approved in the first reading.",
+        "change_type": "new",
+        "what_changed": [
+          "The draft law on Uzbekistan's accession to the Protocol supplementing the Convention for the Suppression of Unlawful Seizure of Aircraft (Beijing, September 10, 2010) was adopted in the first reading."
+        ],
+        "who_affected": "Government agencies and civil aviation sector officials",
+        "effective_date": "Entered into force on November 24, 2024",
+        "key_numbers": [],
+        "action_required": ""
+      },
+      "ru": {
+        "headline": "Законопроект о присоединении к Пекинскому протоколу принят в первом чтении",
+        "one_liner": "Одобрен законопроект о присоединении Узбекистана к Пекинскому протоколу, дополняющему Конвенцию о борьбе с незаконным захватом воздушных судов.",
+        "change_type": "new",
+        "what_changed": [
+          "Принят в первом чтении законопроект о присоединении Республики Узбекистан к Протоколу, дополняющему Конвенцию о борьбе с незаконным захватом воздушных судов (Пекин, 10 сентября 2010 года)."
+        ],
+        "who_affected": "Государственные органы и специалисты сферы гражданской авиации",
+        "effective_date": "Вступил в силу 24 ноября 2024 года",
+        "key_numbers": [],
+        "action_required": ""
+      }
+    },
+    {
+      "doc_id": "8674648",
+      "doc_number": "2800-V",
+      "doc_type": "Oʻzbekiston Respublikasi Oliy Majlisi Qonunchilik palatasining qarori",
+      "title": "«Xalqaro fuqaro aviatsiyasiga nisbatan qonunga xilof tarzdagi xatti-harakatlarga qarshi kurashish toʻgʻrisidagi Konvensiyaga (Pekin, 2010-yil 10-sentabr) Oʻzbekiston Respublikasining qoʻshilishi haqida»gi QL-301-sonli Oʻzbekiston Respublikasi qonuni loyihasi toʻgʻrisida",
+      "adopted_date": "24.11.2026",
+      "effective_date": "24.11.2026",
+      "importance": 5,
+      "sector": "xalqaro",
+      "secondary_sectors": [
+        "davlat"
+      ],
+      "tags": [
+        "xalqaro",
+        "davlat",
+        "aviatsiya",
+        "pekinkonvensiyasi",
+        "qonunloyihasi",
+        "qonunchilikpalatasi"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8674648",
+      "url_ru": "https://lex.uz/ru/docs/8676343",
+      "url_en": "",
+      "url_uz_cyrl": "https://lex.uz/docs/-8674648",
+      "pdf_url": "",
+      "telegraph_en_url": "https://telegra.ph/2800-V-Bill-on-accession-to-the-Beijing-Convention-adopted-in-the-first-reading-12-23",
+      "telegraph_ru_url": "https://telegra.ph/2800-V-Zakonoproekt-o-prisoedinenii-k-Pekinskoj-konvencii-prinyat-v-pervom-chtenii-12-23",
+      "telegram_message_id": 36,
+      "telegram_url": "https://t.me/lextahlil/36",
+      "published_at": "2026-12-23T18:51:56+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Pekin konvensiyasiga qoʻshilish haqidagi qonun loyihasi birinchi oʻqishda qabul qilindi",
+        "one_liner": "Xalqaro fuqaro aviatsiyasiga xilof xatti-harakatlarga qarshi kurashish toʻgʻrisidagi Pekin konvensiyasiga qoʻshilish haqidagi qonun loyihasi maʼqullandi.",
+        "change_type": "organizational",
+        "what_changed": [
+          "Vazirlar Mahkamasi tomonidan kiritilgan qonun loyihasi birinchi oʻqishda qabul qilindi.",
+          "Xalqaro fuqaro aviatsiyasiga nisbatan qonunga xilof tarzdagi xatti-harakatlarga qarshi kurashish toʻgʻrisidagi Konvensiyaga (Pekin, 2010-yil 10-sentabr) Oʻzbekiston Respublikasining qoʻshilishi koʻzda tutilmoqda."
+        ],
+        "who_affected": "Davlat organlari, aviatsiya sohasidagi tashkilotlar va xalqaro transport xavfsizligi masalalari bilan shugʻullanuvchi tuzilmalar.",
+        "effective_date": "2024-yil 24-noyabrdan kuchga kirdi.",
+        "key_numbers": [],
+        "action_required": ""
+      },
+      "en": {
+        "headline": "Bill on accession to the Beijing Convention adopted in the first reading",
+        "one_liner": "A bill on the Republic of Uzbekistan's accession to the Beijing Convention on the Suppression of Unlawful Acts Relating to International Civil Aviation was approved.",
+        "change_type": "organizational",
+        "what_changed": [
+          "The bill submitted by the Cabinet of Ministers was accepted in the first reading.",
+          "Accession of the Republic of Uzbekistan to the Convention on the Suppression of Unlawful Acts Relating to International Civil Aviation (Beijing, September 10, 2010) is envisaged."
+        ],
+        "who_affected": "Government agencies, aviation sector organizations, and international transport security entities.",
+        "effective_date": "Entered into force on November 24, 2026.",
+        "key_numbers": [],
+        "action_required": ""
+      },
+      "ru": {
+        "headline": "Законопроект о присоединении к Пекинской конвенции принят в первом чтении",
+        "one_liner": "Одобрен законопроект о присоединении Республики Узбекистан к Пекинской конвенции о борьбе с незаконными актами в отношении международной гражданской авиации.",
+        "change_type": "organizational",
+        "what_changed": [
+          "Законопроект, внесенный Кабинетом Министров, принят в первом чтении.",
+          "Предусматривается присоединение Республики Узбекистан к Конвенции о борьбе с незаконными актами в отношении международной гражданской авиации (Пекин, 10 сентября 2010 года)."
+        ],
+        "who_affected": "Государственные органы, организации авиационной сферы и структуры, занимающиеся вопросами международной транспортной безопасности.",
+        "effective_date": "Вступило в силу 24 ноября 2026 года.",
+        "key_numbers": [],
+        "action_required": ""
+      }
+    },
+    {
+      "doc_id": "8673123",
+      "doc_number": "2795-V",
+      "doc_type": "Oʻzbekiston Respublikasi Oliy Majlisi Qonunchilik palatasining qarori",
+      "title": "«Tinchlik va insoniyatning xavfsizligiga qarshi ayrim toifadagi jinoyatlar uchun javobgarlik takomillashtirilishi munosabati bilan Oʻzbekiston Respublikasining Jinoyat kodeksiga oʻzgartirishlar kiritish toʻgʻrisida»gi QL-297-sonli Oʻzbekiston Respublikasi qonuni loyihasi haqida",
+      "adopted_date": "24.11.2026",
+      "effective_date": "24.11.2026",
+      "importance": 6,
+      "sector": "jinoyat",
+      "secondary_sectors": [
+        "kodeks",
+        "davlat"
+      ],
+      "tags": [
+        "jinoyat",
+        "kodeks",
+        "davlat",
+        "jinoyatkodeksi",
+        "qonunloyihasi",
+        "qonunchilikpalatasi",
+        "tinchlikvainsoniyatxavfsizligi"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8673123",
+      "url_ru": "https://lex.uz/ru/docs/8673138",
+      "url_en": "",
+      "url_uz_cyrl": "https://lex.uz/docs/-8673123",
+      "pdf_url": "",
+      "telegraph_en_url": "https://telegra.ph/2795-V-Draft-law-on-amendments-to-the-Criminal-Code-regarding-crimes-against-peace-and-humanity-adopted-in-first-reading-12-23",
+      "telegraph_ru_url": "https://telegra.ph/2795-V-Prinyat-v-pervom-chtenii-zakonoproekt-ob-izmeneniyah-v-Ugolovnyj-kodeks-po-prestupleniyam-protiv-mira-i-bezopasnosti-12-23",
+      "telegram_message_id": 35,
+      "telegram_url": "https://t.me/lextahlil/35",
+      "published_at": "2026-12-23T18:51:51+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Jinoyat kodeksiga tinchlik va insoniyat xavfsizligiga qarshi jinoyatlar bo'yicha o'zgartirish kiritilmoqda",
+        "one_liner": "Tinchlik va insoniyatning xavfsizligiga qarshi ayrim jinoyatlar uchun javobgartikni takomillashtiruvchi qonun loyihasi birinchi o'qishda qabul qilindi.",
+        "change_type": "organizational",
+        "what_changed": [
+          "Vazirlar Mahkamasi tomonidan kiritilgan QL-297-sonli qonun loyihasi birinchi o'qishda qabul qilindi.",
+          "Mas'ul qo'mita qonun loyihasini kelib tushgan tuzatishlar asosida maromiga yetkazib, ikkinchi o'qishga tayyorlaydigan bo'ldi."
+        ],
+        "who_affected": "Qonun ijodkorlari, huquqni muhofaza qiluvchi organlar va kelgusida mazkur moddalar bo'yicha javobgarlikka tortilishi mumkin bo'lgan shaxslar",
+        "effective_date": "2026-yil 24-noyabrdan kuchga kirdi",
+        "key_numbers": [
+          "297"
+        ],
+        "action_required": ""
+      },
+      "en": {
+        "headline": "Draft law on amendments to the Criminal Code regarding crimes against peace and humanity adopted in first reading",
+        "one_liner": "A draft law improving liability for certain crimes against peace and humanity was accepted in the first reading.",
+        "change_type": "organizational",
+        "what_changed": [
+          "Draft law No. QL-297 submitted by the Cabinet of Ministers was accepted in the first reading.",
+          "The responsible committee will finalize the draft law based on received amendments for the second reading."
+        ],
+        "who_affected": "Legislators, law enforcement agencies, and individuals subject to criminal liability",
+        "effective_date": "Entered into force on November 24, 2026",
+        "key_numbers": [
+          "297"
+        ],
+        "action_required": ""
+      },
+      "ru": {
+        "headline": "Принят в первом чтении законопроект об изменениях в Уголовный кодекс по преступлениям против мира и безопасности",
+        "one_liner": "Принят в первом чтении законопроект, совершенствующий ответственность за отдельные преступления против мира и безопасности человечества.",
+        "change_type": "organizational",
+        "what_changed": [
+          "Законопроект № QL-297, внесенный Кабинетом Министров, принят в первом чтении.",
+          "Ответственный комитет доработает законопроект с учетом поступивших поправок ко второму чтению."
+        ],
+        "who_affected": "Законодатели, правоохранительные органы и лица, подпадающие под уголовную ответственность",
+        "effective_date": "Вступил в силу 24 ноября 2026 года",
+        "key_numbers": [
+          "297"
+        ],
+        "action_required": ""
+      }
+    },
+    {
+      "doc_id": "8671592",
+      "doc_number": "2790-V",
+      "doc_type": "Oʻzbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi Kengashining qarori",
+      "title": "Oʻzbekiston Respublikasi Oliy Majlisi Qonunchilik palatasining navbatdagi majlisini oʻtkazish toʻgʻrisida",
+      "adopted_date": "23.11.2026",
+      "effective_date": "23.11.2026",
+      "importance": 4,
+      "sector": "davlat",
+      "secondary_sectors": [
+        "kodeks",
+        "jinoyat"
+      ],
+      "tags": [
+        "davlat",
+        "kodeks",
+        "jinoyat",
+        "oliymajlis",
+        "qonunchilikpalatasi",
+        "kengashqarori",
+        "majlis",
+        "kuntartibi"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8671592",
+      "url_ru": "https://lex.uz/ru/docs/8678206",
+      "url_en": "",
+      "url_uz_cyrl": "https://lex.uz/docs/-8671592",
+      "pdf_url": "",
+      "telegraph_en_url": "https://telegra.ph/2790-V-The-next-meeting-of-the-Legislative-Chamber-of-the-Oliy-Majlis-was-scheduled-12-23",
+      "telegraph_ru_url": "https://telegra.ph/2790-V-Naznacheno-ocherednoe-zasedanie-Zakonodatelnoj-palaty-Olij-Mazhlisa-12-23",
+      "telegram_message_id": 34,
+      "telegram_url": "https://t.me/lextahlil/34",
+      "published_at": "2026-12-23T18:51:41+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Oliy Majlis Qonunchilik palatasining navbatdagi majlisi belglandi",
+        "one_liner": "Oʻzbekiston Respublikasi Oliy Majlisi Qonunchilik palatasining navbatdagi majlisi 2026-yil 24-noyabrda oʻtkazilishi va uning kun tartibi tasdiqlandi.",
+        "change_type": "organizational",
+        "what_changed": [
+          "Qonunchilik palatasining navbatdagi majlisi 2026-yil 24-noyabr kuni oʻtkazilishi belgilandi.",
+          "Majlisning kun tartibiga qonun loyihalari, jumladan Jinoyat kodeksi, Maʼmuriy javobgarlik toʻgʻrisidagi kodeks va Maʼmuriy sud ishlarini yuritish toʻgʻrisidagi kodeksga oid loyihalar kiritildi.",
+          "Parlament soʻrovlari va vazirliklarning axborotlarini eshitish masalalari kun tartibiga kiritildi."
+        ],
+        "who_affected": "Oliy Majlis Qonunchilik palatasi deputatlari, davlat organlari va vazirliklar",
+        "effective_date": "2026-yil 23-noyabrdan",
+        "key_numbers": [
+          "2790-V",
+          "2026-yil 24-noyabr"
+        ],
+        "action_required": ""
+      },
+      "en": {
+        "headline": "The next meeting of the Legislative Chamber of the Oliy Majlis was scheduled",
+        "one_liner": "The next meeting of the Legislative Chamber of the Oliy Majlis of the Republic of Uzbekistan is scheduled for November 24, 2026, and its agenda has been approved.",
+        "change_type": "organizational",
+        "what_changed": [
+          "The next meeting of the Legislative Chamber was scheduled for November 24, 2026.",
+          "Draft laws concerning the Criminal Code, the Administrative Responsibility Code, and the Code of Administrative Court Proceedings were included in the agenda.",
+          "Issues regarding parliamentary inquiries and hearings of ministerial reports were included in the agenda."
+        ],
+        "who_affected": "Deputies of the Legislative Chamber of the Oliy Majlis, state bodies and ministries",
+        "effective_date": "From November 23, 2026",
+        "key_numbers": [
+          "2790-V",
+          "November 24, 2026"
+        ],
+        "action_required": ""
+      },
+      "ru": {
+        "headline": "Назначено очередное заседание Законодательной палаты Олий Мажлиса",
+        "one_liner": "Очередное заседание Законодательной палаты Олий Мажлиса Республики Узбекистан назначено на 24 ноября 2026 года, утверждена его повестка дня.",
+        "change_type": "organizational",
+        "what_changed": [
+          "Очередное заседание Законодательной палаты назначено на 24 ноября 2026 года.",
+          "В повестку дня включены законопроекты, в том числе касающиеся Уголовного кодекса, Кодекса об административной ответственности и Кодекса об административном судопроизводстве.",
+          "В повестку дня включены вопросы парламентских запросов и заслушивания отчетов министерств."
+        ],
+        "who_affected": "Депутаты Законодательной палаты Олий Мажлиса, государственные органы и министерства",
+        "effective_date": "С 23 ноября 2026 года",
+        "key_numbers": [
+          "2790-V",
+          "24 ноября 2026 года"
+        ],
+        "action_required": ""
+      }
+    },
     {
       "doc_id": "-8679486",
       "doc_number": "PQ-430",
