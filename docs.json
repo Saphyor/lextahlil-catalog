@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T04:46:02+00:00",
+  "generated_at": "2026-12-24T12:06:13+00:00",
   "channel": "@lextahlil",
   "channel_url": "https://t.me/lextahlil",
-  "total_documents": 36,
+  "total_documents": 37,
   "sectors": [
     {
       "code": "it",
@@ -42,7 +42,7 @@
       "uz": "Taʼlim va fan",
       "en": "Education & Science",
       "ru": "Образование и наука",
-      "count": 5
+      "count": 6
     },
     {
       "code": "tibbiyot",
@@ -74,7 +74,7 @@
       "uz": "Mehnat va bandlik",
       "en": "Labor & Employment",
       "ru": "Труд и занятость",
-      "count": 2
+      "count": 3
     },
     {
       "code": "ijtimoiy",
@@ -174,6 +174,90 @@
     }
   ],
   "documents": [
+    {
+      "doc_id": "-8681395",
+      "doc_number": "697",
+      "doc_type": "Oʻzbekiston Respublikasi Vazirlar Mahkamasining qarori",
+      "title": "Akademik litsey va texnikumlar xodimlarining mehnatiga haq toʻlashning takomillashtirilgan tizimini joriy etish toʻgʻrisida",
+      "adopted_date": "23.12.2026",
+      "effective_date": "24.12.2026",
+      "importance": 9,
+      "sector": "talim",
+      "secondary_sectors": [
+        "mehnat"
+      ],
+      "tags": [
+        "talim",
+        "mehnat",
+        "akademiklitsey",
+        "texnikum",
+        "mehnatgahaqtoʻlash",
+        "tarifstavkalari",
+        "ustama"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8681395",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8681395",
+      "telegraph_en_url": "https://telegra.ph/697-Improved-remuneration-system-for-academic-lyceum-and-technical-school-employees-introduced-12-24",
+      "telegraph_ru_url": "https://telegra.ph/697-Vvedena-usovershenstvovannaya-sistema-oplaty-truda-rabotnikov-akademicheskih-liceev-i-tehnikumov-12-24",
+      "telegram_message_id": 44,
+      "telegram_url": "https://t.me/lextahlil/44",
+      "published_at": "2026-12-24T12:06:13+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Akademik litsey va texnikumlar xodimlari mehnatiga haq toʻlash tizimi takomillashtirildi",
+        "one_liner": "Akademik litsey va texnikum rahbar hamda pedagog xodimlarining bazaviy tarif stavkalari, ustamalar va ragʻbatlantirish mexanizmlari yangilandi.",
+        "change_type": "new",
+        "what_changed": [
+          "Texnikum va akademik litseylar xodimlarining bazaviy tarif stavkalari hamda lavozim maoshlari yangi miqdor va koeffitsientlarda tasdiqlandi.",
+          "2027 yil 1 yanvardan boshlab direktorlar va ularning oʻrinbosarlariga ragʻbatlantirish toʻlovlari eng muhim samaradorlik koʻrsatkichlari (KPI) asosida maxsus elektron platforma orqali belgilanadi.",
+          "Xodimlar mehnatiga haq toʻlash, ragʻbatlantirish jamgʻarmalari va direktor jamgʻarmalaridan ustamalar berish tartibini belgilovchi nizomlar tasdiqlandi."
+        ],
+        "who_affected": "Akademik litsey va texnikumlar rahbarlari, oʻqituvchilari, ishlab chiqarish taʼlimi ustalari va boshqa xodimlari.",
+        "effective_date": "24.12.2026 yildan kuchga kiradi (direktorlar uchun KPI boʻyicha baholash 2027 yil 1 yanvardan boshlanadi)",
+        "key_numbers": [
+          "697-son",
+          "2027 yil 1 yanvar"
+        ],
+        "action_required": "Taʼlim muassasalari rahbarlari xodimlarning bazaviy tarif stavkalari va yangi nizomlar talablariga muvofiq ish tashkil etilishini taʼminlashi shart."
+      },
+      "en": {
+        "headline": "Improved remuneration system for academic lyceum and technical school employees introduced",
+        "one_liner": "Basic tariff rates, allowances, and incentive mechanisms for academic lyceum and technical school management and teaching staff have been updated.",
+        "change_type": "new",
+        "what_changed": [
+          "New basic tariff rates and coefficients for positions in technical schools and academic lyceums were approved.",
+          "Starting January 1, 2027, incentive payments for directors and their deputies will be evaluated and assigned based on Key Performance Indicators (KPI) via a special electronic platform.",
+          "Regulations governing remuneration, incentive funds, and bonuses from directors' funds were approved."
+        ],
+        "who_affected": "Heads, teachers, vocational training masters, and other staff of academic lyceums and technical schools.",
+        "effective_date": "Takes effect from December 24, 2026 (KPI evaluation for directors starts January 1, 2027)",
+        "key_numbers": [
+          "No. 697",
+          "January 1, 2027"
+        ],
+        "action_required": "Educational institution heads must ensure work is organized in accordance with the new basic tariff rates and regulations."
+      },
+      "ru": {
+        "headline": "Введена усовершенствованная система оплаты труда работников академических лицеев и техникумов",
+        "one_liner": "Обновлены базовые тарифные ставки, надбавки и механизмы стимулирования руководящего и педагогического состава академических лицеев и техникумов.",
+        "change_type": "new",
+        "what_changed": [
+          "Утверждены новые базовые тарифные ставки и коэффициенты должностных окладов для работников техникумов и академических лицеев.",
+          "С 1 января 2027 года стимулирующие выплаты директорам и их заместителям будут назначаться на основе ключевых показателей эффективности (KPI) через специальную электронную платформу.",
+          "Утверждены положения, определяющие порядок оплаты труда, фондов стимулирования и выплаты надбавок из фондов директоров."
+        ],
+        "who_affected": "Руководители, преподаватели, мастера производственного обучения и другие сотрудники академических лицеев и техникумов.",
+        "effective_date": "Вступает в силу с 24.12.2026 г. (оценка директоров по KPI вводится с 1 января 2027 года)",
+        "key_numbers": [
+          "№ 697",
+          "1 января 2027 года"
+        ],
+        "action_required": "Руководителям образовательных учреждений необходимо обеспечить организацию работы в соответствии с новыми базовыми тарифными ставками и положениями."
+      }
+    },
     {
       "doc_id": "-8680796",
       "doc_number": "696",
