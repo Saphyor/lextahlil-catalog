@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T12:06:13+00:00",
+  "generated_at": "2026-12-24T19:05:43+00:00",
   "channel": "@lextahlil",
   "channel_url": "https://t.me/lextahlil",
-  "total_documents": 37,
+  "total_documents": 40,
   "sectors": [
     {
       "code": "it",
@@ -18,7 +18,7 @@
       "uz": "Soliq va moliya",
       "en": "Tax & Finance",
       "ru": "Налоги и финансы",
-      "count": 8
+      "count": 9
     },
     {
       "code": "biznes",
@@ -26,7 +26,7 @@
       "uz": "Biznes va tadbirkorlik",
       "en": "Business & Entrepreneurship",
       "ru": "Бизнес и предпринимательство",
-      "count": 22
+      "count": 24
     },
     {
       "code": "bank",
@@ -90,7 +90,7 @@
       "uz": "Energetika va kommunal",
       "en": "Energy & Utilities",
       "ru": "Энергетика и ЖКХ",
-      "count": 3
+      "count": 4
     },
     {
       "code": "ekologiya",
@@ -98,7 +98,7 @@
       "uz": "Ekologiya",
       "en": "Ecology & Environment",
       "ru": "Экология и природа",
-      "count": 1
+      "count": 2
     },
     {
       "code": "qishloq",
@@ -130,7 +130,7 @@
       "uz": "Sud va advokatura",
       "en": "Courts & Bar",
       "ru": "Суд и адвокатура",
-      "count": 3
+      "count": 4
     },
     {
       "code": "jinoyat",
@@ -170,10 +170,254 @@
       "uz": "Davlat boshqaruvi",
       "en": "Governance & Law",
       "ru": "Госуправление и право",
-      "count": 16
+      "count": 18
     }
   ],
   "documents": [
+    {
+      "doc_id": "-8682898",
+      "doc_number": "PF-274",
+      "doc_type": "Oʻzbekiston Respublikasi Prezidentining Farmoni",
+      "title": "Oʻzbekiston Respublikasi Prezidentining ayrim hujjatlariga oʻzgartirish va qoʻshimchalar kiritish, shuningdek, baʼzilarini oʻz kuchini yoʻqotgan deb hisoblash toʻgʻrisida",
+      "adopted_date": "23.12.2026",
+      "effective_date": "24.12.2026",
+      "importance": 7,
+      "sector": "biznes",
+      "secondary_sectors": [
+        "davlat",
+        "soliq"
+      ],
+      "tags": [
+        "biznes",
+        "davlat",
+        "soliq",
+        "prezidentfarmoni",
+        "sanoatkooperatsiyasi",
+        "texnikjihatdantartibgasolish",
+        "oʻzgartirishlar"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8682898",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8682898",
+      "telegraph_en_url": "https://telegra.ph/PF-274-Amendments-introduced-to-certain-presidential-decrees-12-24",
+      "telegraph_ru_url": "https://telegra.ph/PF-274-Vneseny-izmeneniya-v-nekotorye-akty-Prezidenta-12-24",
+      "telegram_message_id": 47,
+      "telegram_url": "https://t.me/lextahlil/47",
+      "published_at": "2026-12-24T19:05:43+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Prezidentning ayrim hujjatlariga oʻzgartirishlar kiritildi",
+        "one_liner": "Texnik tartibga solish va sanoat kooperatsiyasi sohalarida ayrim prezident hujjatlariga oʻzgartirish va qoʻshimchalar kiritildi.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Texnik jihatdan tartibga solish agentligi huzurida yuridik shaxs maqomiga ega boʻlmagan jamgʻarma tashkil etildi.",
+          "Ayrim idoralarning vazifalari va nomi oʻzgartirilib, Sanoat kooperatsiyasi va davlat xaridlari agentligiga masʼuliyatlar yuklandi.",
+          "Bir qator eskirgan yoki oʻz ahamiyatini yoʻqotgan hujjatlar oʻz kuchini yoʻqotgan deb topildi."
+        ],
+        "who_affected": "Tadbirkorlar, davlat organlari va texnik tartibga solish yoʻnalishidagi tashkilotlar",
+        "effective_date": "24.12.2026",
+        "key_numbers": [],
+        "action_required": "Tadbirkorlar va masʼul idoralar oʻzgarishlarni inobatga olgan holda faoliyatini muvofiqlashtirishi lozim."
+      },
+      "en": {
+        "headline": "Amendments introduced to certain presidential decrees",
+        "one_liner": "Amendments and additions were made to certain presidential acts regarding technical regulation and industrial cooperation.",
+        "change_type": "amendment",
+        "what_changed": [
+          "A non-legal entity fund was established under the Technical Regulation Agency.",
+          "Responsibilities were reassigned to the Industrial Cooperation and Public Procurement Agency.",
+          "A number of outdated presidential acts were declared null and void."
+        ],
+        "who_affected": "Entrepreneurs, state bodies, and organizations in technical regulation",
+        "effective_date": "24.12.2026",
+        "key_numbers": [],
+        "action_required": "Entrepreneurs and relevant agencies must align their activities with the new amendments."
+      },
+      "ru": {
+        "headline": "Внесены изменения в некоторые акты Президента",
+        "one_liner": "Внесены изменения и дополнения в некоторые указы Президента в сфере технического регулирования и промышленной кооперации.",
+        "change_type": "amendment",
+        "what_changed": [
+          "При Агентстве по техническому регулированию создан фонд без статуса юридического лица.",
+          "Полномочия ряда ведомств перераспределены в пользу Агентства промышленной кооперации и государственных закупок.",
+          "Ряд устаревших документов признан утратившим силу."
+        ],
+        "who_affected": "Предприниматели, государственные органы и организации сферы технического регулирования",
+        "effective_date": "24.12.2026",
+        "key_numbers": [],
+        "action_required": "Предпринимателям и ответственным ведомствам необходимо учесть данные изменения в своей работе."
+      }
+    },
+    {
+      "doc_id": "-8682890",
+      "doc_number": "PF-277",
+      "doc_type": "Oʻzbekiston Respublikasi Prezidentining Farmoni",
+      "title": "Vazirlar Mahkamasining ijro etuvchi tuzilmasini takomillashtirishga doir qoʻshimcha chora-tadbirlar toʻgʻrisida",
+      "adopted_date": "23.12.2026",
+      "effective_date": "24.12.2026",
+      "importance": 8,
+      "sector": "energetika",
+      "secondary_sectors": [
+        "biznes"
+      ],
+      "tags": [
+        "energetika",
+        "biznes",
+        "vazirlik",
+        "islohot",
+        "boshqaruv",
+        "farmon"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8682890",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8682890",
+      "telegraph_en_url": "https://telegra.ph/PF-277-On-additional-measures-to-improve-the-executive-structure-of-the-Cabinet-of-Ministers-12-24",
+      "telegraph_ru_url": "https://telegra.ph/PF-277-O-dopolnitelnyh-merah-po-sovershenstvovaniyu-ispolnitelnoj-struktury-Kabineta-Ministrov-12-24",
+      "telegram_message_id": 46,
+      "telegram_url": "https://t.me/lextahlil/46",
+      "published_at": "2026-12-24T19:05:11+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Vazirlar Mahkamasining ijro etuvchi tuzilmasini takomillashtirish toʻgʻrisida",
+        "one_liner": "Energetika sohasini boshqarishni kuchaytirish maqsadida Bosh vazirning oʻrinbosari – energetika vaziri lavozimi joriy etilib, vazirlik tuzilmasiga qoʻshimcha oʻrinbosarlar qoʻshildi.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Oʻzbekiston Respublikasi Bosh vazirining yoqilgʻi-energetika masalalari boʻyicha oʻrinbosari – energetika vaziri lavozimi kiritildi.",
+          "Qoʻshimcha 5 ta shtat birligi hisobiga Yoqilgʻi-energetika masalalari kotibiyati tashkil etildi.",
+          "Energetika vazirligiga 3 nafar qoʻshimcha vazir oʻrinbosari (iqtisodiyot va moliya, investitsiyalar, energetika xavfsizligini taʼminlash boʻyicha) lavozimlari kiritildi."
+        ],
+        "who_affected": "Vazirlar Mahkamasi, Energetika vazirligi, Iqtisodiyot va moliya vazirligi hamda yoqilgʻi-energetika sohasi korxonalari",
+        "effective_date": "24.12.2026",
+        "key_numbers": [
+          "5 ta штаt birligi",
+          "3 nafar qoʻshimcha vazir oʻrinbosari"
+        ],
+        "action_required": "Tegishli vazirlik va idoralar rahbarlari bir hafta muddatda vazirlik markaziy apparati tuzilmasi hamda vazifalar taqsimotini qayta tasdiqlashi lozim."
+      },
+      "en": {
+        "headline": "On additional measures to improve the executive structure of the Cabinet of Ministers",
+        "one_liner": "To strengthen energy sector management, the position of Deputy Prime Minister – Minister of Energy was introduced, and additional deputy positions were added to the ministry structure.",
+        "change_type": "amendment",
+        "what_changed": [
+          "The position of Deputy Prime Minister for Fuel and Energy Complex Issues – Minister of Energy was established.",
+          "The Fuel and Energy Complex Secretariat was formed with 5 additional staff units.",
+          "Three new deputy energy minister positions (for economy and finance, investments, and energy security) were added to the Ministry of Energy."
+        ],
+        "who_affected": "Cabinet of Ministers, Ministry of Energy, Ministry of Economy and Finance, and fuel and energy sector enterprises",
+        "effective_date": "24.12.2026",
+        "key_numbers": [
+          "5 staff units",
+          "3 deputy ministers"
+        ],
+        "action_required": "Heads of relevant ministries and agencies must re-approve the structure of the central apparatus and the distribution of duties within one week."
+      },
+      "ru": {
+        "headline": "О дополнительных мерах по совершенствованию исполнительной структуры Кабинета Министров",
+        "one_liner": "В целях усиления управления энергетической сферой введена должность Премьер-министра – министра энергетики, а также добавлены новые должности заместителей министра.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Введена должность заместителя Премьер-министра по вопросам топливно-энергетического комплекса – министра энергетики.",
+          "Образован Секретарь по вопросам топливно-энергетического комплекса за счет 5 дополнительных штатных единиц.",
+          "В структуру Министерства энергетики введены 3 новые должности заместителей министра (по экономике и финансам, инвестициям, обеспечению энергетической безопасности)."
+        ],
+        "who_affected": "Кабинет Министров, Министерство энергетики, Министерство экономики и финансов, предприятия топливно-энергетического комплекса",
+        "effective_date": "24.12.2026",
+        "key_numbers": [
+          "5 штатных единиц",
+          "3 заместителя министра"
+        ],
+        "action_required": "Руководителям соответствующих министерств и ведомств в недельный срок переутвердить структуру центрального аппарата и распределение обязанностей."
+      }
+    },
+    {
+      "doc_id": "8678098",
+      "doc_number": "2823-V",
+      "doc_type": "Oʻzbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi Kengashining qarori",
+      "title": "Oʻzbekiston Respublikasi Oliy Majlisi Qonunchilik palatasining navbatdagi majlisini oʻtkazish toʻgʻrisida",
+      "adopted_date": "30.11.2026",
+      "effective_date": "30.11.2026",
+      "importance": 5,
+      "sector": "davlat",
+      "secondary_sectors": [
+        "sud",
+        "ekologiya"
+      ],
+      "tags": [
+        "davlat",
+        "sud",
+        "ekologiya",
+        "oliymajlis",
+        "qonunchilikpalatasi",
+        "kengashqarori",
+        "kuntartibi"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8678098",
+      "url_ru": "https://lex.uz/ru/docs/8681360",
+      "url_en": "",
+      "url_uz_cyrl": "https://lex.uz/docs/-8678098",
+      "pdf_url": "",
+      "telegraph_en_url": "https://telegra.ph/2823-V-Next-meeting-of-the-Legislative-Chamber-of-the-Oliy-Majlis-scheduled-12-24",
+      "telegraph_ru_url": "https://telegra.ph/2823-V-Naznacheno-ocherednoe-zasedanie-Zakonodatelnoj-palaty-Olij-Mazhlisa-12-24",
+      "telegram_message_id": 45,
+      "telegram_url": "https://t.me/lextahlil/45",
+      "published_at": "2026-12-24T19:05:02+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Oliy Majlis Qonunchilik palatasining navbatdagi majlisi belgilanndi",
+        "one_liner": "Qonunchilik palatasi Kengashining navbatdagi majlisi sanasi va uning kun tartibiga kiritilgan masalalar tasdiqlandi.",
+        "change_type": "organizational",
+        "what_changed": [
+          "Qonunchilik palatasining navbatdagi majlisi 2026-yil 1-dekabrga belgilandi",
+          "Kun tartibiga \"Chiqindilar toʻgʻrisida\"gi va boshqa qonun loyihalari kiritildi",
+          "Parlament soʻrovlari natijalari va mansabdor shaxslarning axborotlari tinglanishi belgilandi"
+        ],
+        "who_affected": "Oliy Majlis Qonunchilik palatasi deputatlari va masʼul davlat idoralari",
+        "effective_date": "2026-yil 30-noyabrdan",
+        "key_numbers": [
+          "2823-V",
+          "2026-yil 1-dekabr"
+        ],
+        "action_required": ""
+      },
+      "en": {
+        "headline": "Next meeting of the Legislative Chamber of the Oliy Majlis scheduled",
+        "one_liner": "The date of the next Legislative Chamber Council meeting and its agenda items have been approved.",
+        "change_type": "organizational",
+        "what_changed": [
+          "The next meeting of the Legislative Chamber is set for December 1, 2026",
+          "Draft laws including \"On Waste\" were included in the agenda",
+          "Responses to parliamentary inquiries and reports of officials were scheduled to be heard"
+        ],
+        "who_affected": "Deputies of the Legislative Chamber and relevant state bodies",
+        "effective_date": "From November 30, 2026",
+        "key_numbers": [
+          "2823-V",
+          "December 1, 2026"
+        ],
+        "action_required": ""
+      },
+      "ru": {
+        "headline": "Назначено очередное заседание Законодательной палаты Олий Мажлиса",
+        "one_liner": "Утверждены дата проведения очередного заседания Совета Законодательной палаты и вопросы его повестки дня.",
+        "change_type": "organizational",
+        "what_changed": [
+          "Очередное заседание Законодательной палаты назначено на 1 декабря 2026 года",
+          "В повестку дня включены законопроекты, в том числе «Об отходах»",
+          "Запланировано заслушивание ответов на парламентские запросы и информации должностных лиц"
+        ],
+        "who_affected": "Депутаты Законодательной палаты и профильные государственные органы",
+        "effective_date": "С 30 ноября 2026 года",
+        "key_numbers": [
+          "2823-V",
+          "1 декабря 2026 года"
+        ],
+        "action_required": ""
+      }
+    },
     {
       "doc_id": "-8681395",
       "doc_number": "697",
