@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25T04:30:03+00:00",
+  "generated_at": "2026-12-25T11:46:34+00:00",
   "channel": "@lextahlil",
   "channel_url": "https://t.me/lextahlil",
-  "total_documents": 40,
+  "total_documents": 49,
   "sectors": [
     {
       "code": "it",
@@ -18,7 +18,7 @@
       "uz": "Soliq va moliya",
       "en": "Tax & Finance",
       "ru": "Налоги и финансы",
-      "count": 9
+      "count": 13
     },
     {
       "code": "biznes",
@@ -26,7 +26,7 @@
       "uz": "Biznes va tadbirkorlik",
       "en": "Business & Entrepreneurship",
       "ru": "Бизнес и предпринимательство",
-      "count": 24
+      "count": 30
     },
     {
       "code": "bank",
@@ -34,7 +34,7 @@
       "uz": "Bank va kredit",
       "en": "Banking & Credit",
       "ru": "Банки и кредиты",
-      "count": 2
+      "count": 3
     },
     {
       "code": "talim",
@@ -42,7 +42,7 @@
       "uz": "Taʼlim va fan",
       "en": "Education & Science",
       "ru": "Образование и наука",
-      "count": 6
+      "count": 7
     },
     {
       "code": "tibbiyot",
@@ -74,7 +74,7 @@
       "uz": "Mehnat va bandlik",
       "en": "Labor & Employment",
       "ru": "Труд и занятость",
-      "count": 3
+      "count": 4
     },
     {
       "code": "ijtimoiy",
@@ -82,7 +82,7 @@
       "uz": "Ijtimoiy himoya",
       "en": "Social Protection",
       "ru": "Социальная защита",
-      "count": 5
+      "count": 6
     },
     {
       "code": "energetika",
@@ -106,7 +106,7 @@
       "uz": "Qishloq xoʻjaligi",
       "en": "Agriculture",
       "ru": "Сельское хозяйство",
-      "count": 1
+      "count": 2
     },
     {
       "code": "turizm",
@@ -146,7 +146,7 @@
       "uz": "Prokuratura va tergov",
       "en": "Prosecution & Investigation",
       "ru": "Прокуратура и следствие",
-      "count": 2
+      "count": 3
     },
     {
       "code": "kodeks",
@@ -154,7 +154,7 @@
       "uz": "Kodekslar va nazariya",
       "en": "Codes & Legal Theory",
       "ru": "Кодексы и теория права",
-      "count": 7
+      "count": 9
     },
     {
       "code": "xalqaro",
@@ -170,10 +170,761 @@
       "uz": "Davlat boshqaruvi",
       "en": "Governance & Law",
       "ru": "Госуправление и право",
-      "count": 18
+      "count": 22
     }
   ],
   "documents": [
+    {
+      "doc_id": "8685212",
+      "doc_number": "",
+      "doc_type": "Oʻzbekiston Respublikasi Iqtisodiyot va moliya vazirining buyrugʻi рег",
+      "title": "Oʻzbekiston Respublikasi moliyaviy hisobotning milliy standarti (50-sonli MHMS) “Xaridorlar bilan tuzilgan shartnomalar boʻyicha tushum va xarajatlar hisobi”ni tasdiqlash haqida",
+      "adopted_date": "24.12.2026",
+      "effective_date": "01.01.2028",
+      "importance": 9,
+      "sector": "soliq",
+      "secondary_sectors": [
+        "biznes",
+        "kodeks"
+      ],
+      "tags": [
+        "soliq",
+        "biznes",
+        "kodeks",
+        "mhms",
+        "buxgalteriya",
+        "tushum",
+        "shartnoma",
+        "standart"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8685212",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/8685212",
+      "telegraph_en_url": "https://telegra.ph/National-Financial-Reporting-Standard-No-50-on-Revenue-and-Expenses-from-Contracts-with-Customers-Approved-12-25",
+      "telegraph_ru_url": "https://telegra.ph/Utverzhden-NSBU--50-Uchet-vyruchki-i-rashodov-po-dogovoram-s-pokupatelyami-12-25",
+      "telegram_message_id": 56,
+      "telegram_url": "https://t.me/lextahlil/56",
+      "published_at": "2026-12-25T11:46:34+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "50-sonli MHMS “Xaridorlar bilan tuzilgan shartnomalar bo‘yicha tushum va xarajatlar hisobi” tasdiqlandi",
+        "one_liner": "Xaridorlar bilan tuzilgan shartnomalar boʻyicha tushum va xarajatlarni tan olish, baholash hamda moliyaviy hisobotda aks ettirishning 5-bosqichli yangi milliy standarti joriy etildi.",
+        "change_type": "new",
+        "what_changed": [
+          "50-sonli Milliy moliyaviy hisobot standarti (MHMS) tasdiqlandi va tushumni tan olishning 5 ta bosqichidan iborat modeli belgilandi.",
+          "Avval amal qilgan 2-sonli BHMS (“Asosiy xoʻjalik faoliyatidan daromadlar”) va 17-sonli BHMS (“Kapital qurilishning pudrat shartnomalari”) oʻz kuchini yoʻqotdi.",
+          "Tashkilotlar uchun shartnomalarni aniqlash, bajarish majburiyatlari, operatsiya narxini taqsimlash va tushumni tan olish tartiblari aniq belgilab berildi."
+        ],
+        "who_affected": "Mulkchilik shaklidan qatʼi nazar Oʻzbekistonda faoliyat yurituvchi yuridik shaxslar (jamoat ahamiyatiga ega tashkilotlar va budjet tashkilotlari bundan mustasno).",
+        "effective_date": "2028-yil 1-yanvardan eʼtiboran kuchga kiradi.",
+        "key_numbers": [
+          "50-son",
+          "4001",
+          "2028-yil 1-yanvar"
+        ],
+        "action_required": "Tashkilotlar oʻzlarining hisob siyosatini yangi standart talablariga muvofiqlashtirishi va 2028-yil 1-yanvarga qadar bajarilishi tugallanmagan shartnomalar boʻyicha qoldiqlarni qayta hisoblashga tayyorgarlik koʻrishi kerak."
+      },
+      "en": {
+        "headline": "National Financial Reporting Standard No. 50 on Revenue and Expenses from Contracts with Customers Approved",
+        "one_liner": "A new 5-step national standard for recognizing, measuring, and reporting revenue and expenses from customer contracts has been introduced.",
+        "change_type": "new",
+        "what_changed": [
+          "National Financial Reporting Standard (NFRS No. 50) was approved, introducing a 5-step revenue recognition model.",
+          "Previous accounting standards (NFRS No. 2 on income from main activities and NFRS No. 17 on capital construction contracts) were repealed.",
+          "Clear rules were established for identifying contracts, performance obligations, transaction price allocation, and recognizing revenue."
+        ],
+        "who_affected": "Legal entities operating in Uzbekistan regardless of ownership form (excluding public interest entities and budgetary organizations).",
+        "effective_date": "Takes effect on January 1, 2028.",
+        "key_numbers": [
+          "No. 50",
+          "4001",
+          "January 1, 2028"
+        ],
+        "action_required": "Organizations must align their accounting policies with the new standard requirements and prepare to recalculate balances for uncompleted contracts by January 1, 2028."
+      },
+      "ru": {
+        "headline": "Утвержден НСБУ № 50 «Учет выручки и расходов по договорам с покупателями»",
+        "one_liner": "Введен новый национальный стандарт, устанавливающий 5-этапную модель признания, оценки и отражения в отчетности выручки и расходов по договорам с покупателями.",
+        "change_type": "new",
+        "what_changed": [
+          "Утвержден Национальный стандарт финансовой отчетности (НСБУ № 50), определяющий модель признания выручки в 5 этапов.",
+          "Утратили силу ранее действовавшие НСБУ № 2 («Доходы от основной хозяйственной деятельности») и НСБУ № 17 («Договоры подряда на капитальное строительство»).",
+          "Установлены четкие правила идентификации договоров, исполнения обязательств, распределения цены сделки и признания выручки."
+        ],
+        "who_affected": "Юридические лица, осуществляющие деятельность в Узбекистане, независимо от формы собственности (за исключением общественно значимых организаций и бюджетных организаций).",
+        "effective_date": "Вводится в действие с 1 января 2028 года.",
+        "key_numbers": [
+          "№ 50",
+          "4001",
+          "1 января 2028 года"
+        ],
+        "action_required": "Организациям необходимо привести свою учетную политику в соответствие с требованиями нового стандарта и подготовиться к пересчету остатков по незавершенным договорам к 1 января 2028 года."
+      }
+    },
+    {
+      "doc_id": "8684314",
+      "doc_number": "",
+      "doc_type": "Oʻzbekiston Respublikasi Iqtisodiyot va moliya vazirligi huzuridagi Bojxona qoʻmitasining qarori рег",
+      "title": "Tovarlarning bojxona qiymatini aniqlash boʻyicha dastlabki qarorni qabul qilish tartibi toʻgʻrisidagi nizomni tasdiqlash haqida",
+      "adopted_date": "24.12.2026",
+      "effective_date": "01.01.2027",
+      "importance": 7,
+      "sector": "biznes",
+      "secondary_sectors": [
+        "soliq"
+      ],
+      "tags": [
+        "biznes",
+        "soliq",
+        "bojxona",
+        "bojxonaqiymati",
+        "dastlabkiqaror",
+        "tifishtirokchilari"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8684314",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/8684314",
+      "telegraph_en_url": "https://telegra.ph/Procedure-for-issuing-preliminary-decisions-on-customs-value-determination-of-goods-approved-12-25",
+      "telegraph_ru_url": "https://telegra.ph/Utverzhden-poryadok-prinyatiya-predvaritelnogo-resheniya-ob-opredelenii-tamozhennoj-stoimosti-tovarov-12-25",
+      "telegram_message_id": 55,
+      "telegram_url": "https://t.me/lextahlil/55",
+      "published_at": "2026-12-25T11:46:23+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Tovarlarning bojxona qiymatini aniqlash bo‘yicha dastlabki qarorni qabul qilish tartibi tasdiqlandi",
+        "one_liner": "Tashqi iqtisodiy faoliyat ishtirokchilariga tovarlarni olib kelishdan oldin ularning bojxona qiymatini aniqlash bo‘yicha dastlabki qaror olish imkoniyati yaratildi.",
+        "change_type": "new",
+        "what_changed": [
+          "Tashqi iqtisodiy faoliyat ishtirokchilariga tovarlar bojxona chegarasidan o‘tkazilishidan oldin bojxona qiymatini aniqlash bo‘yicha dastlabki qaror olish huquqi berildi.",
+          "Dastlabki qarorni olish va taqdim etish ixtiyoriy bo‘lib, u barcha bojxona organlari uchun 90 kalendar kun davomida majburiy hisoblanadi.",
+          "Arizalar Bojxona qo‘mitasining Yagona avtomatlashtirilgan axborot tizimi orqali 10 ish kuni ichida ko‘rib chiqiladi."
+        ],
+        "who_affected": "Tashqi iqtisodiy faoliyat bilan shug‘ullanuvchi tadbirkorlik subyektlari va importyorlar.",
+        "effective_date": "2027-yil 1-yanvardan",
+        "key_numbers": [
+          "90 kalendar kun",
+          "10 ish kuni",
+          "15 kalendar kun"
+        ],
+        "action_required": "Dastlabki qaror olish istagida bo‘lgan tadbirkorlar bojxona organiga yozma yoki veb-sayt orqali ariza va kerakli hujjatlarni taqdim etishi lozim."
+      },
+      "en": {
+        "headline": "Procedure for issuing preliminary decisions on customs value determination of goods approved",
+        "one_liner": "Foreign economic activity participants are granted the opportunity to obtain preliminary decisions on customs valuation before importing goods.",
+        "change_type": "new",
+        "what_changed": [
+          "Foreign economic activity participants have the right to obtain a preliminary decision on customs valuation before goods cross the customs border.",
+          "Obtaining and submitting a preliminary decision is voluntary and binding for all customs authorities for 90 calendar days.",
+          "Applications are processed within 10 business days through the Automated Information System of the Customs Committee."
+        ],
+        "who_affected": "Business entities engaged in foreign economic activity and importers.",
+        "effective_date": "January 1, 2027",
+        "key_numbers": [
+          "90 calendar days",
+          "10 business days",
+          "15 calendar days"
+        ],
+        "action_required": "Entrepreneurs wishing to obtain a preliminary decision must submit an application and required documents to the customs authority in writing or via the website."
+      },
+      "ru": {
+        "headline": "Утвержден порядок принятия предварительного решения об определении таможенной стоимости товаров",
+        "one_liner": "Участникам ВЭД предоставлена возможность получать предварительные решения по определению таможенной стоимости товаров до их ввоза.",
+        "change_type": "new",
+        "what_changed": [
+          "Участникам внешнеэкономической деятельности предоставлено право получать предварительное решение об определении таможенной стоимости товаров до их пересечения таможенной границы.",
+          "Получение и представление предварительного решения является добровольным и обязательным для всех таможенных органов в течение 90 календарных дней.",
+          "Заявления рассматриваются в течение 10 рабочих дней через Единую автоматизированную информационную систему Таможенного комитета."
+        ],
+        "who_affected": "Субъекты предпринимательства, осуществляющие внешнеэкономическую деятельность, и импортеры.",
+        "effective_date": "С 1 января 2027 года",
+        "key_numbers": [
+          "90 календарных дней",
+          "10 рабочих дней",
+          "15 календарных дней"
+        ],
+        "action_required": "Предпринимателям, желающим получить предварительное решение, необходимо подать заявление и необходимые документы в таможенный орган письменно или через веб-сайт."
+      }
+    },
+    {
+      "doc_id": "8685328",
+      "doc_number": "",
+      "doc_type": "Oʻzbekiston Respublikasi soliq qoʻmitasining qarori рег",
+      "title": "“Davlat soliq xizmati organlari tomonidan soliq toʻlovchilar faoliyatida amalga oshiriladigan soliq nazorati tadbirini videotasvirga olish tartibi toʻgʻrisidagi nizomni tasdiqlash haqida”gi qaror, shuningdek unga oʻzgartirishlarni oʻz kuchini yoʻqotgan deb topish toʻgʻrisida",
+      "adopted_date": "24.12.2026",
+      "effective_date": "25.12.2026",
+      "importance": 5,
+      "sector": "soliq",
+      "secondary_sectors": [
+        "biznes"
+      ],
+      "tags": [
+        "soliq",
+        "biznes",
+        "soliqnazorati",
+        "videotasvir",
+        "soliqqoʻmitasi",
+        "oʻzkuchiniyoʻqotdi"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8685328",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/8685328",
+      "telegraph_en_url": "https://telegra.ph/Regulations-on-video-recording-of-tax-control-procedures-have-been-repealed-12-25",
+      "telegraph_ru_url": "https://telegra.ph/Polozhenie-o-videozapisi-nalogovogo-kontrolya-priznano-utrativshim-silu-12-25",
+      "telegram_message_id": 54,
+      "telegram_url": "https://t.me/lextahlil/54",
+      "published_at": "2026-12-25T11:46:15+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Soliq nazoratini videotasvirga olish tartibi haqidagi nizom oʻz kuchini yoʻqotdi",
+        "one_liner": "Soliq xizmati organlari tomonidan soliq nazorati tadbirlarini videotasvirga olish tartibini belgilovchi idoraviy hujjat va unga kiritilgan oʻzgartirishlar bekor qilindi.",
+        "change_type": "repeal",
+        "what_changed": [
+          "Soliq nazorati tadbirini videotasvirga olish tartibi toʻgʻrisidagi nizomni tasdiqlash haqidagi 2019-yilgi qaror oʻz kuchini yoʻqotdi.",
+          "Ushbu nizomga oʻzgartirishlar kiritish haqidagi 2025-yilgi qaror bekor qilindi.",
+          "Ayrim idoraviy hujjatlarga oʻzgartirish kirituvchi buyruqning tegishli bandi oʻz kuchini yoʻqotdi."
+        ],
+        "who_affected": "Tadbirkorlar, soliq toʻlovchilar va davlat soliq xizmati organlari",
+        "effective_date": "2025-yil 25-dekabrdan (rasmiy eʼlon qilingan kundan eʼtiboran)",
+        "key_numbers": [
+          "3207-2"
+        ],
+        "action_required": "Soliq nazorati tadbirlarini tashkil etishda amaldagi umumiy qonunchilik talablariga rioya qilish zarur."
+      },
+      "en": {
+        "headline": "Regulations on video recording of tax control procedures have been repealed",
+        "one_liner": "The departmental regulation establishing the procedure for video recording of tax control measures by tax authorities has been cancelled.",
+        "change_type": "repeal",
+        "what_changed": [
+          "The 2019 resolution approving the regulation on video recording tax control measures was repealed.",
+          "The 2025 resolution amending this regulation was cancelled.",
+          "The relevant clause of the order amending certain departmental acts lost its force."
+        ],
+        "who_affected": "Entrepreneurs, taxpayers, and state tax service authorities",
+        "effective_date": "From December 25, 2025 (from the date of official publication)",
+        "key_numbers": [
+          "3207-2"
+        ],
+        "action_required": "Comply with current general legislative requirements when organizing tax control measures."
+      },
+      "ru": {
+        "headline": "Положение о видеозаписи налогового контроля признано утратившим силу",
+        "one_liner": "Отменено ведомственное положение, определяющее порядок видеофиксации мероприятий налогового контроля налоговыми органами.",
+        "change_type": "repeal",
+        "what_changed": [
+          "Утратило силу постановление 2019 года об утверждении положения о порядке видеозаписи мероприятий налогового контроля.",
+          "Отменено постановление 2025 года о внесении изменений в данное положение.",
+          "Утратил силу соответствующий пункт приказа о внесении изменений в некоторые ведомственные акты."
+        ],
+        "who_affected": "Предприниматели, налогоплательщики и органы государственной налоговой службы",
+        "effective_date": "С 25 декабря 2025 года (со дня официального опубликования)",
+        "key_numbers": [
+          "3207-2"
+        ],
+        "action_required": "При организации мероприятий налогового контроля необходимо руководствоваться общими требованиями действующего законодательства."
+      }
+    },
+    {
+      "doc_id": "8685253",
+      "doc_number": "",
+      "doc_type": "Oʻzbekiston Respublikasi Markaziy banki boshqaruvining qarori рег",
+      "title": "Oʻzbekiston Respublikasi hududida bank kartalarining chiqarilishi va muomalada boʻlishi qoidalari toʻgʻrisidagi nizomga qoʻshimchalar kiritish haqida",
+      "adopted_date": "24.12.2026",
+      "effective_date": "25.12.2026",
+      "importance": 7,
+      "sector": "bank",
+      "secondary_sectors": [
+        "ijtimoiy",
+        "biznes"
+      ],
+      "tags": [
+        "bank",
+        "ijtimoiy",
+        "biznes",
+        "bankkartasi",
+        "pensioner",
+        "faceid",
+        "islomiybank",
+        "markaziybank"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8685253",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/8685253",
+      "telegraph_en_url": "https://telegra.ph/Face-ID-requirements-for-pensioners-and-Islamic-banking-provisions-added-to-card-rules-12-25",
+      "telegraph_ru_url": "https://telegra.ph/Vvedeny-trebovaniya-Face-ID-dlya-pensionerov-i-normy-islamskogo-bankinga-pri-vydache-kart-12-25",
+      "telegram_message_id": 53,
+      "telegram_url": "https://t.me/lextahlil/53",
+      "published_at": "2026-12-25T11:46:09+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Bank kartalarini berishda Face-ID va islomiy moliyalashtirish qoidalari kiritildi",
+        "one_liner": "Pensionerlarga bank kartalarini taqdim etishda biometrik identifikatsiya (Face-ID) talabi oʻrnatildi va islomiy bank faoliyati litsenziyasiga oid qoʻshimchalar kiritildi.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Pensionerlarga bank kartalarini taqdim etishda ularni biometrik identifikatsiyadan (Face-ID) oʻtkazish talabi qoʻshildi.",
+          "Jismoniy xususiyatlari (nuqsonlari) sababli Face-ID qilish imkoni boʻlmaganda muqobil identifikatsiya va autentifikatsiya usullarini qoʻllash belgilandi.",
+          "Bank kartalari muomalasi qoidalariga islomiy bank faoliyatini amalga oshirish huquqini beruvchi litsenziyaga oid qoʻshimchalar kiritildi."
+        ],
+        "who_affected": "Pensionerlar, tijorat banklari va islomiy moliyalashtirish xizmatlarini joriy etuvchi moliya institutlari.",
+        "effective_date": "2025-yil 25-dekabrdan (rasmiy eʼlon qilingan kundan eʼtiboran kuchga kiradi, matndagi kuchga kirish sanasi boʻyicha).",
+        "key_numbers": [
+          "3294-5"
+        ],
+        "action_required": "Banklar pensionerlarga karta topshirishda Face-ID yoki muqobil usullarni qoʻllash tartibini taʼminlashi kerak."
+      },
+      "en": {
+        "headline": "Face-ID requirements for pensioners and Islamic banking provisions added to card rules",
+        "one_liner": "Mandatory biometric identification (Face-ID) for issuing cards to pensioners and provisions for Islamic banking licenses were introduced.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Added a requirement to conduct biometric identification (Face-ID) when issuing bank cards to pensioners.",
+          "Specified that alternative identification methods should be used if physical limitations prevent Face-ID.",
+          "Added provisions regarding licenses granting the right to carry out Islamic banking activities."
+        ],
+        "who_affected": "Pensioners, commercial banks, and financial institutions engaged in Islamic banking.",
+        "effective_date": "December 25, 2026 (effective from the date of official publication).",
+        "key_numbers": [
+          "3294-5"
+        ],
+        "action_required": "Banks must ensure Face-ID or alternative authentication is applied when issuing cards to pensioners."
+      },
+      "ru": {
+        "headline": "Введены требования Face-ID для пенсионеров и нормы исламского банкинга при выдаче карт",
+        "one_liner": "Установлено обязательное прохождение биометрической идентификации (Face-ID) при выдаче банковских карт пенсионерам и добавлены нормы об исламском банкинге.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Добавлено требование о прохождении пенсионерами биометрической идентификации (Face-ID) при получении банковских карт.",
+          "Предусмотрено использование альтернативных методов идентификации при физических ограничениях (дефектах), препятствующих прохождению Face-ID.",
+          "В правила обращения банковских карт внесены дополнения, касающиеся лицензий на осуществление исламской банковской деятельности."
+        ],
+        "who_affected": "Пенсионеры, коммерческие банки и финансовые организации.",
+        "effective_date": "25 декабря 2026 года (вступает в силу со дня официального опубликования).",
+        "key_numbers": [
+          "3294-5"
+        ],
+        "action_required": "Банкам необходимо обеспечить применение Face-ID или альтернативных способов аутентификации при выдаче карт пенсионерам."
+      }
+    },
+    {
+      "doc_id": "8685141",
+      "doc_number": "",
+      "doc_type": "Oʻzbekiston Respublikasi Adliya vazirining buyrugʻi рег",
+      "title": "Oʻzbekiston Respublikasi Adliya vazirligi huzuridagi “Oʻzarxiv” agentligi tomonidan qabul qilingan ayrim idoraviy normativ-huquqiy hujjatlarga oʻzgartirish va qoʻshimchalar kiritish toʻgʻrisida",
+      "adopted_date": "24.12.2026",
+      "effective_date": "25.12.2026",
+      "importance": 5,
+      "sector": "davlat",
+      "secondary_sectors": [
+        "biznes"
+      ],
+      "tags": [
+        "davlat",
+        "biznes",
+        "arxiv",
+        "elektronarxiv",
+        "hujjat",
+        "adliyavazirligi",
+        "ozarxiv"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8685141",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/8685141",
+      "telegraph_en_url": "https://telegra.ph/Procedures-for-electronic-archives-and-document-expertise-updated-12-25",
+      "telegraph_ru_url": "https://telegra.ph/Obnovleny-poryadki-ehlektronnyh-arhivov-i-ehkspertizy-dokumentov-12-25",
+      "telegram_message_id": 52,
+      "telegram_url": "https://t.me/lextahlil/52",
+      "published_at": "2026-12-25T11:45:55+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Elektron arxiv va hujjatlar ekspertizasi tartiblari yangilandi",
+        "one_liner": "“Oʻzarxiv” agentligining idoraviy hujjatlariga elektron arxiv talablari va hujjatlarni ekspertizadan oʻtkazish boʻyicha oʻzgartirishlar kiritildi.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Elektron arxiv tushunchasi va uni tashkil etish talablari, shu jumladan apparat-dasturiy taʼminot, raqamlashtirish qurilmalari va kiberxavfsizlik talablari belgilandi.",
+          "Elektron hujjatlar va elektron nusshalarni saqlash muddatlari qogʻozdagi hujjatlar muddatidan kam boʻlmasligi belgilandi.",
+          "Davlat organlari va tashkilotlari tomonidan ekspertiza hujjatlari Yagona milliy arxiv axborot tizimi orqali tuzilishi belgilandi."
+        ],
+        "who_affected": "Davlat organlari, tashkilotlar, idoraviy arxivlar va yuridik shaxslar.",
+        "effective_date": "2025-yil 25-dekabrdan (rasmiy eʼlon qilingan kundan eʼtiboran).",
+        "key_numbers": [],
+        "action_required": "Tashkilotlar oʻz elektron arxivlarini yangilangan talablarga muvofiqlashtirishi va hujjatlarni Yagona milliy arxiv axborot tizimi orqali yuritishi kerak."
+      },
+      "en": {
+        "headline": "Procedures for electronic archives and document expertise updated",
+        "one_liner": "Amendments were made to departmental acts of the \"Uzarchive\" agency regarding electronic archive requirements and document expertise.",
+        "change_type": "amendment",
+        "what_changed": [
+          "The definition and requirements for electronic archives, including hardware-software tools, digitization devices, and cybersecurity, were established.",
+          "It is set that storage periods for electronic documents and electronic copies must not be shorter than those for paper documents.",
+          "State bodies and organizations must generate expertise documents through the Unified National Archive Information System."
+        ],
+        "who_affected": "State bodies, organizations, departmental archives, and legal entities.",
+        "effective_date": "From December 25, 2025 (effective from the date of official publication).",
+        "key_numbers": [],
+        "action_required": "Organizations must align their electronic archives with updated requirements and manage documents through the Unified National Archive Information System."
+      },
+      "ru": {
+        "headline": "Обновлены порядки электронных архивов и экспертизы документов",
+        "one_liner": "В ведомственные акты агентства «Узархив» внесены изменения касательно требований к электронным архивам и экспертизе документов.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Установлены понятие электронного архива и требования к нему, включая аппаратно-программное обеспечение, средства оцифровки и кибербезопасность.",
+          "Определено, что сроки хранения электронных документов и электронных копий не должны быть меньше сроков для бумажных документов.",
+          "Государственные органы и организации должны формировать документы экспертизы через Единую национальную архивную информационную систему."
+        ],
+        "who_affected": "Государственные органы, организации, ведомственные архивы и юридические лица.",
+        "effective_date": "С 25 декабря 2025 года (со дня официального опубликования).",
+        "key_numbers": [],
+        "action_required": "Организациям необходимо привести свои электронные архивы в соответствие с новыми требованиями и вести документы через Единую национальную архивную информационную систему."
+      }
+    },
+    {
+      "doc_id": "-8685032",
+      "doc_number": "699",
+      "doc_type": "Oʻzbekiston Respublikasi Vazirlar Mahkamasining qarori",
+      "title": "Qishloq xoʻjaligi mahsulotlari yetishtiruvchilarni qoʻllab-quvvatlashning qoʻshimcha chora-tadbirlari toʻgʻrisida",
+      "adopted_date": "24.12.2026",
+      "effective_date": "25.12.2026",
+      "importance": 9,
+      "sector": "qishloq",
+      "secondary_sectors": [
+        "biznes",
+        "soliq"
+      ],
+      "tags": [
+        "qishloq",
+        "biznes",
+        "soliq",
+        "qishloqxoʻjaligi",
+        "subsidiya",
+        "fermer",
+        "klaster",
+        "paxta"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8685032",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8685032",
+      "telegraph_en_url": "https://telegra.ph/699-Additional-support-measures-for-agricultural-producers-approved-12-25",
+      "telegraph_ru_url": "https://telegra.ph/699-Utverzhdeny-dopolnitelnye-mery-podderzhki-proizvoditelej-selhozprodukcii-12-25",
+      "telegram_message_id": 51,
+      "telegram_url": "https://t.me/lextahlil/51",
+      "published_at": "2026-12-25T11:45:48+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Qishloq xoʻjaligi mahsulotlari yetishtiruvchilarni qoʻllab-quvvatlash choralari tasdiqlandi",
+        "one_liner": "Qishloq xoʻjaligi subyektlariga bir qator yoʻnalishlar boʻyicha subsidiyalar ajratish va moliyaviy qoʻllab-quvvatlash tartiblari belgilandi.",
+        "change_type": "new",
+        "what_changed": [
+          "Paxta va gʻalla yetishtiruvchilar, shuningdek klasterlarga imtiyozli kreditlar boʻyicha foiz toʻlovlarining bir qismi qoplab beriladi.",
+          "Suv tejaydigan sugʻorish texnologiyalarini joriy etish, issiqxonalar va baliqchilik xoʻjaliklarini subsidiyalash tartiblari tasdiqlandi.",
+          "Qishloq xoʻjaligi texnikasi, yoqilgʻi xarajatlari va nasldor chorva mollari importi boʻyicha xarajatlarning bir qismi qoplanadi."
+        ],
+        "who_affected": "Qishloq xoʻjaligi mahsulotlarini yetishtiruvchilar, fermer xoʻjaliklari, paxta-toʻqimachilik klasterlari va tadbirkorlik subyektlari",
+        "effective_date": "2025.12.25",
+        "key_numbers": [
+          "2.5 foiz punkti",
+          "5 foiz punkti",
+          "8 foiz punkti",
+          "500 ming soʻm",
+          "1.5 million soʻm"
+        ],
+        "action_required": "Qishloq xoʻjaligi subyektlari subsidiyalar olish uchun Agroportal orqali belgilangan muddatlarda murojaat qilishlari kerak."
+      },
+      "en": {
+        "headline": "Additional support measures for agricultural producers approved",
+        "one_liner": "Procedures for granting subsidies and financial support to agricultural entities in various areas were established.",
+        "change_type": "new",
+        "what_changed": [
+          "Part of the interest payments on preferential loans will be covered for cotton and grain growers, as well as clusters.",
+          "Procedures for subsidizing water-saving irrigation technologies, greenhouses, and fish farms were approved.",
+          "Part of the costs for agricultural machinery, fuel expenses, and the import of pedigree livestock will be reimbursed."
+        ],
+        "who_affected": "Agricultural producers, farms, cotton-textile clusters, and business entities",
+        "effective_date": "25.12.2026",
+        "key_numbers": [
+          "2.5 percentage points",
+          "5 percentage points",
+          "8 percentage points",
+          "500 thousand soums",
+          "1.5 million soums"
+        ],
+        "action_required": "Agricultural entities must apply via Agroportal within established deadlines to receive subsidies."
+      },
+      "ru": {
+        "headline": "Утверждены дополнительные меры поддержки производителей сельхозпродукции",
+        "one_liner": "Установлен порядок выделения субсидий и финансовой поддержки субъектам сельского хозяйства по различным направлениям.",
+        "change_type": "new",
+        "what_changed": [
+          "Хлопкоробам, зерноводческим хозяйствам и кластерам покрывается часть процентных платежей по льготным кредитам.",
+          "Утверждены порядки субсидирования внедрения водосберегающих технологий полива, теплиц и рыбных хозяйств.",
+          "Возмещается часть расходов на сельхозтехнику, затраты на топливо и импорт племенного скота."
+        ],
+        "who_affected": "Производители сельскохозяйственной продукции, фермерские хозяйства, хлопково-текстильные кластеры и субъекты предпринимательства",
+        "effective_date": "25.12.2026",
+        "key_numbers": [
+          "2.5 процентных пункта",
+          "5 процентных пунктов",
+          "8 процентных пунктов",
+          "500 тысяч сумов",
+          "1.5 миллиона сумов"
+        ],
+        "action_required": "Субъектам сельского хозяйства необходимо подать заявки через Агропортал в установленные сроки для получения субсидий."
+      }
+    },
+    {
+      "doc_id": "8684327",
+      "doc_number": "",
+      "doc_type": "Oʻzbekiston Respublikasi taʼlim va ilm-fan vazirining buyrugʻi рег",
+      "title": "Oʻzbekiston Respublikasi Taʼlim va ilm-fan vazirligining ayrim idoraviy normativ-huquqiy hujjatlariga oʻzgartirishlar kiritish haqida",
+      "adopted_date": "24.12.2026",
+      "effective_date": "25.12.2026",
+      "importance": 5,
+      "sector": "talim",
+      "secondary_sectors": [
+        "davlat"
+      ],
+      "tags": [
+        "talim",
+        "davlat",
+        "taʼlimvazirligi",
+        "idoraviyhujjatlar",
+        "oʻzgartirishlar"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8684327",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/8684327",
+      "telegraph_en_url": "https://telegra.ph/Amendments-made-to-departmental-acts-of-the-Ministry-of-Education-and-Science-12-25",
+      "telegraph_ru_url": "https://telegra.ph/Vneseny-izmeneniya-v-vedomstvennye-akty-Ministerstva-obrazovaniya-i-nauki-12-25",
+      "telegram_message_id": 50,
+      "telegram_url": "https://t.me/lextahlil/50",
+      "published_at": "2026-12-25T11:45:30+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Taʼlim va ilm-fan vazirligining idoraviy hujjatlariga oʻzgartirishlar kiritildi",
+        "one_liner": "Ayrim idoraviy normativ-huquqiy hujjatlardagi vazirlik nomlari va tuzilmalariga oid atamalar yangi Taʼlim va ilm-fan vazirligiga muvofiqlashtirildi.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Maktabgacha va maktab taʼlimi vazirligi hamda Oliy taʼlim, fan va innovatsiyalar vazirligi nomlari Taʼlim va ilm-fan vazirligiga oʻzgartirildi.",
+          "Tuman (shahar) maktabgacha va maktab taʼlimi boʻlimlari nomi tuman (shahar) taʼlim boʻlimlari deb qayta nomlandi.",
+          "Ayrim vazirlik tuzilmalari va idoraviy atamalar yangi tashkil etilgan vazirlik tizimiga muvofiq moslashtirildi."
+        ],
+        "who_affected": "Taʼlim tashkilotlari, oʻqituvchilar, talabalar, oʻquvchilar va taʼlim tizimidagi barcha idoralar.",
+        "effective_date": "2025-yil 25-dekabrdan rasmiy eʼlon qilingan kundan eʼtiboran kuchga kiradi.",
+        "key_numbers": [],
+        "action_required": "Taʼlim tashkilotlari va masʼul xodimlar oʻz faoliyatida yangi idoraviy nomlar va atamalarni qoʻllashlari kerak."
+      },
+      "en": {
+        "headline": "Amendments made to departmental acts of the Ministry of Education and Science",
+        "one_liner": "Names of ministries and organizational terms in certain departmental regulatory acts were aligned with the new Ministry of Education and Science.",
+        "change_type": "amendment",
+        "what_changed": [
+          "The names of the Ministry of Preschool and School Education and the Ministry of Higher Education, Science and Innovations were changed to the Ministry of Education and Science.",
+          "District (city) preschool and school education departments were renamed to district (city) education departments.",
+          "Certain ministry structures and departmental terms were adjusted according to the newly established ministry system."
+        ],
+        "who_affected": "Educational institutions, teachers, students, pupils, and all entities within the education system.",
+        "effective_date": "Enters into force from the date of official publication on December 25, 2026.",
+        "key_numbers": [],
+        "action_required": "Educational organizations and responsible personnel must use the new departmental names and terms in their operations."
+      },
+      "ru": {
+        "headline": "Внесены изменения в ведомственные акты Министерства образования и науки",
+        "one_liner": "Названия министерств и организационные термины в ряде ведомственных нормативно-правовых актов приведены в соответствие с новым Министерством образования и науки.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Наименования Министерства дошкольного и школьного образования и Министерства высшего образования, науки и инноваций заменены на Министерство образования и науки.",
+          "Районные (городские) отделы дошкольного и школьного образования переименованы в районные (городские) отделы образования.",
+          "Отдельные структуры министерств и ведомственные термины приведены в соответствие с системой вновь образованного министерства."
+        ],
+        "who_affected": "Образовательные организации, педагоги, студенты, учащиеся и все ведомства системы образования.",
+        "effective_date": "Вступает в силу со дня официального опубликования 25 декабря 2026 года.",
+        "key_numbers": [],
+        "action_required": "Образовательным организациям и ответственным сотрудникам необходимо использовать новые ведомственные наименования и термины в своей деятельности."
+      }
+    },
+    {
+      "doc_id": "-8684137",
+      "doc_number": "O‘RQ-1211",
+      "doc_type": "Oʻzbekiston Respublikasining Qonuni",
+      "title": "Korrupsiyaga qarshi kurashish choralarining kuchaytirilishi munosabati bilan Oʻzbekiston Respublikasining ayrim qonun hujjatlariga qoʻshimcha va oʻzgartirishlar kiritish toʻgʻrisida",
+      "adopted_date": "24.12.2026",
+      "effective_date": "25.12.2026",
+      "importance": 9,
+      "sector": "prokuratura",
+      "secondary_sectors": [
+        "kodeks",
+        "davlat"
+      ],
+      "tags": [
+        "prokuratura",
+        "kodeks",
+        "davlat",
+        "korrupsiya",
+        "elektron_reestr",
+        "jinoyat_kodeksi",
+        "cheklovlar",
+        "xalqaro_korrupsiya"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8684137",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8684137",
+      "telegraph_en_url": "https://telegra.ph/ORQ-1211-Law-on-strengthening-anti-corruption-measures-adopted-12-25",
+      "telegraph_ru_url": "https://telegra.ph/ORQ-1211-Prinyat-zakon-ob-usilenii-mer-po-borbe-s-korrupciej-12-25",
+      "telegram_message_id": 49,
+      "telegram_url": "https://t.me/lextahlil/49",
+      "published_at": "2026-12-25T11:45:20+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Korrupsiyaga qarshi kurashni kuchaytirish boʻyicha qonun qabul qilindi",
+        "one_liner": "Xalqaro va transchegaraviy korrupsiya jinoyatlari uchun maxsus elektron reestr joriy etilib, unga kiritilgan shaxslarga qator cheklovlar va jinoiy javobgarlik belgilaнди.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Jinoyat kodeksiga maxsus elektron reestrdagi cheklovlarni buzganlik uchun yangi 226^1-modda kiritildi.",
+          "Xalqaro va transchegaraviy tusga ega korrupsiya jinoyatlari tushunchasi aniqlashtirildi.",
+          "Xalqaro korrupsiya jinoyatlarini sodir etgan shaxslarning maxsus elektron reestri va unga kiritilganlarga nisbatan davlat xaridlari, siyosiy faoliyat va OAVda qatnashish boʻyicha qator cheklovlar belgilandi."
+        ],
+        "who_affected": "Xalqaro va transchegaraviy korrupsiya jinoyatlarini sodir etgan shaxslar, davlat organlari hamda xaridlar ishtirokchilari.",
+        "effective_date": "2025-yil 25-dekabrdan eʼtiboran kuchga kiradi.",
+        "key_numbers": [
+          "5 baravarigacha bazaviy hisoblash miqdori (jarima)",
+          "3 yildan 7 yilgacha ozodlikdan mahrum qilish"
+        ],
+        "action_required": "Masʼul idoralar qonun hujjatlarini ushbu Qonunga muvofiqlashtirishi kerak."
+      },
+      "en": {
+        "headline": "Law on strengthening anti-corruption measures adopted",
+        "one_liner": "A special electronic register for international and transboundary corruption crimes was introduced, establishing restrictions and criminal liability for violators.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Article 226^1 was added to the Criminal Code penalizing the violation of restrictions imposed on persons in the special electronic register.",
+          "The definition of international and transboundary corruption offenses was clarified.",
+          "A special electronic register of individuals convicted of international corruption was established, along with restrictions on public procurement, political activity, and media participation for them."
+        ],
+        "who_affected": "Individuals convicted of international and transboundary corruption crimes, state bodies, and procurement participants.",
+        "effective_date": "Enters into force from December 25, 2025.",
+        "key_numbers": [
+          "Up to 5 times the basic calculation amount (fine)",
+          "3 to 7 years of imprisonment"
+        ],
+        "action_required": "Responsible authorities must bring legislation in line with this Law."
+      },
+      "ru": {
+        "headline": "Принят закон об усилении мер по борьбе с коррупцией",
+        "one_liner": "Введен специальный электронный реестр лиц, совершивших международные и трансграничные коррупционные преступления, с установлением ограничений и уголовной ответственности.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Уголовный кодекс дополнен статьей 226^1 об ответственности за нарушение ограничений, установленных для лиц в специальном электронном реестре.",
+          "Уточнено понятие коррупционных преступлений международного и трансграничного характера.",
+          "Создан специальный электронный реестр лиц, совершивших международные коррупционные преступления, с введением для них ограничений на госзакупки, политическую деятельность и участие в СМИ."
+        ],
+        "who_affected": "Лица, совершившие международные и трансграничные коррупционные преступления, государственные органы и участники закупок.",
+        "effective_date": "Вступает в силу с 25 декабря 2025 года.",
+        "key_numbers": [
+          "До 5 размеров базовой расчетной величины (штраф)",
+          "От 3 до 7 лет лишения свободы"
+        ],
+        "action_required": "Ответственным ведомствам необходимо привести законодательство в соответствие с настоящим Законом."
+      }
+    },
+    {
+      "doc_id": "-8684075",
+      "doc_number": "O‘RQ-1210",
+      "doc_type": "Oʻzbekiston Respublikasining Qonuni",
+      "title": "Oʻzbekiston Respublikasi Prezident Administratsiyasining tuzilmasi hamda davlat fuqarolik xizmati tizimi takomillashtirilishi munosabati bilan Oʻzbekiston Respublikasining ayrim qonun hujjatlariga qoʻshimcha va oʻzgartirishlar kiritish toʻgʻrisida",
+      "adopted_date": "24.12.2026",
+      "effective_date": "25.12.2026",
+      "importance": 8,
+      "sector": "davlat",
+      "secondary_sectors": [
+        "mehnat"
+      ],
+      "tags": [
+        "davlat",
+        "mehnat",
+        "davlatfuqarolikxizmati",
+        "prezidentadministratsiyasi",
+        "kadrlarzahirasi",
+        "malakaoshirish",
+        "mehnatshartnomasi"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8684075",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8684075",
+      "telegraph_en_url": "https://telegra.ph/ORQ-1210-Amendments-introduced-to-laws-on-civil-service-and-public-administration-12-25",
+      "telegraph_ru_url": "https://telegra.ph/ORQ-1210-Vneseny-izmeneniya-v-zakony-o-gosudarstvennoj-grazhdanskoj-sluzhbe-i-gosupravlenii-12-25",
+      "telegram_message_id": 48,
+      "telegram_url": "https://t.me/lextahlil/48",
+      "published_at": "2026-12-25T11:45:08+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Davlat fuqarolik xizmati va boshqaruv tizimiga oid qonunlarga o'zgartirishlar kiritildi",
+        "one_liner": "Davlat fuqarolik xizmati tizimini takomillashtirish, kadrlar zahirasi va malaka oshirish tartiblari yangilandi.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Davlat fuqarolik xizmatiga birinchi marta qabul qilinganlar bilan 1 yil muddatga dastlabki mehnat shartnomasi tuzilishi belgiyalandi.",
+          "Davlat xizmatchilari har uch yilda kamida bir marotaba majburiy malaka oshirish kurslaridan o'tishi belgilandi.",
+          "Kadrlar bo'linmalari nomlari 'inson resurslarini rivojlantirish va boshqarish bo'linmalari' deb o'zgartirildi."
+        ],
+        "who_affected": "Davlat fuqarolik xizmatchilari, prokuratura, bojxona, ichki ishlar va Milliy gvardiya xodimlari, shuningdek davlat organlariga ishga kirish istagidagi nomzodlar",
+        "effective_date": "2025-yil 25-dekabrdan (rasmiy e'lon qilingan kundan e'tiboran)",
+        "key_numbers": [
+          "1 yil",
+          "3 yil"
+        ],
+        "action_required": "Davlat organlari kadrlar bo'linmalari o'z faoliyatini yangi talablar, jumladan inson resurslarini boshqarish va majburiy malaka oshirish tartiblariga muvofiqlashtirishi kerak."
+      },
+      "en": {
+        "headline": "Amendments introduced to laws on civil service and public administration",
+        "one_liner": "Procedures for civil service, personnel reserves, and mandatory professional development have been updated.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Initial employment contracts with newly recruited civil servants are established for a 1-year probation period.",
+          "Civil servants must undergo mandatory professional development courses at least once every three years.",
+          "Personnel departments have been renamed to 'human resources development and management departments'."
+        ],
+        "who_affected": "Civil servants, law enforcement and customs personnel, and candidates applying for public service positions",
+        "effective_date": "From December 25, 2025 (effective upon official publication)",
+        "key_numbers": [
+          "1 year",
+          "3 years"
+        ],
+        "action_required": "State agency HR departments must align their operations with the new requirements, including human resources management and mandatory training rules."
+      },
+      "ru": {
+        "headline": "Внесены изменения в законы о государственной гражданской службе и госуправлении",
+        "one_liner": "Обновлены правила государственной гражданской службы, кадрового резерва и повышения квалификации.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Установлено заключение первоначального трудового договора с впервые принятыми на госслужбу лицами сроком на 1 год.",
+          "Госслужащие обязаны проходить курсы повышения квалификации не реже одного раза в три года.",
+          "Кадровые подразделения переименованы в подразделения по развитию и управлению человеческими ресурсами."
+        ],
+        "who_affected": "Государственные гражданские служащие, сотрудники правоохранительных органов и таможни, а также кандидаты на должности госслужбы",
+        "effective_date": "С 25 декабря 2025 года (вступает в силу со дня официального опубликования)",
+        "key_numbers": [
+          "1 год",
+          "3 года"
+        ],
+        "action_required": "Кадровым подразделениям государственных органов необходимо привести свою деятельность в соответствие с новыми требованиями."
+      }
+    },
     {
       "doc_id": "-8682898",
       "doc_number": "PF-274",
