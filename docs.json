@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25T11:46:34+00:00",
+  "generated_at": "2026-12-25T18:17:19+00:00",
   "channel": "@lextahlil",
   "channel_url": "https://t.me/lextahlil",
-  "total_documents": 49,
+  "total_documents": 54,
   "sectors": [
     {
       "code": "it",
@@ -98,7 +98,7 @@
       "uz": "Ekologiya",
       "en": "Ecology & Environment",
       "ru": "Экология и природа",
-      "count": 2
+      "count": 3
     },
     {
       "code": "qishloq",
@@ -130,7 +130,7 @@
       "uz": "Sud va advokatura",
       "en": "Courts & Bar",
       "ru": "Суд и адвокатура",
-      "count": 4
+      "count": 6
     },
     {
       "code": "jinoyat",
@@ -138,7 +138,7 @@
       "uz": "Jinoyat va JPK",
       "en": "Criminal Law & Procedure",
       "ru": "Уголовное право и УПК",
-      "count": 4
+      "count": 5
     },
     {
       "code": "prokuratura",
@@ -146,7 +146,7 @@
       "uz": "Prokuratura va tergov",
       "en": "Prosecution & Investigation",
       "ru": "Прокуратура и следствие",
-      "count": 3
+      "count": 4
     },
     {
       "code": "kodeks",
@@ -170,10 +170,414 @@
       "uz": "Davlat boshqaruvi",
       "en": "Governance & Law",
       "ru": "Госуправление и право",
-      "count": 22
+      "count": 27
     }
   ],
   "documents": [
+    {
+      "doc_id": "8678079",
+      "doc_number": "2822-V",
+      "doc_type": "Oʻzbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi Kengashining qarori",
+      "title": "«Chiqindilar toʻgʻrisida»gi QL-284-sonli Oʻzbekiston Respublikasi qonuni loyihasi haqida",
+      "adopted_date": "30.11.2026",
+      "effective_date": "30.11.2026",
+      "importance": 5,
+      "sector": "ekologiya",
+      "secondary_sectors": [
+        "davlat"
+      ],
+      "tags": [
+        "ekologiya",
+        "davlat",
+        "chiqindilar",
+        "qonunloyihasi",
+        "qonunchilikpalatasi",
+        "ekologiyaqoʻmitasi"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8678079",
+      "url_ru": "https://lex.uz/ru/docs/8680850",
+      "url_en": "",
+      "url_uz_cyrl": "https://lex.uz/docs/-8678079",
+      "pdf_url": "",
+      "telegraph_en_url": "https://telegra.ph/2822-V-Draft-law-On-Waste-submitted-for-second-reading-12-25",
+      "telegraph_ru_url": "https://telegra.ph/2822-V-Zakonoproekt-Ob-othodah-napravlen-na-vtoroe-chtenie-12-25",
+      "telegram_message_id": 61,
+      "telegram_url": "https://t.me/lextahlil/61",
+      "published_at": "2026-12-25T18:17:19+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "«Chiqindilar toʻgʻrisida»gi qonun loyihasi ikkinchi oʻqishga kiritilmoqda",
+        "one_liner": "«Chiqindilar toʻgʻrisida»gi qonun loyihasini ikkinchi oʻqishda koʻrib chiqish boʻyicha qoʻmita taklifi maʼqullandi.",
+        "change_type": "organizational",
+        "what_changed": [
+          "«Chiqindilar toʻgʻrisida»gi QL-284-sonli qonun loyihasini ikkinchi oʻqishda koʻrib chiqishga doir Ekologiya va atrof-muhitni muhofaza qilish masalalari qoʻmitasining taklifi maʼqullandi.",
+          "Qonun loyihasi ikkinchi oʻqishda koʻrib chiqish uchun Qonunchilik palatasining navbatdagi majlisi kun tartibiga kiritildi."
+        ],
+        "who_affected": "Oliy Majlis Qonunchilik palatasi deputatlari, Ekologiya qoʻmitasi va qonun ijodkorligi jarayoni ishtirokchilari",
+        "effective_date": "2026-yil 30-noyabrdan",
+        "key_numbers": [
+          "QL-284",
+          "2822-V",
+          "2026-yil 20-oktabr"
+        ],
+        "action_required": ""
+      },
+      "en": {
+        "headline": "Draft law \"On Waste\" submitted for second reading",
+        "one_liner": "The committee's proposal to review the draft law \"On Waste\" in the second reading was approved.",
+        "change_type": "organizational",
+        "what_changed": [
+          "The proposal of the Committee on Ecology and Environmental Protection Issues regarding the second reading of draft law No. QL-284 \"On Waste\" was approved.",
+          "The draft law was included in the agenda of the next meeting of the Legislative Chamber for second reading."
+        ],
+        "who_affected": "Members of the Legislative Chamber, the Ecology Committee, and participants of the legislative process",
+        "effective_date": "From November 30, 2026",
+        "key_numbers": [
+          "QL-284",
+          "2822-V",
+          "October 20, 2026"
+        ],
+        "action_required": ""
+      },
+      "ru": {
+        "headline": "Законопроект «Об отходах» направлен на второе чтение",
+        "one_liner": "Одобрено предложение комитета о рассмотрении проекта закона «Об отходах» во втором чтении.",
+        "change_type": "organizational",
+        "what_changed": [
+          "Одобрено предложение Комитета по вопросам экологии и охраны окружающей среды по рассмотрению во втором чтении законопроекта № QL-284 «Об отходах».",
+          "Законопроект включен в проект повестки дня очередного заседания Законодательной палаты для рассмотрения во втором чтении."
+        ],
+        "who_affected": "Депутаты Законодательной палаты, Экологический комитет и участники законодательного процесса",
+        "effective_date": "С 30 ноября 2026 года",
+        "key_numbers": [
+          "QL-284",
+          "2822-V",
+          "20 октября 2026 года"
+        ],
+        "action_required": ""
+      }
+    },
+    {
+      "doc_id": "8678063",
+      "doc_number": "2821-V",
+      "doc_type": "Oʻzbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi Kengashining qarori",
+      "title": "«Huquqbuzarliklar profilaktikasi toʻgʻrisida»gi QL-305-sonli Oʻzbekiston Respublikasi qonuni loyihasi haqida",
+      "adopted_date": "30.11.2026",
+      "effective_date": "30.11.2026",
+      "importance": 5,
+      "sector": "jinoyat",
+      "secondary_sectors": [
+        "davlat"
+      ],
+      "tags": [
+        "jinoyat",
+        "davlat",
+        "qonunloyihasi",
+        "qonunchilikpalatasi",
+        "huquqbuzarliklarprofilaktikasi",
+        "boshprokuror"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8678063",
+      "url_ru": "https://lex.uz/ru/docs/8680836",
+      "url_en": "",
+      "url_uz_cyrl": "https://lex.uz/docs/-8678063",
+      "pdf_url": "",
+      "telegraph_en_url": "https://telegra.ph/2821-V-Draft-law-on-crime-prevention-introduced-for-discussion-12-25",
+      "telegraph_ru_url": "https://telegra.ph/2821-V-Zakonoproekt-o-profilaktike-pravonarushenij-vnesen-na-obsuzhdenie-12-25",
+      "telegram_message_id": 60,
+      "telegram_url": "https://t.me/lextahlil/60",
+      "published_at": "2026-12-25T18:17:11+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "«Huquqbuzarliklar profilaktikasi toʻgʻrisida»gi qonun loyihasi muhokamaga kiritildi",
+        "one_liner": "Bosh prokuror tomonidan kiritilgan qonun loyihasi Qonunchilik palatasining navbatdagi majlisi kun tartibiga kiritildi.",
+        "change_type": "organizational",
+        "what_changed": [
+          "«Huquqbuzarliklar profilaktikasi toʻgʻrisida»gi QL-305-sonli qonun loyihasi birinchi oʻqishda koʻrib chiqish uchun tasdiqlandi.",
+          "Loyiha Oliy Majlis Qonunchilik palatasining navbatdagi majlisi kun tartibi loyihasiga kiritildi."
+        ],
+        "who_affected": "Oliy Majlis Qonunchilik palatasi deputatlari, huquqni muhofaza qiluvchi organlar va qonun ijodkorlari",
+        "effective_date": "2026-yil 30-noyabrdan",
+        "key_numbers": [
+          "QL-305",
+          "2821-V"
+        ],
+        "action_required": ""
+      },
+      "en": {
+        "headline": "Draft law on crime prevention introduced for discussion",
+        "one_liner": "The draft law submitted by the Prosecutor General was included in the agenda of the Legislative Chamber's next meeting.",
+        "change_type": "organizational",
+        "what_changed": [
+          "The draft law No. QL-305 'On crime prevention' was approved for consideration in the first reading.",
+          "The draft was included in the agenda of the next meeting of the Legislative Chamber of the Oliy Majlis."
+        ],
+        "who_affected": "Deputies of the Legislative Chamber of the Oliy Majlis, law enforcement agencies, and lawmakers",
+        "effective_date": "From November 30, 2026",
+        "key_numbers": [
+          "QL-305",
+          "2821-V"
+        ],
+        "action_required": ""
+      },
+      "ru": {
+        "headline": "Законопроект о профилактике правонарушений внесен на обсуждение",
+        "one_liner": "Законопроект, внесенный Генеральным прокурором, включен в повестку дня следующего заседания Законодательной палаты.",
+        "change_type": "organizational",
+        "what_changed": [
+          "Законопроект № QL-305 «О профилактике правонарушений» одобрен для рассмотрения в первом чтении.",
+          "Проект включен в проект повестки дня очередного заседания Законодательной палаты Олий Мажлиса."
+        ],
+        "who_affected": "Депутаты Законодательной палаты Олий Мажлиса, правоохранительные органы и субъекты законотворчества",
+        "effective_date": "С 30 ноября 2026 года",
+        "key_numbers": [
+          "QL-305",
+          "2821-V"
+        ],
+        "action_required": ""
+      }
+    },
+    {
+      "doc_id": "8678050",
+      "doc_number": "2820-V",
+      "doc_type": "Oʻzbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi Kengashining qarori",
+      "title": "«Huquqbuzarliklar profilaktikasi toʻgʻrisida»gi QL-305-sonli Oʻzbekiston Respublikasi qonuni loyihasi haqida",
+      "adopted_date": "30.11.2026",
+      "effective_date": "30.11.2026",
+      "importance": 5,
+      "sector": "prokuratura",
+      "secondary_sectors": [
+        "davlat"
+      ],
+      "tags": [
+        "prokuratura",
+        "davlat",
+        "qonunloyihasi",
+        "huquqbuzarliklarprofilaktikasi",
+        "qonunchilikpalatasi"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8678050",
+      "url_ru": "https://lex.uz/ru/docs/8680824",
+      "url_en": "",
+      "url_uz_cyrl": "https://lex.uz/docs/-8678050",
+      "pdf_url": "",
+      "telegraph_en_url": "https://telegra.ph/2820-V-Draft-law-On-Crime-Prevention-accepted-for-review-12-25",
+      "telegraph_ru_url": "https://telegra.ph/2820-V-Zakonoproekt-O-profilaktike-pravonarushenij-prinyat-k-rassmotreniyu-12-25",
+      "telegram_message_id": 59,
+      "telegram_url": "https://t.me/lextahlil/59",
+      "published_at": "2026-12-25T18:17:03+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "«Huquqbuzarliklar profilaktikasi toʻgʻrisida»gi qonun loyihasi koʻrib chiqish uchun qabul qilindi",
+        "one_liner": "Oliy Majlis Qonunchilik palatasi Kengashi Bosh prokuror tomonidan kiritilgan qonun loyihasini muhokama uchun qabul qildi.",
+        "change_type": "organizational",
+        "what_changed": [
+          "Bosh prokuror tomonidan 2026-yil 27-noyabrda kiritilgan «Huquqbuzarliklar profilaktikasi toʻgʻrisida»gi QL-305-sonli qonun loyihasi Qonunchilik palatasi koʻrib chiqishi uchun qabul qilindi.",
+          "Masalaga oid Xalqaro ishlar, mudofaa va xavfsizlik masalalari qoʻmitasining xulosasi koʻrib chiqildi."
+        ],
+        "who_affected": "Oliy Majlis Qonunchilik palatasi deputatlari, huquqni muhofaza qiluvchi organlar",
+        "effective_date": "30.11.2026",
+        "key_numbers": [
+          "QL-305",
+          "2820-V"
+        ],
+        "action_required": ""
+      },
+      "en": {
+        "headline": "Draft law \"On Crime Prevention\" accepted for review",
+        "one_liner": "The Council of the Legislative Chamber of the Oliy Majlis accepted the draft law submitted by the Prosecutor General for consideration.",
+        "change_type": "organizational",
+        "what_changed": [
+          "The draft law No. QL-305 \"On Crime Prevention\", introduced by the Prosecutor General on November 27, 2026, was accepted for review by the Legislative Chamber.",
+          "The conclusion of the Committee on International Affairs, Defense and Security was reviewed."
+        ],
+        "who_affected": "Deputies of the Legislative Chamber of the Oliy Majlis, law enforcement agencies",
+        "effective_date": "30.11.2026",
+        "key_numbers": [
+          "QL-305",
+          "2820-V"
+        ],
+        "action_required": ""
+      },
+      "ru": {
+        "headline": "Законопроект «О профилактике правонарушений» принят к рассмотрению",
+        "one_liner": "Совет Законодательной палаты Олий Мажлиса принял к рассмотрению законопроект, внесенный Генеральным прокурором.",
+        "change_type": "organizational",
+        "what_changed": [
+          "Законопроект № QL-305 «О профилактике правонарушений», внесенный Генеральным прокурором 27 ноября 2026 года, принят к рассмотрению Законодательной палатой.",
+          "Рассмотрено заключение Комитета по международным делам, обороне и безопасности."
+        ],
+        "who_affected": "Депутаты Законодательной палаты Олий Мажлиса, правоохранительные органы",
+        "effective_date": "30.11.2026",
+        "key_numbers": [
+          "QL-305",
+          "2820-V"
+        ],
+        "action_required": ""
+      }
+    },
+    {
+      "doc_id": "8678034",
+      "doc_number": "2819-V",
+      "doc_type": "Oʻzbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi Kengashining qarori",
+      "title": "«Sudyalar hamjamiyati organlari faoliyatining samaradorligi va ochiqligini oshirish hamda sud mustaqilligi kafolatlarini yanada kuchaytirish maqsadida ayrim qonunlarga oʻzgartirish va qoʻshimchalar kiritish toʻgʻrisida»gi QL-294-sonli Oʻzbekiston Respublikasi qonuni loyihasi haqida",
+      "adopted_date": "30.11.2026",
+      "effective_date": "30.11.2026",
+      "importance": 5,
+      "sector": "sud",
+      "secondary_sectors": [
+        "davlat"
+      ],
+      "tags": [
+        "sud",
+        "davlat",
+        "qonunloyihasi",
+        "qonunchilikpalatasi",
+        "suvmustaqilligi"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8678034",
+      "url_ru": "https://lex.uz/ru/docs/8680810",
+      "url_en": "",
+      "url_uz_cyrl": "https://lex.uz/docs/-8678034",
+      "pdf_url": "",
+      "telegraph_en_url": "https://telegra.ph/2819-V-Bill-on-improving-the-activities-of-judicial-community-bodies-submitted-for-discussion-12-25",
+      "telegraph_ru_url": "https://telegra.ph/2819-V-Zakonoproekt-o-deyatelnosti-organov-sudejskogo-soobshchestva-vynesen-na-obsuzhdenie-12-25",
+      "telegram_message_id": 58,
+      "telegram_url": "https://t.me/lextahlil/58",
+      "published_at": "2026-12-25T18:16:56+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Sudyalar hamjamiyati organlari faoliyatiga oid qonun loyihasi muhokamaga kiritildi",
+        "one_liner": "Sudyalar hamjamiyati faoliyatini takomillashtirishga qaratilgan qonun loyihasi Qonunchilik palatasining navbatdagi majlisi kun tartibiga kiritildi.",
+        "change_type": "organizational",
+        "what_changed": [
+          "Oliy sud tomonidan kiritilgan QL-294-sonli qonun loyihasi birinchi oʻqishda koʻrib chiqish uchun tasdiqlandi.",
+          "Loyihani Qonunchilik palatasining navbatdagi majlisi kun tartibi loyihasiga kiritish belgilandi."
+        ],
+        "who_affected": "Oliy Majlis Qonunchilik palatasi deputatlari, Oliy sud va sudyalar hamjamiyati organlari",
+        "effective_date": "2026-yil 30-noyabrdan",
+        "key_numbers": [
+          "2819-V",
+          "QL-294"
+        ],
+        "action_required": "Qonun loyihasini Qonunchilik palatasining majlisida koʻrib chiqish va muhokama qilish choralari koʻriladi."
+      },
+      "en": {
+        "headline": "Bill on improving the activities of judicial community bodies submitted for discussion",
+        "one_liner": "A bill aimed at improving the activities of the judicial community has been included in the agenda of the Legislative Chamber.",
+        "change_type": "organizational",
+        "what_changed": [
+          "Bill No. QL-294 submitted by the Supreme Court was approved for consideration in the first reading.",
+          "It was decided to include the bill in the draft agenda of the next meeting of the Legislative Chamber."
+        ],
+        "who_affected": "Deputies of the Legislative Chamber, the Supreme Court, and judicial community bodies",
+        "effective_date": "November 30, 2026",
+        "key_numbers": [
+          "2819-V",
+          "QL-294"
+        ],
+        "action_required": "Measures will be taken to review and discuss the bill at the meeting of the Legislative Chamber."
+      },
+      "ru": {
+        "headline": "Законопроект о деятельности органов судейского сообщества вынесен на обсуждение",
+        "one_liner": "Законопроект, направленный на совершенствование деятельности судейского сообщества, включен в повестку дня Законодательной палаты.",
+        "change_type": "organizational",
+        "what_changed": [
+          "Законопроект № QL-294, внесенный Верховным судом, одобрен для рассмотрения в первом чтении.",
+          "Решено включить законопроект в проект повестки дня очередного заседания Законодательной палаты."
+        ],
+        "who_affected": "Депутаты Законодательной палаты, Верховный суд и органы судейского сообщества",
+        "effective_date": "С 30 ноября 2026 года",
+        "key_numbers": [
+          "2819-V",
+          "QL-294"
+        ],
+        "action_required": "Принять меры по рассмотрению и обсуждению законопроекта на заседании Законодательной палаты."
+      }
+    },
+    {
+      "doc_id": "8677157",
+      "doc_number": "2818-V",
+      "doc_type": "Oʻzbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi Kengashining qarori",
+      "title": "«Sudyalar hamjamiyati organlari faoliyatining samaradorligi va ochiqligini oshirish hamda sud mustaqilligi kafolatlarini yanada kuchaytirish maqsadida ayrim qonunlarga oʻzgartirish va qoʻshimchalar kiritish toʻgʻrisida»gi QL-294-sonli Oʻzbekiston Respublikasi qonuni loyihasi haqida",
+      "adopted_date": "30.11.2026",
+      "effective_date": "30.11.2026",
+      "importance": 5,
+      "sector": "sud",
+      "secondary_sectors": [
+        "davlat"
+      ],
+      "tags": [
+        "sud",
+        "davlat",
+        "sudya",
+        "qonunloyihasi",
+        "qonunchilikpalatasi",
+        "sudmustaqilligi"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8677157",
+      "url_ru": "https://lex.uz/ru/docs/8679461",
+      "url_en": "",
+      "url_uz_cyrl": "https://lex.uz/docs/-8677157",
+      "pdf_url": "",
+      "telegraph_en_url": "https://telegra.ph/2818-V-New-bill-on-judicial-community-activities-accepted-for-review-by-the-Legislative-Chamber-12-25",
+      "telegraph_ru_url": "https://telegra.ph/2818-V-Novyj-zakonoproekt-o-deyatelnosti-organov-sudejskogo-soobshchestva-prinyat-k-rassmotreniyu-Zakonodatelnoj-palatoj-12-25",
+      "telegram_message_id": 57,
+      "telegram_url": "https://t.me/lextahlil/57",
+      "published_at": "2026-12-25T18:16:49+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Sudyalar faoliyatiga oid yangi qonun loyihasi Qonunchilik palatasida ko'rib chiqish uchun qabul qilindi",
+        "one_liner": "Sudyalar hamjamiyati organlari faoliyatini takomillashtirishga qaratilgan QL-294-sonli qonun loyihasi Qonunchilik palatasiga qabul qilindi.",
+        "change_type": "organizational",
+        "what_changed": [
+          "Oliy sud tomonidan kiritilgan QL-294-sonli qonun loyihasi Qonunchilik palatasi tomonidan ko'rib chiqish uchun qabul qilindi.",
+          "Qonun loyihasi sudyalar hamjamiyati organlari faoliyatining samaradorligi va ochiqligini oshirishga qaratilgan.",
+          "Sud mustaqilligi kafolatlarini yanada kuchaytirish bo'yicha ayrim qonunlarga o'zgartirish va qo'shimchalar kiritish ko'zda tutilmoqda."
+        ],
+        "who_affected": "Oliy Majlisi Qonunchilik palatasi deputatlari, Oliy sud, sudyalar hamjamiyati organlari va huquqshunoslar",
+        "effective_date": "2026-yil 30-noyabrdan",
+        "key_numbers": [
+          "QL-294",
+          "2818-V"
+        ],
+        "action_required": "Qonun loyihasi deputatlar va qo'mita tomonidan ko'rib chiqiladi, fuqarolar va biznes uchun hozircha maxsus harakat talab etilmaydi."
+      },
+      "en": {
+        "headline": "New bill on judicial community activities accepted for review by the Legislative Chamber",
+        "one_liner": "Bill No. QL-294 aimed at improving the activities of judicial community bodies has been accepted by the Legislative Chamber.",
+        "change_type": "organizational",
+        "what_changed": [
+          "Bill No. QL-294 submitted by the Supreme Court was accepted for review by the Legislative Chamber.",
+          "The bill aims to increase the efficiency and openness of judicial community bodies.",
+          "Amendments and additions to certain laws are envisaged to further strengthen guarantees of judicial independence."
+        ],
+        "who_affected": "Deputies of the Legislative Chamber, the Supreme Court, judicial community bodies, and legal professionals",
+        "effective_date": "From November 30, 2026",
+        "key_numbers": [
+          "QL-294",
+          "2818-V"
+        ],
+        "action_required": "The bill will be reviewed by deputies and committees; no immediate action is required from citizens or businesses."
+      },
+      "ru": {
+        "headline": "Новый законопроект о деятельности органов судейского сообщества принят к рассмотрению Законодательной палатой",
+        "one_liner": "Законопроект № QL-294, направленный на повышение эффективности органов судейского сообщества, принят Законодательной палатой.",
+        "change_type": "organizational",
+        "what_changed": [
+          "Законопроект № QL-294, внесенный Верховным судом, принят Законодательной палатой к рассмотрению.",
+          "Законопроект направлен на повышение эффективности и открытости деятельности органов судейского сообщества.",
+          "Предусмотрено внесение изменений и дополнений в некоторые законы для дальнейшего усиления гарантий независимости судей."
+        ],
+        "who_affected": "Депутаты Законодательной палаты, Верховный суд, органы судейского сообщества и юристы",
+        "effective_date": "С 30 ноября 2026 года",
+        "key_numbers": [
+          "QL-294",
+          "2818-V"
+        ],
+        "action_required": "Законопроект будет рассмотрен депутатами и комитетом, от граждан и бизнеса не требуется каких-либо активных действий."
+      }
+    },
     {
       "doc_id": "8685212",
       "doc_number": "",
