@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26T03:14:42+00:00",
+  "generated_at": "2026-12-26T10:28:57+00:00",
   "channel": "@lextahlil",
   "channel_url": "https://t.me/lextahlil",
-  "total_documents": 54,
+  "total_documents": 57,
   "sectors": [
     {
       "code": "it",
@@ -26,7 +26,7 @@
       "uz": "Biznes va tadbirkorlik",
       "en": "Business & Entrepreneurship",
       "ru": "Бизнес и предпринимательство",
-      "count": 30
+      "count": 32
     },
     {
       "code": "bank",
@@ -42,7 +42,7 @@
       "uz": "Taʼlim va fan",
       "en": "Education & Science",
       "ru": "Образование и наука",
-      "count": 7
+      "count": 8
     },
     {
       "code": "tibbiyot",
@@ -74,7 +74,7 @@
       "uz": "Mehnat va bandlik",
       "en": "Labor & Employment",
       "ru": "Труд и занятость",
-      "count": 4
+      "count": 6
     },
     {
       "code": "ijtimoiy",
@@ -154,7 +154,7 @@
       "uz": "Kodekslar va nazariya",
       "en": "Codes & Legal Theory",
       "ru": "Кодексы и теория права",
-      "count": 9
+      "count": 10
     },
     {
       "code": "xalqaro",
@@ -170,10 +170,249 @@
       "uz": "Davlat boshqaruvi",
       "en": "Governance & Law",
       "ru": "Госуправление и право",
-      "count": 27
+      "count": 28
     }
   ],
   "documents": [
+    {
+      "doc_id": "-8685886",
+      "doc_number": "PQ-433",
+      "doc_type": "Oʻzbekiston Respublikasi Prezidentining qarori",
+      "title": "Samarqand viloyatida jamoat xavfsizligini taʼminlash, huquqbuzarliklarning oldini olish va jinoyatchilikka qarshi kurashish tizimini sifat jihatdan yangi bosqichga koʻtarish toʻgʻrisida",
+      "adopted_date": "24.12.2026",
+      "effective_date": "26.12.2026",
+      "importance": 5,
+      "sector": "biznes",
+      "secondary_sectors": [],
+      "tags": [
+        "biznes",
+        "lexuz"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8685886",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8685886",
+      "telegraph_en_url": "https://telegra.ph/PQ-433-Samarqand-viloyatida-jamoat-xavfsizligini-taʼminlash-huquqbuzarliklarning-oldini-olish-va-jinoyatchilikka-qarshi-kurashis-12-26",
+      "telegraph_ru_url": "https://telegra.ph/PQ-433-Samarqand-viloyatida-jamoat-xavfsizligini-taʼminlash-huquqbuzarliklarning-oldini-olish-va-jinoyatchilikka-qarshi-kurashis-12-26-2",
+      "telegram_message_id": 64,
+      "telegram_url": "https://t.me/lextahlil/64",
+      "published_at": "2026-12-26T10:28:57+00:00",
+      "is_fallback": true,
+      "uz": {
+        "headline": "Samarqand viloyatida jamoat xavfsizligini taʼminlash, huquqbuzarliklarning oldini olish va jinoyatchilikka qarshi kurashish tizimini sifat jihatdan yangi bosqichga koʻtarish toʻgʻrisida",
+        "one_liner": "Oʻzbekiston Respublikasi Prezidentining qarori №PQ-433. Qabul qilingan sana 24.12.2026. Kuchga kirish sanasi 26.12.2026",
+        "change_type": "info",
+        "what_changed": [
+          "Oʻzbekiston Respublikasi Prezidentining qarori №PQ-433. Qabul qilingan sana 24.12.2026. Kuchga kirish sanasi 26.12.2026"
+        ],
+        "who_affected": "Hujjat doirasidagi shaxslar va tashkilotlar",
+        "effective_date": "26.12.2026",
+        "key_numbers": [],
+        "action_required": ""
+      },
+      "en": {
+        "headline": "Samarqand viloyatida jamoat xavfsizligini taʼminlash, huquqbuzarliklarning oldini olish va jinoyatchilikka qarshi kurashish tizimini sifat jihatdan yangi bosqichga koʻtarish toʻgʻrisida",
+        "one_liner": "Oʻzbekiston Respublikasi Prezidentining qarori №PQ-433. Qabul qilingan sana 24.12.2026. Kuchga kirish sanasi 26.12.2026",
+        "change_type": "info",
+        "what_changed": [
+          "Official document published on lex.uz. Open the official link below for full details."
+        ],
+        "who_affected": "Entities and citizens covered by the act",
+        "effective_date": "26.12.2026",
+        "key_numbers": [],
+        "action_required": ""
+      },
+      "ru": {
+        "headline": "Samarqand viloyatida jamoat xavfsizligini taʼminlash, huquqbuzarliklarning oldini olish va jinoyatchilikka qarshi kurashish tizimini sifat jihatdan yangi bosqichga koʻtarish toʻgʻrisida",
+        "one_liner": "Oʻzbekiston Respublikasi Prezidentining qarori №PQ-433. Qabul qilingan sana 24.12.2026. Kuchga kirish sanasi 26.12.2026",
+        "change_type": "info",
+        "what_changed": [
+          "Официальный документ опубликован на lex.uz. Откройте ссылку ниже для подробностей."
+        ],
+        "who_affected": "Лица и организации, на которых распространяется акт",
+        "effective_date": "26.12.2026",
+        "key_numbers": [],
+        "action_required": ""
+      }
+    },
+    {
+      "doc_id": "8685821",
+      "doc_number": "",
+      "doc_type": "Oʻzbekiston Respublikasi ichki ishlar vazirining buyrugʻi рег",
+      "title": "Oʻzbekiston Respublikasi Ichki ishlar vazirligi tomonidan qabul qilingan ayrim idoraviy normativ-huquqiy hujjatlarga oʻzgartirishlar va qoʻshimcha kiritish toʻgʻrisida",
+      "adopted_date": "24.12.2026",
+      "effective_date": "26.12.2026",
+      "importance": 6,
+      "sector": "davlat",
+      "secondary_sectors": [
+        "mehnat",
+        "talim"
+      ],
+      "tags": [
+        "davlat",
+        "mehnat",
+        "talim",
+        "ichkiishlarvazirligi",
+        "buyruq",
+        "oʻzgartirishlar",
+        "vasiylik",
+        "masofalivideouchrashuv"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8685821",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/8685821",
+      "telegraph_en_url": "https://telegra.ph/Amendments-introduced-to-departmental-acts-of-the-Ministry-of-Internal-Affairs-12-26",
+      "telegraph_ru_url": "https://telegra.ph/V-vedomstvennye-akty-Ministerstva-vnutrennih-del-vneseny-izmeneniya-12-26",
+      "telegram_message_id": 63,
+      "telegram_url": "https://t.me/lextahlil/63",
+      "published_at": "2026-12-26T10:28:40+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Ichki ishlar vazirligining idoraviy hujjatlariga oʻzgartirishlar kiritildi",
+        "one_liner": "Ayrim qonun hujjatlari va idoraviy qoidalarga muvofiqlashtirish maqsadida IIVning meʼyoriy hujjatlariga oʻzgartirish va qoʻshimchalar kiritildi.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Giyohvandlik vositalari, psixotrop moddalar yoki ularning analoglari bilan bogʻliq atamalar qonunchilikka muvofiqlashtirildi.",
+          "Mahkumlar va tergov hibsxonasidagilar uchun masofali video-uchrashuv huquqi va vasiylik/homiylik masalalari qoidatga kiritildi.",
+          "Vazirliklar nomlari oʻzgargani munosabati bilan tegishli idoraviy nizomlardagi nomlanishlar yangilandi."
+        ],
+        "who_affected": "Ichki ishlar organlari xodimlari, tergov hibqxonalari va jazoni ijro etish muassasalarida saqlanayotgan shaxslar hamda sohada faoliyat yurituvchi tashkilotlar.",
+        "effective_date": "2026-yil 26-dekabrdan",
+        "key_numbers": [
+          "4003",
+          "24.12.2026",
+          "26.12.2026"
+        ],
+        "action_required": "Masʼul xodimlar idoraviy hujjatlardagi oʻzgarishlarni amaliy faoliyatda qoʻllashlari kerak."
+      },
+      "en": {
+        "headline": "Amendments introduced to departmental acts of the Ministry of Internal Affairs",
+        "one_liner": "Amendments and additions were made to the regulatory acts of the Ministry of Internal Affairs to align them with recent legislative updates.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Terminology related to narcotic drugs, psychotropic substances, or their analogues was standardized.",
+          "Provisions on remote video meetings for inmates and guardianship matters were updated in internal rules.",
+          "References to government ministries were updated in line with structural changes."
+        ],
+        "who_affected": "Ministry of Internal Affairs personnel, individuals held in detention facilities and penal institutions, and related organizations.",
+        "effective_date": "From December 26, 2026",
+        "key_numbers": [
+          "4003",
+          "24.12.2026",
+          "26.12.2026"
+        ],
+        "action_required": "Responsible personnel must apply these updated rules in their operational activities."
+      },
+      "ru": {
+        "headline": "В ведомственные акты Министерства внутренних дел внесены изменения",
+        "one_liner": "В нормативные акты МВД внесены изменения и дополнения в целях их приведения в соответствие с законодательством.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Терминология, касающаяся наркотических средств, психотропных веществ или их аналогов, была приведена в соответствие с законами.",
+          "Во внутренних правилах обновлены нормы, касающиеся дистанционных видео-встреч для заключенных и вопросов опеки.",
+          "Наименования министерств актуализированы в связи с организационными изменениями."
+        ],
+        "who_affected": "Сотрудники органов внутренних дел, лица, содержащиеся в следственных изоляторах и учреждениях по исполнению наказания, а также профильные организации.",
+        "effective_date": "С 26 декабря 2026 года",
+        "key_numbers": [
+          "4003",
+          "24.12.2026",
+          "26.12.2026"
+        ],
+        "action_required": "Ответственным сотрудникам необходимо учитывать данные изменения в практической деятельности."
+      }
+    },
+    {
+      "doc_id": "8685815",
+      "doc_number": "",
+      "doc_type": "Oʻzbekiston Respublikasi kambagʻallikni qisqartirish va bandlik vazirining buyrugʻi рег",
+      "title": "Oʻzbekiston Respublikasi Kambagʻallikni qisqartirish va bandlik vazirligi tomonidan qabul qilingan ayrim idoraviy normativ-huquqiy hujjatlarga oʻzgartirishlar kiritish toʻgʻrisida",
+      "adopted_date": "24.12.2026",
+      "effective_date": "26.12.2026",
+      "importance": 7,
+      "sector": "mehnat",
+      "secondary_sectors": [
+        "biznes",
+        "kodeks"
+      ],
+      "tags": [
+        "mehnat",
+        "biznes",
+        "kodeks",
+        "mehnatnimuhofazaqilish",
+        "xavfsizlikqoidalari",
+        "tibbiykorik",
+        "ishberuvchi"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8685815",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/8685815",
+      "telegraph_en_url": "https://telegra.ph/Amendments-introduced-to-labor-protection-rules-12-26",
+      "telegraph_ru_url": "https://telegra.ph/Vneseny-izmeneniya-v-pravila-ohrany-truda-12-26",
+      "telegram_message_id": 62,
+      "telegram_url": "https://t.me/lextahlil/62",
+      "published_at": "2026-12-26T10:28:28+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Mehnatni muhofaza qilish qoidalariga o'zgartirishlar kiritildi",
+        "one_liner": "Ayrim ishlab chiqarish tarmoqlarida mehnatni muhofaza qilish qoidalari amaldagi qonunchilik va texnik reglamentlarga muvofiqlashtirildi.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Yo'l qurilishi materiallari, metallarga sovuq ishlov berish, kabel ishlab chiqarish va optik detallarga mexanik ishlov berish bo'yicha mehnatni muhofaza qilish qoidalari yangilandi.",
+          "Mehnatni muhofaza qilish xizmatini tashkil etish, xodimlarning bilimlarini tekshirish va yo'riqnomalar tayyorlash Vazirlar Mahkamasining yangi qarorlariga moslashtirildi.",
+          "Majburiy tibbiy ko'riklardan o'tish tartibi, shaharchilik normalari, GOST standartlari va elektr xavfsizligi qoidalari havolalari yangi tahrirda tasdiqlandi."
+        ],
+        "who_affected": "Ishlab chiqarish korxonalari, ish beruvchilar va barcha toifadagi xodimlar",
+        "effective_date": "2026-yil 26-dekabrdan",
+        "key_numbers": [
+          "4002",
+          "505-son",
+          "819-son"
+        ],
+        "action_required": "Tashkilot rahbarlari va mas'ul shaxslar mehnatni muhofaza qilish bo'yicha ichki hujjatlar, yo'riqnomalar va xizmat faoliyatini yangi talablarga muvofiqlashtirishi lozim."
+      },
+      "en": {
+        "headline": "Amendments introduced to labor protection rules",
+        "one_liner": "Labor protection rules in certain manufacturing sectors were updated to comply with current legislation and technical regulations.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Labor protection rules for road construction materials, cold metalworking, cable manufacturing, and optical parts processing were updated.",
+          "Procedures for organizing labor protection services, testing employee knowledge, and drafting instructions were aligned with new Cabinet of Ministers decisions.",
+          "References to mandatory medical examination procedures, urban planning norms, GOST standards, and electrical safety rules were revised."
+        ],
+        "who_affected": "Manufacturing enterprises, employers, and employees",
+        "effective_date": "From December 26, 2026",
+        "key_numbers": [
+          "4002",
+          "505",
+          "819"
+        ],
+        "action_required": "Organization managers and responsible persons must update internal labor protection documents and instructions to meet the new requirements."
+      },
+      "ru": {
+        "headline": "Внесены изменения в правила охраны труда",
+        "one_liner": "Правила охраны труда в отдельных производственных отраслях приведены в соответствие с действующим законодательством и техрегламентами.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Обновлены правила охраны труда при производстве стройматериалов для дорог, холодной обработке металлов, производстве кабелей и механической обработке оптических деталей.",
+          "Порядок организации службы охраны труда, проверки знаний работников и разработки инструкций приведены в соответствие с новыми решениями Кабинета Министров.",
+          "Актуализированы ссылки на порядок прохождения обязательных медосмотров, градостроительные нормы, стандарты ГОСТ и правила электробезопасности."
+        ],
+        "who_affected": "Производственные предприятия, работодатели и работники",
+        "effective_date": "С 26 декабря 2026 года",
+        "key_numbers": [
+          "4002",
+          "505",
+          "819"
+        ],
+        "action_required": "Руководителям и ответственным лицам организаций необходимо привести внутренние документы и инструкции по охране труда в соответствие с новыми требованиями."
+      }
+    },
     {
       "doc_id": "8678079",
       "doc_number": "2822-V",
