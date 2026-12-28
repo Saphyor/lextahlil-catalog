@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-28T10:48:59+00:00",
+  "generated_at": "2026-12-28T14:34:14+00:00",
   "channel": "@lextahlil",
   "channel_url": "https://t.me/lextahlil",
-  "total_documents": 59,
+  "total_documents": 63,
   "sectors": [
     {
       "code": "it",
@@ -18,7 +18,7 @@
       "uz": "Soliq va moliya",
       "en": "Tax & Finance",
       "ru": "Налоги и финансы",
-      "count": 15
+      "count": 16
     },
     {
       "code": "biznes",
@@ -26,7 +26,7 @@
       "uz": "Biznes va tadbirkorlik",
       "en": "Business & Entrepreneurship",
       "ru": "Бизнес и предпринимательство",
-      "count": 34
+      "count": 35
     },
     {
       "code": "bank",
@@ -50,7 +50,7 @@
       "uz": "Sogʻliqni saqlash",
       "en": "Healthcare",
       "ru": "Здравоохранение",
-      "count": 3
+      "count": 5
     },
     {
       "code": "avto",
@@ -154,7 +154,7 @@
       "uz": "Kodekslar va nazariya",
       "en": "Codes & Legal Theory",
       "ru": "Кодексы и теория права",
-      "count": 11
+      "count": 12
     },
     {
       "code": "xalqaro",
@@ -170,10 +170,328 @@
       "uz": "Davlat boshqaruvi",
       "en": "Governance & Law",
       "ru": "Госуправление и право",
-      "count": 28
+      "count": 31
     }
   ],
   "documents": [
+    {
+      "doc_id": "reg:12062",
+      "doc_number": "12062",
+      "doc_type": "Loyiha (regulation.adliya.uz)",
+      "title": "Dekretiv guruh vakillari uchun toʻgʻri ovqatlanish, sogʻlom turmush tarzi va sanitariya-gigiena koʻnikmalarini shakllantirish boʻyicha maxsus kurslarni tashkillashtirish va tizimli ravishda amalga oshirish tartibi toʻgʻrisidagi nizomni tasdiqlash haqida",
+      "adopted_date": "28.12.2026",
+      "effective_date": "07.01.2027",
+      "importance": 5,
+      "sector": "tibbiyot",
+      "secondary_sectors": [
+        "davlat"
+      ],
+      "tags": [
+        "tibbiyot",
+        "davlat",
+        "dekretivguruh",
+        "sogʻlomturmushtarzi",
+        "sanitariya",
+        "gigiena",
+        "loyiha"
+      ],
+      "url_uz": "https://regulation.adliya.uz/project/12062/41583",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "",
+      "telegraph_en_url": "https://telegra.ph/12062-Draft-regulation-on-organizing-special-courses-on-healthy-lifestyle-and-hygiene-for-decretive-groups-12-28",
+      "telegraph_ru_url": "https://telegra.ph/12062-Proekt-polozheniya-ob-organizacii-speckursov-po-zdorovomu-obrazu-zhizni-i-gigiene-dlya-dekretirovannyh-grupp-12-28",
+      "telegram_message_id": 73,
+      "telegram_url": "https://t.me/lextahlil/73",
+      "published_at": "2026-12-28T14:34:14+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Dekretiv guruhlar uchun maxsus sanitariya-gigiena kurslarini tashkil etish loyihasi",
+        "one_liner": "Dekretiv guruh vakillari uchun toʻgʻri ovqatlanish, sogʻlom turmush tarzi va sanitariya-gigiena koʻnikmalarini shakllantirish tartibi belgilanmoqda.",
+        "change_type": "info",
+        "what_changed": [
+          "Dekretiv guruh vakillari uchun maxsus kurslarni tashkillashtirish tartibi loyihasi muhokamaga qoʻyildi.",
+          "Toʻgʻri ovqatlanish va sogʻlom turmush tarzini shakllantirish koʻnikmalarini oʻrgatish koʻzda tutilmoqda.",
+          "Sanitariya-gigiena koʻnikmalarini tizimli ravishda amalga oshirish mexanizmlari belgilanmoqda."
+        ],
+        "who_affected": "Tegishli dekretiv guruh vakillari, Sogʻliqni saqlash vazirligi va mutasaddi tashkilotlar.",
+        "effective_date": "2027-yil 7-yanvargacha jamoatchilik muhokamasida",
+        "key_numbers": [
+          "ID: 12062",
+          "Muhokama muddati: 28.12.2026 – 07.01.2027"
+        ],
+        "action_required": "Loyiha yuzasidan oʻz taklif va mulohazalaringizni regulation.adliya.uz portali orqali bildiring."
+      },
+      "en": {
+        "headline": "Draft regulation on organizing special courses on healthy lifestyle and hygiene for decretive groups",
+        "one_liner": "A procedure for organizing special courses on proper nutrition, healthy lifestyle, and sanitary-hygienic skills for decretive groups is being proposed.",
+        "change_type": "info",
+        "what_changed": [
+          "A draft regulation on organizing special courses for decretive group representatives has been submitted for discussion.",
+          "Teaching skills for proper nutrition and healthy lifestyle promotion is envisaged.",
+          "Systematic implementation mechanisms for sanitary and hygienic skills are being established."
+        ],
+        "who_affected": "Relevant decretive group representatives, the Ministry of Health, and related organizations.",
+        "effective_date": "Under public discussion until January 7, 2027",
+        "key_numbers": [
+          "ID: 12062",
+          "Discussion period: 28.12.2026 – 07.01.2027"
+        ],
+        "action_required": "Submit your comments and proposals on the draft via the regulation.adliya.uz portal."
+      },
+      "ru": {
+        "headline": "Проект положения об организации спецкурсов по здоровому образу жизни и гигиене для декретированных групп",
+        "one_liner": "Устанавливается порядок организации специальных курсов по правильному питанию, здоровому образу жизни и санитарно-гигиеническим навыкам для декретированных групп.",
+        "change_type": "info",
+        "what_changed": [
+          "На общественное обсуждение вынесен проект о создании спецкурсов для представителей декретированных групп.",
+          "Предусмотрено обучение навыкам правильного питания и формирования здорового образа жизни.",
+          "Устанавливаются механизмы систематической реализации санитарно-гигиенических навыков."
+        ],
+        "who_affected": "Представители декретированных групп, Министерство здравоохранения и ответственные организации.",
+        "effective_date": "На общественном обсуждении до 7 января 2027 года",
+        "key_numbers": [
+          "ID: 12062",
+          "Срок обсуждения: 28.12.2026 – 07.01.2027"
+        ],
+        "action_required": "Высказать свои предложения и замечания по проекту через портал regulation.adliya.uz."
+      }
+    },
+    {
+      "doc_id": "reg:12605",
+      "doc_number": "12605",
+      "doc_type": "Loyiha (regulation.adliya.uz)",
+      "title": "Ayrim idoraviy normativ-huquqiy hujjatlarni öz kuçini yöqotgan deb topiş töğrisida",
+      "adopted_date": "28.12.2026",
+      "effective_date": "07.01.2027",
+      "importance": 3,
+      "sector": "tibbiyot",
+      "secondary_sectors": [
+        "davlat"
+      ],
+      "tags": [
+        "tibbiyot",
+        "davlat",
+        "sogʻliqnisaqlashvazirligi",
+        "idoraviyhujjatlar",
+        "kuchiniyoʻqotgan",
+        "jamoatchilikmuhokamasi"
+      ],
+      "url_uz": "https://regulation.adliya.uz/project/12605/41580",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "",
+      "telegraph_en_url": "https://telegra.ph/12605-Draft-on-declaring-certain-departmental-regulatory-acts-of-the-Ministry-of-Health-as-void-12-28",
+      "telegraph_ru_url": "https://telegra.ph/12605-Proekt-o-priznanii-utrativshimi-silu-nekotoryh-vedomstvennyh-normativno-pravovyh-aktov-Minzdrava-12-28",
+      "telegram_message_id": 72,
+      "telegram_url": "https://t.me/lextahlil/72",
+      "published_at": "2026-12-28T14:33:48+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Sogʻliqni saqlash vazirligining ayrim idoraviy hujjatlarini kuchini yoʻqotgan deb topish loyihasi",
+        "one_liner": "Sogʻliqni saqlash vazirligining ayrim idoraviy normativ-huquqiy hujjatlarini oʻz kuchini yoʻqotgan deb topish boʻyicha jamoatchilik muhokamasi boshlandi.",
+        "change_type": "info",
+        "what_changed": [
+          "Sogʻliqni saqlash vazirligining ayrim idoraviy normativ-huquqiy hujjatlarini kuchini yoʻqotgan deb topish rejalashtirilmoqda.",
+          "Loyiha jamoatchilik muhokamasiga qoʻyildi (ID: 12605)."
+        ],
+        "who_affected": "Sogʻliqni saqlash tizimidagi tashkilotlar va sohaga aloqador shaxslar",
+        "effective_date": "2027-yil 7-yanvarga qadar muhokamada boʻladi",
+        "key_numbers": [
+          "12605"
+        ],
+        "action_required": "Loyihaning mazmuni boʻyicha oʻz fikr va takliflaringizni regulation.adliya.uz portali orqali bildirishingiz mumkin."
+      },
+      "en": {
+        "headline": "Draft on declaring certain departmental regulatory acts of the Ministry of Health as void",
+        "one_liner": "A public discussion has been launched on repealing certain departmental regulatory legal acts of the Ministry of Health.",
+        "change_type": "info",
+        "what_changed": [
+          "It is planned to recognize certain departmental regulatory acts of the Ministry of Health as void.",
+          "The draft has been submitted for public discussion (ID: 12605)."
+        ],
+        "who_affected": "Organizations within the healthcare system and related parties",
+        "effective_date": "Discussion runs until January 7, 2027",
+        "key_numbers": [
+          "12605"
+        ],
+        "action_required": "You can submit your comments and suggestions on the draft via the regulation.adliya.uz portal."
+      },
+      "ru": {
+        "headline": "Проект о признании утратившими силу некоторых ведомственных нормативно-правовых актов Минздрава",
+        "one_liner": "Началось общественное обсуждение по признанию утратившими силу отдельных ведомственных актов Министерства здравоохранения.",
+        "change_type": "info",
+        "what_changed": [
+          "Планируется признать утратившими силу некоторые ведомственные нормативно-правовые акты Министерства здравоохранения.",
+          "Проект вынесен на общественное обсуждение (ID: 12605)."
+        ],
+        "who_affected": "Организации системы здравоохранения и лица, связанные с данной сферой",
+        "effective_date": "Обсуждение продлится до 7 января 2027 года",
+        "key_numbers": [
+          "12605"
+        ],
+        "action_required": "Вы можете оставить свои замечания и предложения по проекту через портал regulation.adliya.uz."
+      }
+    },
+    {
+      "doc_id": "8696000",
+      "doc_number": "",
+      "doc_type": "Oʻzbekiston Respublikasi iqtisodiyot va moliya vazirining buyrugʻi рег",
+      "title": "Oʻzbekiston Respublikasi moliyaviy hisobotning milliy standarti (20-sonli MHMS) “Zaxiralar”ni tasdiqlash haqida",
+      "adopted_date": "26.12.2026",
+      "effective_date": "01.01.2027",
+      "importance": 9,
+      "sector": "soliq",
+      "secondary_sectors": [
+        "biznes",
+        "kodeks"
+      ],
+      "tags": [
+        "soliq",
+        "biznes",
+        "kodeks",
+        "mhms",
+        "zaxiralar",
+        "buxgalteriya",
+        "standart",
+        "20sonlimhms"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8696000",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/8696000",
+      "telegraph_en_url": "https://telegra.ph/National-Financial-Reporting-Standard-NFRS-No-20-Inventories-approved-12-28",
+      "telegraph_ru_url": "https://telegra.ph/Utverzhden-NSFO--20-Zapasy-12-28",
+      "telegram_message_id": 71,
+      "telegram_url": "https://t.me/lextahlil/71",
+      "published_at": "2026-12-28T14:33:39+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "20-sonli MHMS “Zaxiralar” milliy standarti tasdiqlandi",
+        "one_liner": "Oʻzbekistonda yuridik shaxslar uchun zaxiralarni tan olish, baholash va moliyaviy hisobotda yoritishning yangi 20-sonli MHMS standarti joriy etildi.",
+        "change_type": "new",
+        "what_changed": [
+          "Zaxiralarni tan olish, baholash, ularning qiymatini xarajat sifatida tan olish tartiblari belgilandi.",
+          "Tannarxni hisoblashda FIFO va oʻrtacha tortilgan tannarx (AVCO) formulalariga ruxsat etilib, LIFO taqiqlandi.",
+          "Avval amal qilgan 4-sonli BHMS “Tovar-moddiy zaxiralar” oʻz kuchini yoʻqotdi."
+        ],
+        "who_affected": "Oʻzbekiston Respublikasi hududida faoliyat yuritayotgan barcha yuridik shaxslar (jamoat ahamiyatiga ega tashkilotlar va budjet tashkilotlari mustasno).",
+        "effective_date": "2027-yil 1-yanvardan",
+        "key_numbers": [
+          "20-sonli MHMS",
+          "4008-sonli roʻyxat raqami",
+          "2027-yil 1-yanvar"
+        ],
+        "action_required": "Tashkilotlar oʻz hisob siyosatini yangi 20-sonli MHMS talablariga muvofiqlashtirishi va zaxiralarni baholash hamda hisobga olish tartiblarini yangilashi shart."
+      },
+      "en": {
+        "headline": "National Financial Reporting Standard (NFRS No. 20) 'Inventories' approved",
+        "one_liner": "A new standard for recognizing, valuing, and disclosing inventories for legal entities has been introduced in Uzbekistan.",
+        "change_type": "new",
+        "what_changed": [
+          "Procedures for recognizing, valuing, and treating inventory costs as expenses were established.",
+          "FIFO and AVCO cost formulas are permitted, while LIFO is strictly prohibited.",
+          "The previous Accounting Standard No. 4 'Inventories' has been repealed."
+        ],
+        "who_affected": "All legal entities operating within Uzbekistan (excluding public interest entities and budgetary organizations).",
+        "effective_date": "January 1, 2027",
+        "key_numbers": [
+          "NFRS No. 20",
+          "Registration No. 4008",
+          "January 1, 2027"
+        ],
+        "action_required": "Organizations must align their accounting policies with the new NFRS No. 20 requirements and update their inventory valuation and accounting procedures."
+      },
+      "ru": {
+        "headline": "Утвержден НСФО № 20 «Запасы»",
+        "one_liner": "В Узбекистане введен новый национальный стандарт финансовой отчетности по признанию, оценке и учету запасов для юридических лиц.",
+        "change_type": "new",
+        "what_changed": [
+          "Установлен порядок признания, оценки запасов и отнесения их стоимости на расходы.",
+          "Разрешены формулы расчета себестоимости FIFO и AVCO, при этом использование метода LIFO запрещено.",
+          "Ранее действовавший БСБУ № 4 «Товарно-материальные запасы» утратил силу."
+        ],
+        "who_affected": "Все юридические лица, осуществляющие деятельность на территории Узбекистана (за исключением организаций общественной значимости и бюджетных организаций).",
+        "effective_date": "С 1 января 2027 года",
+        "key_numbers": [
+          "НСФО № 20",
+          "Регистрационный номер 4008",
+          "1 января 2027 года"
+        ],
+        "action_required": "Организациям необходимо привести свою учетную политику в соответствие с требованиями нового НСФО № 20 и обновить процедуры оценки и учета запасов."
+      }
+    },
+    {
+      "doc_id": "8687330",
+      "doc_number": "SQ-431-V",
+      "doc_type": "Oʻzbekiston Respublikasi Oliy Majlisi Senatining qarori",
+      "title": "Oʻzbekiston Respublikasi Oliy Majlisi Senati Kengashining qarorlarini tasdiqlash toʻgʻrisida",
+      "adopted_date": "22.12.2026",
+      "effective_date": "22.12.2026",
+      "importance": 5,
+      "sector": "davlat",
+      "secondary_sectors": [],
+      "tags": [
+        "davlat",
+        "senat",
+        "senatkengashi",
+        "qaror",
+        "xalqdeputatlarikengashi"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8687330",
+      "url_ru": "https://lex.uz/ru/docs/8687386",
+      "url_en": "",
+      "url_uz_cyrl": "https://lex.uz/docs/-8687330",
+      "pdf_url": "",
+      "telegraph_en_url": "https://telegra.ph/SQ-431-V-Decisions-of-the-Senate-Council-of-the-Oliy-Majlis-were-approved-12-28",
+      "telegraph_ru_url": "https://telegra.ph/SQ-431-V-Utverzhdeny-resheniya-Kengasha-Senata-Olij-Mazhlisa-12-28",
+      "telegram_message_id": 70,
+      "telegram_url": "https://t.me/lextahlil/70",
+      "published_at": "2026-12-28T14:33:28+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Oliy Majlis Senati Kengashining qarorlari tasdiqlandi",
+        "one_liner": "Senat Kengashining deputatlar reglamenti va hokimlar hisobotini eshitish tartibiga oid qarorlari tasdiqlandi.",
+        "change_type": "new",
+        "what_changed": [
+          "Xalq deputatlari viloyat, tuman, shahar Kengashining namunaviy reglamenti tasdiqlandi (KQ-437-V-son).",
+          "Xalq deputatlari Kengashida ijro etuvchi hokimiyat rahbarlarining deputatlar savollariga javoblarini eshitishning namunaviy tartibi tasdiqlandi (KQ-438-V-son)."
+        ],
+        "who_affected": "Oliy Majlis Senati, xalq deputatlari mahalliy Kengashlari va mahalliy ijro etuvchi hokimiyat organlari.",
+        "effective_date": "22.12.2026",
+        "key_numbers": [],
+        "action_required": ""
+      },
+      "en": {
+        "headline": "Decisions of the Senate Council of the Oliy Majlis were approved",
+        "one_liner": "Senate Council decisions regarding local councils regulations and hearing procedures for executive authorities were approved.",
+        "change_type": "new",
+        "what_changed": [
+          "Model regulations for regional, district, and city councils of people's deputies were approved (No. KQ-437-V).",
+          "Model procedure for hearing answers of executive authority heads to deputies' questions in local councils was approved (No. KQ-438-V)."
+        ],
+        "who_affected": "Senate of the Oliy Majlis, local councils of people's deputies, and local executive authorities.",
+        "effective_date": "22.12.2026",
+        "key_numbers": [],
+        "action_required": ""
+      },
+      "ru": {
+        "headline": "Утверждены решения Кенгаша Сената Олий Мажлиса",
+        "one_liner": "Утверждены решения Кенгаша Сената о типовом регламенте местных кенгашей и порядке заслушивания отчетов исполнительной власти.",
+        "change_type": "new",
+        "what_changed": [
+          "Утвержден типовой регламент областных, районных и городских Кенгашей народных депутатов (№ KQ-437-V).",
+          "Утвержден типовой порядок заслушивания ответов руководителей органов исполнительной власти на вопросы депутатов в местных Кенгашах (№ KQ-438-V)."
+        ],
+        "who_affected": "Сенат Олий Мажлиса, местные Кенгаши народных депутатов и местные органы исполнительной власти.",
+        "effective_date": "22.12.2026",
+        "key_numbers": [],
+        "action_required": ""
+      }
+    },
     {
       "doc_id": "8688618",
       "doc_number": "",
