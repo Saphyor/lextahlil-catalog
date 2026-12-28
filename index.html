@@ -766,7 +766,123 @@
 
     .footer-links a:hover { color: var(--accent); }
 
+    /* View Tabs & Statistika Dashboard */
+    .view-tabs {
+      display: flex;
+      gap: 8px;
+      padding: 16px 0 0;
+    }
+    .view-tab {
+      flex: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 10px 14px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      font-family: var(--font-body);
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.16s ease;
+      box-shadow: var(--shadow-sm);
+    }
+    .view-tab:hover { border-color: var(--border-strong); color: var(--text); }
+    .view-tab.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+    .stats-view { display: none; padding: 16px 0 40px; }
+    .stats-view.visible { display: block; }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      box-shadow: var(--shadow-sm);
+    }
+    .kpi-label { font-size: 11.5px; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.04em; }
+    .kpi-val { font-family: var(--font-display); font-size: 26px; font-weight: 800; color: var(--text); margin-top: 4px; }
+    .kpi-sub { font-size: 12px; color: var(--teal); font-weight: 600; margin-top: 2px; }
+    .stats-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 18px 20px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 14px;
+    }
+    .stats-panel h3 {
+      margin: 0 0 12px;
+      font-family: var(--font-display);
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .bar-row {
+      display: grid;
+      grid-template-columns: 170px 1fr 42px;
+      align-items: center;
+      gap: 10px;
+      padding: 6px 0;
+      cursor: pointer;
+      border: none;
+      background: transparent;
+      width: 100%;
+      text-align: left;
+      font-family: var(--font-body);
+      color: var(--text-secondary);
+      font-size: 13px;
+    }
+    .bar-row:hover { color: var(--accent); }
+    .bar-track { height: 10px; background: var(--bg-subtle); border-radius: 999px; overflow: hidden; }
+    .bar-fill { height: 100%; background: linear-gradient(90deg, var(--accent), var(--teal)); border-radius: 999px; }
+    .bar-count { font-weight: 700; text-align: right; color: var(--text); font-size: 12.5px; }
+    .source-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+    .source-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+    .source-pill strong { color: var(--accent); }
+    .num-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+    .num-card {
+      display: block;
+      padding: 12px 14px;
+      border-radius: var(--radius-md);
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      transition: border-color 0.15s ease;
+    }
+    .num-card:hover { border-color: var(--accent); }
+    .num-val { font-family: var(--font-display); font-weight: 700; font-size: 14.5px; color: var(--text); }
+    .num-meta { font-size: 12px; color: var(--text-muted); margin-top: 4px; }
+
     @media (max-width: 600px) {
+      .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .num-grid { grid-template-columns: 1fr; }
+      .bar-row { grid-template-columns: 130px 1fr 34px; font-size: 12px; }
       .header-inner { padding: 8px 0; min-height: 58px; }
       .brand-subtitle { max-width: 195px; }
       .channel-cta span.cta-label { display: none; }
@@ -806,7 +922,12 @@
   </header>
 
   <div class="container">
-    <section class="controls" aria-label="Search and filters">
+    <div class="view-tabs" role="tablist" aria-label="Views">
+      <button type="button" class="view-tab active" data-view="docs" id="tab-docs">📚 Hujjatlar</button>
+      <button type="button" class="view-tab" data-view="stats" id="tab-stats">📊 Statistika va Trendlar</button>
+    </div>
+
+    <section class="controls" id="docs-controls" aria-label="Search and filters">
       <div class="search-row">
         <div class="search-box">
           <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -834,6 +955,7 @@
             <option value="all">Turi: hammasi</option>
             <option value="new">Yangi hujjat</option>
             <option value="amendment">Oʻzgartirish</option>
+            <option value="draft">Loyiha (muhokama)</option>
             <option value="repeal">Bekor qilindi</option>
             <option value="organizational">Tashkiliy</option>
           </select>
@@ -848,12 +970,14 @@
       </div>
     </section>
 
-    <main>
+    <main id="docs-main">
       <div id="docs-list" aria-live="polite">
         <div class="skeleton-card"><div class="skel-line" style="width:32%"></div><div class="skel-line" style="width:78%;height:20px"></div><div class="skel-line" style="width:94%"></div></div>
         <div class="skeleton-card"><div class="skel-line" style="width:28%"></div><div class="skel-line" style="width:70%;height:20px"></div><div class="skel-line" style="width:88%"></div></div>
       </div>
     </main>
+
+    <section id="stats-view" class="stats-view" aria-live="polite"></section>
   </div>
 
   <footer class="site-footer">
@@ -1034,6 +1158,7 @@
 
       const params = new URLSearchParams(window.location.search);
       const state = {
+        view: params.get("view") === "stats" ? "stats" : "docs",
         lang: ["uz", "en", "ru"].includes(params.get("lang")) ? params.get("lang") : "uz",
         sector: (params.get("sector") || "all").toLowerCase(),
         query: params.get("q") || "",
@@ -1076,6 +1201,11 @@
       }
 
       const els = {
+        tabDocs: document.getElementById("tab-docs"),
+        tabStats: document.getElementById("tab-stats"),
+        docsControls: document.getElementById("docs-controls"),
+        docsMain: document.getElementById("docs-main"),
+        statsView: document.getElementById("stats-view"),
         subtitle: document.getElementById("site-subtitle"),
         searchInput: document.getElementById("search-input"),
         clearSearchBtn: document.getElementById("clear-search-btn"),
@@ -1102,6 +1232,7 @@
 
       function syncUrl() {
         const next = new URLSearchParams();
+        if (state.view === "stats") next.set("view", "stats");
         if (state.lang !== "uz") next.set("lang", state.lang);
         if (state.sector && state.sector !== "all") next.set("sector", state.sector);
         if (state.query.trim()) next.set("q", state.query.trim());
@@ -1119,6 +1250,14 @@
         els.searchInput.placeholder = t.searchPlaceholder;
         els.footerNote.textContent = t.footer;
 
+        els.tabDocs.textContent = state.lang === "en" ? "📚 Documents" : state.lang === "ru" ? "📚 Документы" : "📚 Hujjatlar";
+        els.tabStats.textContent = state.lang === "en" ? "📊 Stats & Trends" : state.lang === "ru" ? "📊 Статистика и тренды" : "📊 Statistika va Trendlar";
+        els.tabDocs.classList.toggle("active", state.view === "docs");
+        els.tabStats.classList.toggle("active", state.view === "stats");
+        els.docsControls.style.display = state.view === "docs" ? "" : "none";
+        els.docsMain.style.display = state.view === "docs" ? "" : "none";
+        els.statsView.classList.toggle("visible", state.view === "stats");
+
         els.importanceFilter.options[0].textContent = t.impAll;
         els.importanceFilter.options[1].textContent = t.imp8;
         els.importanceFilter.options[2].textContent = t.imp5;
@@ -1126,8 +1265,9 @@
         els.changeFilter.options[0].textContent = t.typeAll;
         els.changeFilter.options[1].textContent = t.typeNew;
         els.changeFilter.options[2].textContent = t.typeAmend;
-        els.changeFilter.options[3].textContent = t.typeRepeal;
-        els.changeFilter.options[4].textContent = t.typeOrg;
+        els.changeFilter.options[3].textContent = state.lang === "en" ? "Draft" : state.lang === "ru" ? "Проект" : "Loyiha (muhokama)";
+        els.changeFilter.options[4].textContent = t.typeRepeal;
+        els.changeFilter.options[5].textContent = t.typeOrg;
 
         els.sortSelect.options[0].textContent = t.sortNewest;
         els.sortSelect.options[1].textContent = t.sortImp;
@@ -1371,10 +1511,101 @@
         els.docsList.innerHTML = html.join("");
       }
 
+      function renderStatsView() {
+        if (!state.data) return;
+        const st = state.data.stats || {
+          total: state.data.total_documents || 0,
+          lexuz_count: state.data.total_documents || 0,
+          official_count: 0,
+          draft_count: 0,
+          high_impact_count: 0,
+          last_7d_count: 0,
+          avg_importance: 0,
+          source_counts: [],
+          change_counts: {},
+          recent_numbers: []
+        };
+        const lang = state.lang;
+        const lbl = {
+          total: lang === "en" ? "Total docs" : lang === "ru" ? "Всего материалов" : "Jami material",
+          official: lang === "en" ? "Official feeds" : lang === "ru" ? "Гос. источники" : "Rasmiy manbalar",
+          drafts: lang === "en" ? "Draft bills" : lang === "ru" ? "Проекты" : "Loyihalar",
+          avg: lang === "en" ? "Avg impact" : lang === "ru" ? "Средний балл" : "Oʻrtacha ball",
+          weekSub: (n) => (lang === "en" ? `+${n} last 7d` : lang === "ru" ? `+${n} за 7 дн.` : `Soʻnggi 7 kunda: ${n}`),
+          highSub: (n) => (lang === "en" ? `${n} high impact (8+)` : lang === "ru" ? `${n} важных (8+)` : `Muhim (8+): ${n} ta`),
+          topSectors: lang === "en" ? "Most active sectors (tap to filter)" : lang === "ru" ? "Самые активные сферы (нажмите)" : "Eng faol sohalar (filtr uchun bosing)",
+          sourcesTitle: lang === "en" ? "Sources breakdown" : lang === "ru" ? "По источникам" : "Manbalar kesimi",
+          numbersTitle: lang === "en" ? "Latest key figures (Statistika & CBU)" : lang === "ru" ? "Свежие цифры (Статистика и ЦБ)" : "Oxirgi rasmiy raqamlar (Statistika va CBU)",
+          typesTitle: lang === "en" ? "Document types" : lang === "ru" ? "Типы документов" : "Hujjat turlari"
+        };
+
+        const activeSectors = [...(state.data.sectors || [])]
+          .filter((s) => s.count > 0)
+          .sort((a, b) => b.count - a.count)
+          .slice(0, 10);
+        const maxSec = Math.max(1, ...activeSectors.map((s) => s.count));
+
+        const sectorBars = activeSectors.map((s) => {
+          const pct = Math.max(4, Math.round((s.count / maxSec) * 100));
+          return (
+            `<button type="button" class="bar-row" data-jump-sector="${esc(s.code)}">` +
+              `<span>${esc(s.emoji)} ${esc(s[lang] || s.uz)}</span>` +
+              `<div class="bar-track"><div class="bar-fill" style="width:${pct}%"></div></div>` +
+              `<span class="bar-count">${s.count}</span>` +
+            `</button>`
+          );
+        }).join("");
+
+        const sourcePills = (st.source_counts || []).map((src) =>
+          `<span class="source-pill">${esc(src.label)} <strong>${src.count}</strong></span>`
+        ).join("");
+
+        const numCards = (st.recent_numbers || []).map((n) =>
+          `<a class="num-card" href="${esc(n.url || "#")}" target="_blank" rel="noopener noreferrer">` +
+            `<div class="num-val">${esc(n.value)}</div>` +
+            `<div class="num-meta">${esc(n.source)} • ${esc(n.headline)}</div>` +
+          `</a>`
+        ).join("");
+
+        const typeLabels = {
+          new: lang === "en" ? "New acts" : lang === "ru" ? "Новые акты" : "Yangi hujjat",
+          amendment: lang === "en" ? "Amendments" : lang === "ru" ? "Изменения" : "Oʻzgartirish",
+          draft: lang === "en" ? "Drafts" : lang === "ru" ? "Проекты" : "Loyihalar",
+          organizational: lang === "en" ? "Organizational" : lang === "ru" ? "Организационные" : "Tashkiliy",
+          repeal: lang === "en" ? "Repealed" : lang === "ru" ? "Отменены" : "Bekor qilindi",
+          info: lang === "en" ? "Analytical / Info" : lang === "ru" ? "Аналитика / инфо" : "Tahlil / axborot"
+        };
+        const typeEntries = Object.entries(st.change_counts || {}).sort((a, b) => b[1] - a[1]);
+        const maxType = Math.max(1, ...typeEntries.map((x) => x[1]));
+        const typeBars = typeEntries.map(([k, v]) => {
+          const pct = Math.max(4, Math.round((v / maxType) * 100));
+          return (
+            `<div class="bar-row" style="cursor:default">` +
+              `<span>${esc(typeLabels[k] || k)}</span>` +
+              `<div class="bar-track"><div class="bar-fill" style="width:${pct}%"></div></div>` +
+              `<span class="bar-count">${v}</span>` +
+            `</div>`
+          );
+        }).join("");
+
+        els.statsView.innerHTML =
+          `<div class="kpi-grid">` +
+            `<div class="kpi-card"><div class="kpi-label">${esc(lbl.total)}</div><div class="kpi-val">${st.total}</div><div class="kpi-sub">${esc(lbl.weekSub(st.last_7d_count || 0))}</div></div>` +
+            `<div class="kpi-card"><div class="kpi-label">${esc(lbl.official)}</div><div class="kpi-val">${st.official_count || 0}</div><div class="kpi-sub">lex.uz: ${st.lexuz_count || 0}</div></div>` +
+            `<div class="kpi-card"><div class="kpi-label">${esc(lbl.drafts)}</div><div class="kpi-val">${st.draft_count || 0}</div><div class="kpi-sub">regulation.adliya.uz</div></div>` +
+            `<div class="kpi-card"><div class="kpi-label">${esc(lbl.avg)}</div><div class="kpi-val">${Number(st.avg_importance || 0).toFixed(1)}/10</div><div class="kpi-sub">${esc(lbl.highSub(st.high_impact_count || 0))}</div></div>` +
+          `</div>` +
+          (numCards ? `<div class="stats-panel"><h3>📈 ${esc(lbl.numbersTitle)}</h3><div class="num-grid">${numCards}</div></div>` : "") +
+          `<div class="stats-panel"><h3>🔥 ${esc(lbl.topSectors)}</h3>${sectorBars}</div>` +
+          (sourcePills ? `<div class="stats-panel"><h3>🌐 ${esc(lbl.sourcesTitle)}</h3><div class="source-pills">${sourcePills}</div></div>` : "") +
+          (typeBars ? `<div class="stats-panel"><h3>🗂 ${esc(lbl.typesTitle)}</h3>${typeBars}</div>` : "");
+      }
+
       function renderAll() {
         applyTranslations();
         renderSectors();
         renderDocuments();
+        renderStatsView();
         syncUrl();
       }
 
@@ -1541,6 +1772,25 @@
           }
           renderDocuments();
         }
+      });
+
+      els.tabDocs.addEventListener("click", () => {
+        state.view = "docs";
+        renderAll();
+      });
+
+      els.tabStats.addEventListener("click", () => {
+        state.view = "stats";
+        renderAll();
+      });
+
+      els.statsView.addEventListener("click", (e) => {
+        const jump = e.target.closest("[data-jump-sector]");
+        if (!jump) return;
+        state.sector = jump.dataset.jumpSector;
+        state.view = "docs";
+        renderAll();
+        window.scrollTo({ top: 0, behavior: "smooth" });
       });
 
       applyTranslations();

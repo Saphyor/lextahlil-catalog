@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:10:34+00:00",
+  "generated_at": "2026-12-28T21:21:01+00:00",
   "channel": "@lextahlil",
   "channel_url": "https://t.me/lextahlil",
   "total_documents": 63,
@@ -173,6 +173,34 @@
       "count": 31
     }
   ],
+  "stats": {
+    "total": 63,
+    "lexuz_count": 61,
+    "official_count": 0,
+    "draft_count": 2,
+    "high_impact_count": 29,
+    "last_7d_count": 63,
+    "avg_importance": 7.1,
+    "source_counts": [
+      {
+        "label": "lex.uz",
+        "count": 61
+      },
+      {
+        "label": "regulation.adliya.uz",
+        "count": 2
+      }
+    ],
+    "change_counts": {
+      "draft": 2,
+      "new": 31,
+      "info": 1,
+      "amendment": 16,
+      "organizational": 11,
+      "repeal": 2
+    },
+    "recent_numbers": []
+  },
   "documents": [
     {
       "doc_id": "reg:12062",
@@ -209,7 +237,7 @@
       "uz": {
         "headline": "Dekretiv guruhlar uchun maxsus sanitariya-gigiena kurslarini tashkil etish loyihasi",
         "one_liner": "Dekretiv guruh vakillari uchun toʻgʻri ovqatlanish, sogʻlom turmush tarzi va sanitariya-gigiena koʻnikmalarini shakllantirish tartibi belgilanmoqda.",
-        "change_type": "info",
+        "change_type": "draft",
         "what_changed": [
           "Dekretiv guruh vakillari uchun maxsus kurslarni tashkillashtirish tartibi loyihasi muhokamaga qoʻyildi.",
           "Toʻgʻri ovqatlanish va sogʻlom turmush tarzini shakllantirish koʻnikmalarini oʻrgatish koʻzda tutilmoqda.",
@@ -229,7 +257,7 @@
       "en": {
         "headline": "Draft regulation on organizing special courses on healthy lifestyle and hygiene for decretive groups",
         "one_liner": "A procedure for organizing special courses on proper nutrition, healthy lifestyle, and sanitary-hygienic skills for decretive groups is being proposed.",
-        "change_type": "info",
+        "change_type": "draft",
         "what_changed": [
           "A draft regulation on organizing special courses for decretive group representatives has been submitted for discussion.",
           "Teaching skills for proper nutrition and healthy lifestyle promotion is envisaged.",
@@ -249,7 +277,7 @@
       "ru": {
         "headline": "Проект положения об организации спецкурсов по здоровому образу жизни и гигиене для декретированных групп",
         "one_liner": "Устанавливается порядок организации специальных курсов по правильному питанию, здоровому образу жизни и санитарно-гигиеническим навыкам для декретированных групп.",
-        "change_type": "info",
+        "change_type": "draft",
         "what_changed": [
           "На общественное обсуждение вынесен проект о создании спецкурсов для представителей декретированных групп.",
           "Предусмотрено обучение навыкам правильного питания и формирования здорового образа жизни.",
@@ -301,7 +329,7 @@
       "uz": {
         "headline": "Sogʻliqni saqlash vazirligining ayrim idoraviy hujjatlarini kuchini yoʻqotgan deb topish loyihasi",
         "one_liner": "Sogʻliqni saqlash vazirligining ayrim idoraviy normativ-huquqiy hujjatlarini oʻz kuchini yoʻqotgan deb topish boʻyicha jamoatchilik muhokamasi boshlandi.",
-        "change_type": "info",
+        "change_type": "draft",
         "what_changed": [
           "Sogʻliqni saqlash vazirligining ayrim idoraviy normativ-huquqiy hujjatlarini kuchini yoʻqotgan deb topish rejalashtirilmoqda.",
           "Loyiha jamoatchilik muhokamasiga qoʻyildi (ID: 12605)."
@@ -319,7 +347,7 @@
       "en": {
         "headline": "Draft on declaring certain departmental regulatory acts of the Ministry of Health as void",
         "one_liner": "A public discussion has been launched on repealing certain departmental regulatory legal acts of the Ministry of Health.",
-        "change_type": "info",
+        "change_type": "draft",
         "what_changed": [
           "It is planned to recognize certain departmental regulatory acts of the Ministry of Health as void.",
           "The draft has been submitted for public discussion (ID: 12605)."
@@ -337,7 +365,7 @@
       "ru": {
         "headline": "Проект о признании утратившими силу некоторых ведомственных нормативно-правовых актов Минздрава",
         "one_liner": "Началось общественное обсуждение по признанию утратившими силу отдельных ведомственных актов Министерства здравоохранения.",
-        "change_type": "info",
+        "change_type": "draft",
         "what_changed": [
           "Планируется признать утратившими силу некоторые ведомственные нормативно-правовые акты Министерства здравоохранения.",
           "Проект вынесен на общественное обсуждение (ID: 12605)."
