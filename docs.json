@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-28T02:39:04+00:00",
+  "generated_at": "2026-12-28T10:48:59+00:00",
   "channel": "@lextahlil",
   "channel_url": "https://t.me/lextahlil",
-  "total_documents": 57,
+  "total_documents": 59,
   "sectors": [
     {
       "code": "it",
@@ -18,7 +18,7 @@
       "uz": "Soliq va moliya",
       "en": "Tax & Finance",
       "ru": "Налоги и финансы",
-      "count": 13
+      "count": 15
     },
     {
       "code": "biznes",
@@ -26,7 +26,7 @@
       "uz": "Biznes va tadbirkorlik",
       "en": "Business & Entrepreneurship",
       "ru": "Бизнес и предпринимательство",
-      "count": 32
+      "count": 34
     },
     {
       "code": "bank",
@@ -154,7 +154,7 @@
       "uz": "Kodekslar va nazariya",
       "en": "Codes & Legal Theory",
       "ru": "Кодексы и теория права",
-      "count": 10
+      "count": 11
     },
     {
       "code": "xalqaro",
@@ -174,6 +174,173 @@
     }
   ],
   "documents": [
+    {
+      "doc_id": "8688618",
+      "doc_number": "",
+      "doc_type": "Oʻzbekiston Respublikasi Iqtisodiyot va moliya vazirligi huzuridagi Bojxona qoʻmitasining qarori рег",
+      "title": "Jismoniy shaxslar tomonidan besh ming AQSh dollari ekvivalentigacha boʻlgan tijorat maqsadidagi tovarlarni olib chiqish toʻgʻrisidagi nizomni tasdiqlash haqida",
+      "adopted_date": "26.12.2026",
+      "effective_date": "29.03.2027",
+      "importance": 7,
+      "sector": "biznes",
+      "secondary_sectors": [
+        "soliq"
+      ],
+      "tags": [
+        "biznes",
+        "soliq",
+        "tijorat",
+        "tovarlar",
+        "olibchiqish",
+        "bojxona",
+        "jismoniyshaxslar"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8688618",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/8688618",
+      "telegraph_en_url": "https://telegra.ph/Rules-for-exporting-commercial-goods-up-to-5-thousand-USD-approved-12-28",
+      "telegraph_ru_url": "https://telegra.ph/Utverzhden-poryadok-vyvoza-kommercheskih-tovarov-do-5-tysyach-dollarov-SSHA-12-28",
+      "telegram_message_id": 69,
+      "telegram_url": "https://t.me/lextahlil/69",
+      "published_at": "2026-12-28T10:48:59+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "5 ming AQSh dollarigacha tovarlarni olib chiqish tartibi tasdiqlandi",
+        "one_liner": "Jismoniy shaxslar tomonidan 5 ming AQSh dollari ekvivalentigacha boʻlgan tijorat maqsadidagi tovarlarni bojxona deklaratsiyasisiz olib chiqish tartibi belgilandi.",
+        "change_type": "new",
+        "what_changed": [
+          "Qiymati 5 ming AQSh dollari ekvivalentigacha boʻlgan tijorat tovarlarini deklaratsiyasiz olib chiqishda axborot tizimi orqali maʼlumot taqdim etish tartibi kiritildi.",
+          "Olib chiqilayotgan tovarlar boʻyicha tijorat va transport hujjatlarini taqdim etish talabi belgilandi.",
+          "Tizimda nosozlik boʻlganda qogʻoz shaklidagi maʼlumotnomadan foydalanish imkoniyati yaratildi."
+        ],
+        "who_affected": "Tijorat maqsadida tovar olib chiquvchi jismoniy shaxslar va tadbirkorlar",
+        "effective_date": "2027-yil 29-mart",
+        "key_numbers": [
+          "5000 AQSh dollari"
+        ],
+        "action_required": "Chegara bojxona postiga yetib borgunga qadar axborot tizimi orqali tovarlar haqidagi maʼlumotlarni va tijorat hujjatlarini kiritish lozim."
+      },
+      "en": {
+        "headline": "Rules for exporting commercial goods up to 5 thousand USD approved",
+        "one_liner": "Procedures were established for individuals to export commercial goods worth up to the equivalent of 5,000 US dollars without submitting a customs declaration.",
+        "change_type": "new",
+        "what_changed": [
+          "Introduced the procedure of submitting information via an information system when exporting commercial goods valued up to 5,000 USD without a declaration.",
+          "Set the requirement to provide commercial and transport documents for exported goods.",
+          "Provided the option to use a paper reference form in case of system malfunctions."
+        ],
+        "who_affected": "Individuals and entrepreneurs exporting goods for commercial purposes",
+        "effective_date": "March 29, 2027",
+        "key_numbers": [
+          "5000 USD"
+        ],
+        "action_required": "Submit information and commercial documents via the information system before arriving at the border customs post."
+      },
+      "ru": {
+        "headline": "Утвержден порядок вывоза коммерческих товаров до 5 тысяч долларов США",
+        "one_liner": "Установлен порядок вывоза физическими лицами коммерческих товаров на сумму до эквивалента 5 000 долларов США без предоставления таможенной декларации.",
+        "change_type": "new",
+        "what_changed": [
+          "Введен порядок предоставления информации через информационной систему при вывозе коммерческих товаров стоимостью до 5 000 долларов США без декларации.",
+          "Установлено требование о предоставлении коммерческих и транспортных документов на вывозимые товары.",
+          "Предусмотрена возможность использования справки на бумажном носителе при сбоях в работе системы."
+        ],
+        "who_affected": "Физические лица и предприниматели, вывозящие товары в коммерческих целях",
+        "effective_date": "29 марта 2027 года",
+        "key_numbers": [
+          "5000 долларов США"
+        ],
+        "action_required": "Необходимо подать сведения и коммерческие документы через информационную систему до прибытия на пограничный таможенный пост."
+      }
+    },
+    {
+      "doc_id": "8690458",
+      "doc_number": "",
+      "doc_type": "Oʻzbekiston Respublikasi Iqtisodiyot va moliya vazirining buyrugʻi рег",
+      "title": "Oʻzbekiston Respublikasi moliyaviy hisobotning milliy standarti (60-sonli MHMS) “Chet el valyutasidagi operatsiyalar va valyuta kurslari oʻzgarishining taʼsiri”ni tasdiqlash haqida",
+      "adopted_date": "26.12.2026",
+      "effective_date": "01.01.2027",
+      "importance": 8,
+      "sector": "biznes",
+      "secondary_sectors": [
+        "soliq",
+        "kodeks"
+      ],
+      "tags": [
+        "biznes",
+        "soliq",
+        "kodeks",
+        "mhms",
+        "chetelvalyutasi",
+        "valyutakursi",
+        "buxgalteriyahisobi",
+        "moliyaviyhisobot"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8690458",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/8690458",
+      "telegraph_en_url": "https://telegra.ph/NAS-60-Foreign-currency-operations-standard-approved-12-28",
+      "telegraph_ru_url": "https://telegra.ph/NSBU--60-Utverzhden-standart-operacij-v-inostrannoj-valyute-12-28",
+      "telegram_message_id": 68,
+      "telegram_url": "https://t.me/lextahlil/68",
+      "published_at": "2026-12-28T10:48:51+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "60-sonli MHMS: Chet el valyutasi operatsiyalari standarti tasdiqlandi",
+        "one_liner": "Chet el valyutasidagi operatsiyalar va valyuta kurslari oʻzgarishining taʼsirini moliyaviy hisobotda aks ettirish boʻyicha yangi milliy standart joriy etildi.",
+        "change_type": "new",
+        "what_changed": [
+          "60-sonli Moliyaviy hisobotning milliy standarti (MHMS) tasdiqlandi va amaliyotga kiritildi.",
+          "Oldingi 22-sonli BHMS oʻz kuchini yoʻqotdi.",
+          "Chet el valyutasidagi operatsiyalar, monetar va nomonetar moddalar, shuningdek chet eldagi boʻlinmalar hisobotini soʻmga qayta hisoblash tartiblari belgilandi."
+        ],
+        "who_affected": "Oʻzbekistonda faoliyat yurituvchi yuridik shaxslar (jamoat ahamiyatiga ega tashkilotlar va budjet tashkilotlari bundan mustasno).",
+        "effective_date": "2027-yil 1-yanvardan eʼtiboran kuchga kiradi.",
+        "key_numbers": [
+          "4009-sonli davlat roʻyxat raqami",
+          "415-sonli buyruq"
+        ],
+        "action_required": "Tashkilotlar oʻz buxgalteriya hisobi va moliyaviy hisobot jarayonlarini 60-sonli MHMS talablariga muvofiq moslashtirishi kerak."
+      },
+      "en": {
+        "headline": "NAS 60: Foreign currency operations standard approved",
+        "one_liner": "A new national standard has been introduced to reflect foreign currency transactions and the effects of exchange rate changes in financial statements.",
+        "change_type": "new",
+        "what_changed": [
+          "National Accounting Standard (NAS) No. 60 was approved and introduced.",
+          "The previous NAS No. 22 was repealed.",
+          "Procedures for accounting for foreign currency transactions, monetary and non-monetary items, and translation of foreign operations into sums were established."
+        ],
+        "who_affected": "Legal entities operating in Uzbekistan (excluding public interest entities and budget organizations).",
+        "effective_date": "Takes effect on January 1, 2027.",
+        "key_numbers": [
+          "State registration number 4009",
+          "Order No. 415"
+        ],
+        "action_required": "Organizations must adapt their accounting and financial reporting processes in accordance with the requirements of NAS No. 60."
+      },
+      "ru": {
+        "headline": "НСБУ № 60: Утвержден стандарт операций в иностранной валюте",
+        "one_liner": "Введен новый национальный стандарт по отражению операций в инвалюте и влияния изменений обменных курсов в финансовой отчетности.",
+        "change_type": "new",
+        "what_changed": [
+          "Утвержден и введен в действие Национальный стандарт финансовой отчетности (НСФО) № 60.",
+          "Прежний НСБУ № 22 утратил силу.",
+          "Установлен порядок учета операций в иностранной валюте, монетарных и немонетарных статей, а также пересчета отчетности зарубежных подразделений в сумы."
+        ],
+        "who_affected": "Юридические лица, осуществляющие деятельность в Узбекистане (за исключением организаций общественной значимости и бюджетных организаций).",
+        "effective_date": "Вступает в силу с 1 января 2027 года.",
+        "key_numbers": [
+          "Регистрационный номер 4009",
+          "Приказ № 415"
+        ],
+        "action_required": "Организациям необходимо привести свою бухгалтерскую и финансовую отчетность в соответствие с требованиями НСБУ № 60."
+      }
+    },
     {
       "doc_id": "-8685886",
       "doc_number": "PQ-433",
