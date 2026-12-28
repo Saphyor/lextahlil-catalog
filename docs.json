@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:34:14+00:00",
+  "generated_at": "2026-12-28T15:10:34+00:00",
   "channel": "@lextahlil",
   "channel_url": "https://t.me/lextahlil",
   "total_documents": 63,
@@ -221,7 +221,10 @@
           "ID: 12062",
           "Muhokama muddati: 28.12.2026 – 07.01.2027"
         ],
-        "action_required": "Loyiha yuzasidan oʻz taklif va mulohazalaringizni regulation.adliya.uz portali orqali bildiring."
+        "action_required": "Loyiha yuzasidan oʻz taklif va mulohazalaringizni regulation.adliya.uz portali orqali bildiring.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": "Mazkur hujjat Sogʻliqni saqlash vazirligining boshqa idoraviy hujjatlarini oʻzgartirish yoki bekor qilishga qaratilgan loyihalardan farqli ravishda, yangi maxsus kurslarni tashkil etish tartibini jamoatchilik muhokamasiga taqdim etgan."
       },
       "en": {
         "headline": "Draft regulation on organizing special courses on healthy lifestyle and hygiene for decretive groups",
@@ -238,7 +241,10 @@
           "ID: 12062",
           "Discussion period: 28.12.2026 – 07.01.2027"
         ],
-        "action_required": "Submit your comments and proposals on the draft via the regulation.adliya.uz portal."
+        "action_required": "Submit your comments and proposals on the draft via the regulation.adliya.uz portal.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": "Unlike other Ministry of Health draft documents aimed at repealing departmental acts, this draft introduces a new procedure for organizing special training courses."
       },
       "ru": {
         "headline": "Проект положения об организации спецкурсов по здоровому образу жизни и гигиене для декретированных групп",
@@ -255,7 +261,10 @@
           "ID: 12062",
           "Срок обсуждения: 28.12.2026 – 07.01.2027"
         ],
-        "action_required": "Высказать свои предложения и замечания по проекту через портал regulation.adliya.uz."
+        "action_required": "Высказать свои предложения и замечания по проекту через портал regulation.adliya.uz.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": "В отличие от проектов Минздрава по отмене ведомственных актов, данный документ предлагает внедрить новый порядок организации специальных учебных курсов."
       }
     },
     {
@@ -302,7 +311,10 @@
         "key_numbers": [
           "12605"
         ],
-        "action_required": "Loyihaning mazmuni boʻyicha oʻz fikr va takliflaringizni regulation.adliya.uz portali orqali bildirishingiz mumkin."
+        "action_required": "Loyihaning mazmuni boʻyicha oʻz fikr va takliflaringizni regulation.adliya.uz portali orqali bildirishingiz mumkin.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": "Ushbu loyiha boshqa idoralar (masalan, IIV yoki \"Oʻzarxiv\" agentligi) tomonidan oʻz idoraviy hujjatlarini amaldagi qonunchilikka muvofiqlashtirish va eskirgan qoidalarni bekor qilish maqsadida amalga oshiriladigan normativ tozalash jarayonlariga oʻxshaydi."
       },
       "en": {
         "headline": "Draft on declaring certain departmental regulatory acts of the Ministry of Health as void",
@@ -317,7 +329,10 @@
         "key_numbers": [
           "12605"
         ],
-        "action_required": "You can submit your comments and suggestions on the draft via the regulation.adliya.uz portal."
+        "action_required": "You can submit your comments and suggestions on the draft via the regulation.adliya.uz portal.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": "This draft is similar to normative cleanup processes carried out by other agencies (such as the Ministry of Internal Affairs or the \"Uzarchive\" agency) to update departmental acts and repeal outdated rules."
       },
       "ru": {
         "headline": "Проект о признании утратившими силу некоторых ведомственных нормативно-правовых актов Минздрава",
@@ -332,7 +347,10 @@
         "key_numbers": [
           "12605"
         ],
-        "action_required": "Вы можете оставить свои замечания и предложения по проекту через портал regulation.adliya.uz."
+        "action_required": "Вы можете оставить свои замечания и предложения по проекту через портал regulation.adliya.uz.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": "Данный проект аналогичен процессам нормативной ревизии, проводимым другими ведомствами (например, МВД или агентством «Узархив») в целях приведения ведомственных актов в соответствие с законодательством и отмены устаревших норм."
       }
     },
     {
@@ -385,7 +403,10 @@
           "4008-sonli roʻyxat raqami",
           "2027-yil 1-yanvar"
         ],
-        "action_required": "Tashkilotlar oʻz hisob siyosatini yangi 20-sonli MHMS talablariga muvofiqlashtirishi va zaxiralarni baholash hamda hisobga olish tartiblarini yangilashi shart."
+        "action_required": "Tashkilotlar oʻz hisob siyosatini yangi 20-sonli MHMS talablariga muvofiqlashtirishi va zaxiralarni baholash hamda hisobga olish tartiblarini yangilashi shart.",
+        "old_vs_new": "Avval: 4-sonli BHMS “Tovar-moddiy zaxiralar” boʻyicha hisob yuritilgan edi. → Endi: Xalqaro talablarga moslashtirilgan 20-sonli MHMS “Zaxiralar” standarti amalda qoʻllanilib, LIFO usuli taqiqlanadi va FIFO hamda AVCO formulalari qoʻllaniladi.",
+        "practical_example": "Korxona xomashyo va materiallarni sotib olayotganda xarid qilish va qayta ishlash xarajatlarini yangi standartga muvofiq tannarxga kiritadi hamda har oyda sof sotish qiymatini baholab boradi.",
+        "related_comparison": "Mazkur hujjat bazadagi 50-sonli MHMS va 60-sonli MHMS qatorida moliyaviy hisob tizimini xalqaro standartlarga oʻtkazish doirasida qabul qilingan boʻlib, aynan zaxiralar hisobini tartibga soladi."
       },
       "en": {
         "headline": "National Financial Reporting Standard (NFRS No. 20) 'Inventories' approved",
@@ -403,7 +424,10 @@
           "Registration No. 4008",
           "January 1, 2027"
         ],
-        "action_required": "Organizations must align their accounting policies with the new NFRS No. 20 requirements and update their inventory valuation and accounting procedures."
+        "action_required": "Organizations must align their accounting policies with the new NFRS No. 20 requirements and update their inventory valuation and accounting procedures.",
+        "old_vs_new": "Before: Accounting was governed by Accounting Standard No. 4 'Inventories'. -> Now: NFRS No. 20 applies, prohibiting LIFO and establishing FIFO and AVCO formulas.",
+        "practical_example": "When purchasing raw materials, an enterprise includes purchase and processing costs into the cost price in accordance with the new standard and evaluates net realizable value periodically.",
+        "related_comparison": "This document, alongside NFRS No. 50 and NFRS No. 60, is adopted as part of transitioning the financial reporting system to international standards, specifically regulating inventory accounting."
       },
       "ru": {
         "headline": "Утвержден НСФО № 20 «Запасы»",
@@ -421,7 +445,10 @@
           "Регистрационный номер 4008",
           "1 января 2027 года"
         ],
-        "action_required": "Организациям необходимо привести свою учетную политику в соответствие с требованиями нового НСФО № 20 и обновить процедуры оценки и учета запасов."
+        "action_required": "Организациям необходимо привести свою учетную политику в соответствие с требованиями нового НСФО № 20 и обновить процедуры оценки и учета запасов.",
+        "old_vs_new": "Было: Учет регулировался стандартом БСБУ № 4 «Товарно-материальные запасы». -> Стало: Применяется НСФО № 20, метод LIFO запрещен, используются формулы FIFO и AVCO.",
+        "practical_example": "При покупке сырья и материалов предприятие включает затраты на приобретение и переработку в себестоимость согласно новому стандарту и производит оценку чистой стоимости реализации.",
+        "related_comparison": "Данный документ наряду с НСФО № 50 и НСФО № 60 принят в рамках перехода системы финансовой отчетности на международные стандарты и регулирует именно учет запасов."
       }
     },
     {
@@ -463,7 +490,10 @@
         "who_affected": "Oliy Majlis Senati, xalq deputatlari mahalliy Kengashlari va mahalliy ijro etuvchi hokimiyat organlari.",
         "effective_date": "22.12.2026",
         "key_numbers": [],
-        "action_required": ""
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": "Mazkur hujjat Oliy Majlis palatalari va idoraviy kengashlarning ichki tashkiliy faoliyatiga oid hujjatlarni tasdiqlash yo'nalishidagi navbatdagi qarorlardan biridir."
       },
       "en": {
         "headline": "Decisions of the Senate Council of the Oliy Majlis were approved",
@@ -476,7 +506,10 @@
         "who_affected": "Senate of the Oliy Majlis, local councils of people's deputies, and local executive authorities.",
         "effective_date": "22.12.2026",
         "key_numbers": [],
-        "action_required": ""
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": "This document is part of regular resolutions approving internal organizational activities and departmental rules of parliamentary chambers."
       },
       "ru": {
         "headline": "Утверждены решения Кенгаша Сената Олий Мажлиса",
@@ -489,7 +522,10 @@
         "who_affected": "Сенат Олий Мажлиса, местные Кенгаши народных депутатов и местные органы исполнительной власти.",
         "effective_date": "22.12.2026",
         "key_numbers": [],
-        "action_required": ""
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": "Данный документ является частью регулярных решений по утверждению внутренней организационной деятельности палат парламента."
       }
     },
     {
@@ -538,7 +574,10 @@
         "key_numbers": [
           "5000 AQSh dollari"
         ],
-        "action_required": "Chegara bojxona postiga yetib borgunga qadar axborot tizimi orqali tovarlar haqidagi maʼlumotlarni va tijorat hujjatlarini kiritish lozim."
+        "action_required": "Chegara bojxona postiga yetib borgunga qadar axborot tizimi orqali tovarlar haqidagi maʼlumotlarni va tijorat hujjatlarini kiritish lozim.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Rules for exporting commercial goods up to 5 thousand USD approved",
@@ -554,7 +593,10 @@
         "key_numbers": [
           "5000 USD"
         ],
-        "action_required": "Submit information and commercial documents via the information system before arriving at the border customs post."
+        "action_required": "Submit information and commercial documents via the information system before arriving at the border customs post.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Утвержден порядок вывоза коммерческих товаров до 5 тысяч долларов США",
@@ -570,7 +612,10 @@
         "key_numbers": [
           "5000 долларов США"
         ],
-        "action_required": "Необходимо подать сведения и коммерческие документы через информационную систему до прибытия на пограничный таможенный пост."
+        "action_required": "Необходимо подать сведения и коммерческие документы через информационную систему до прибытия на пограничный таможенный пост.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -622,7 +667,10 @@
           "4009-sonli davlat roʻyxat raqami",
           "415-sonli buyruq"
         ],
-        "action_required": "Tashkilotlar oʻz buxgalteriya hisobi va moliyaviy hisobot jarayonlarini 60-sonli MHMS talablariga muvofiq moslashtirishi kerak."
+        "action_required": "Tashkilotlar oʻz buxgalteriya hisobi va moliyaviy hisobot jarayonlarini 60-sonli MHMS talablariga muvofiq moslashtirishi kerak.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "NAS 60: Foreign currency operations standard approved",
@@ -639,7 +687,10 @@
           "State registration number 4009",
           "Order No. 415"
         ],
-        "action_required": "Organizations must adapt their accounting and financial reporting processes in accordance with the requirements of NAS No. 60."
+        "action_required": "Organizations must adapt their accounting and financial reporting processes in accordance with the requirements of NAS No. 60.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "НСБУ № 60: Утвержден стандарт операций в иностранной валюте",
@@ -656,7 +707,10 @@
           "Регистрационный номер 4009",
           "Приказ № 415"
         ],
-        "action_required": "Организациям необходимо привести свою бухгалтерскую и финансовую отчетность в соответствие с требованиями НСБУ № 60."
+        "action_required": "Организациям необходимо привести свою бухгалтерскую и финансовую отчетность в соответствие с требованиями НСБУ № 60.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -694,7 +748,10 @@
         "who_affected": "Hujjat doirasidagi shaxslar va tashkilotlar",
         "effective_date": "26.12.2026",
         "key_numbers": [],
-        "action_required": ""
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Samarqand viloyatida jamoat xavfsizligini taʼminlash, huquqbuzarliklarning oldini olish va jinoyatchilikka qarshi kurashish tizimini sifat jihatdan yangi bosqichga koʻtarish toʻgʻrisida",
@@ -706,7 +763,10 @@
         "who_affected": "Entities and citizens covered by the act",
         "effective_date": "26.12.2026",
         "key_numbers": [],
-        "action_required": ""
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Samarqand viloyatida jamoat xavfsizligini taʼminlash, huquqbuzarliklarning oldini olish va jinoyatchilikka qarshi kurashish tizimini sifat jihatdan yangi bosqichga koʻtarish toʻgʻrisida",
@@ -718,7 +778,10 @@
         "who_affected": "Лица и организации, на которых распространяется акт",
         "effective_date": "26.12.2026",
         "key_numbers": [],
-        "action_required": ""
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -771,7 +834,10 @@
           "24.12.2026",
           "26.12.2026"
         ],
-        "action_required": "Masʼul xodimlar idoraviy hujjatlardagi oʻzgarishlarni amaliy faoliyatda qoʻllashlari kerak."
+        "action_required": "Masʼul xodimlar idoraviy hujjatlardagi oʻzgarishlarni amaliy faoliyatda qoʻllashlari kerak.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Amendments introduced to departmental acts of the Ministry of Internal Affairs",
@@ -789,7 +855,10 @@
           "24.12.2026",
           "26.12.2026"
         ],
-        "action_required": "Responsible personnel must apply these updated rules in their operational activities."
+        "action_required": "Responsible personnel must apply these updated rules in their operational activities.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "В ведомственные акты Министерства внутренних дел внесены изменения",
@@ -807,7 +876,10 @@
           "24.12.2026",
           "26.12.2026"
         ],
-        "action_required": "Ответственным сотрудникам необходимо учитывать данные изменения в практической деятельности."
+        "action_required": "Ответственным сотрудникам необходимо учитывать данные изменения в практической деятельности.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -859,7 +931,10 @@
           "505-son",
           "819-son"
         ],
-        "action_required": "Tashkilot rahbarlari va mas'ul shaxslar mehnatni muhofaza qilish bo'yicha ichki hujjatlar, yo'riqnomalar va xizmat faoliyatini yangi talablarga muvofiqlashtirishi lozim."
+        "action_required": "Tashkilot rahbarlari va mas'ul shaxslar mehnatni muhofaza qilish bo'yicha ichki hujjatlar, yo'riqnomalar va xizmat faoliyatini yangi talablarga muvofiqlashtirishi lozim.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Amendments introduced to labor protection rules",
@@ -877,7 +952,10 @@
           "505",
           "819"
         ],
-        "action_required": "Organization managers and responsible persons must update internal labor protection documents and instructions to meet the new requirements."
+        "action_required": "Organization managers and responsible persons must update internal labor protection documents and instructions to meet the new requirements.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Внесены изменения в правила охраны труда",
@@ -895,7 +973,10 @@
           "505",
           "819"
         ],
-        "action_required": "Руководителям и ответственным лицам организаций необходимо привести внутренние документы и инструкции по охране труда в соответствие с новыми требованиями."
+        "action_required": "Руководителям и ответственным лицам организаций необходимо привести внутренние документы и инструкции по охране труда в соответствие с новыми требованиями.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -944,7 +1025,10 @@
           "2822-V",
           "2026-yil 20-oktabr"
         ],
-        "action_required": ""
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Draft law \"On Waste\" submitted for second reading",
@@ -961,7 +1045,10 @@
           "2822-V",
           "October 20, 2026"
         ],
-        "action_required": ""
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Законопроект «Об отходах» направлен на второе чтение",
@@ -978,7 +1065,10 @@
           "2822-V",
           "20 октября 2026 года"
         ],
-        "action_required": ""
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -1026,7 +1116,10 @@
           "QL-305",
           "2821-V"
         ],
-        "action_required": ""
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Draft law on crime prevention introduced for discussion",
@@ -1042,7 +1135,10 @@
           "QL-305",
           "2821-V"
         ],
-        "action_required": ""
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Законопроект о профилактике правонарушений внесен на обсуждение",
@@ -1058,7 +1154,10 @@
           "QL-305",
           "2821-V"
         ],
-        "action_required": ""
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -1105,7 +1204,10 @@
           "QL-305",
           "2820-V"
         ],
-        "action_required": ""
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Draft law \"On Crime Prevention\" accepted for review",
@@ -1121,7 +1223,10 @@
           "QL-305",
           "2820-V"
         ],
-        "action_required": ""
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Законопроект «О профилактике правонарушений» принят к рассмотрению",
@@ -1137,7 +1242,10 @@
           "QL-305",
           "2820-V"
         ],
-        "action_required": ""
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -1184,7 +1292,10 @@
           "2819-V",
           "QL-294"
         ],
-        "action_required": "Qonun loyihasini Qonunchilik palatasining majlisida koʻrib chiqish va muhokama qilish choralari koʻriladi."
+        "action_required": "Qonun loyihasini Qonunchilik palatasining majlisida koʻrib chiqish va muhokama qilish choralari koʻriladi.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Bill on improving the activities of judicial community bodies submitted for discussion",
@@ -1200,7 +1311,10 @@
           "2819-V",
           "QL-294"
         ],
-        "action_required": "Measures will be taken to review and discuss the bill at the meeting of the Legislative Chamber."
+        "action_required": "Measures will be taken to review and discuss the bill at the meeting of the Legislative Chamber.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Законопроект о деятельности органов судейского сообщества вынесен на обсуждение",
@@ -1216,7 +1330,10 @@
           "2819-V",
           "QL-294"
         ],
-        "action_required": "Принять меры по рассмотрению и обсуждению законопроекта на заседании Законодательной палаты."
+        "action_required": "Принять меры по рассмотрению и обсуждению законопроекта на заседании Законодательной палаты.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -1265,7 +1382,10 @@
           "QL-294",
           "2818-V"
         ],
-        "action_required": "Qonun loyihasi deputatlar va qo'mita tomonidan ko'rib chiqiladi, fuqarolar va biznes uchun hozircha maxsus harakat talab etilmaydi."
+        "action_required": "Qonun loyihasi deputatlar va qo'mita tomonidan ko'rib chiqiladi, fuqarolar va biznes uchun hozircha maxsus harakat talab etilmaydi.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "New bill on judicial community activities accepted for review by the Legislative Chamber",
@@ -1282,7 +1402,10 @@
           "QL-294",
           "2818-V"
         ],
-        "action_required": "The bill will be reviewed by deputies and committees; no immediate action is required from citizens or businesses."
+        "action_required": "The bill will be reviewed by deputies and committees; no immediate action is required from citizens or businesses.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Новый законопроект о деятельности органов судейского сообщества принят к рассмотрению Законодательной палатой",
@@ -1299,7 +1422,10 @@
           "QL-294",
           "2818-V"
         ],
-        "action_required": "Законопроект будет рассмотрен депутатами и комитетом, от граждан и бизнеса не требуется каких-либо активных действий."
+        "action_required": "Законопроект будет рассмотрен депутатами и комитетом, от граждан и бизнеса не требуется каких-либо активных действий.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -1352,7 +1478,10 @@
           "4001",
           "2028-yil 1-yanvar"
         ],
-        "action_required": "Tashkilotlar oʻzlarining hisob siyosatini yangi standart talablariga muvofiqlashtirishi va 2028-yil 1-yanvarga qadar bajarilishi tugallanmagan shartnomalar boʻyicha qoldiqlarni qayta hisoblashga tayyorgarlik koʻrishi kerak."
+        "action_required": "Tashkilotlar oʻzlarining hisob siyosatini yangi standart talablariga muvofiqlashtirishi va 2028-yil 1-yanvarga qadar bajarilishi tugallanmagan shartnomalar boʻyicha qoldiqlarni qayta hisoblashga tayyorgarlik koʻrishi kerak.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "National Financial Reporting Standard No. 50 on Revenue and Expenses from Contracts with Customers Approved",
@@ -1370,7 +1499,10 @@
           "4001",
           "January 1, 2028"
         ],
-        "action_required": "Organizations must align their accounting policies with the new standard requirements and prepare to recalculate balances for uncompleted contracts by January 1, 2028."
+        "action_required": "Organizations must align their accounting policies with the new standard requirements and prepare to recalculate balances for uncompleted contracts by January 1, 2028.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Утвержден НСБУ № 50 «Учет выручки и расходов по договорам с покупателями»",
@@ -1388,7 +1520,10 @@
           "4001",
           "1 января 2028 года"
         ],
-        "action_required": "Организациям необходимо привести свою учетную политику в соответствие с требованиями нового стандарта и подготовиться к пересчету остатков по незавершенным договорам к 1 января 2028 года."
+        "action_required": "Организациям необходимо привести свою учетную политику в соответствие с требованиями нового стандарта и подготовиться к пересчету остатков по незавершенным договорам к 1 января 2028 года.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -1438,7 +1573,10 @@
           "10 ish kuni",
           "15 kalendar kun"
         ],
-        "action_required": "Dastlabki qaror olish istagida bo‘lgan tadbirkorlar bojxona organiga yozma yoki veb-sayt orqali ariza va kerakli hujjatlarni taqdim etishi lozim."
+        "action_required": "Dastlabki qaror olish istagida bo‘lgan tadbirkorlar bojxona organiga yozma yoki veb-sayt orqali ariza va kerakli hujjatlarni taqdim etishi lozim.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Procedure for issuing preliminary decisions on customs value determination of goods approved",
@@ -1456,7 +1594,10 @@
           "10 business days",
           "15 calendar days"
         ],
-        "action_required": "Entrepreneurs wishing to obtain a preliminary decision must submit an application and required documents to the customs authority in writing or via the website."
+        "action_required": "Entrepreneurs wishing to obtain a preliminary decision must submit an application and required documents to the customs authority in writing or via the website.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Утвержден порядок принятия предварительного решения об определении таможенной стоимости товаров",
@@ -1474,7 +1615,10 @@
           "10 рабочих дней",
           "15 календарных дней"
         ],
-        "action_required": "Предпринимателям, желающим получить предварительное решение, необходимо подать заявление и необходимые документы в таможенный орган письменно или через веб-сайт."
+        "action_required": "Предпринимателям, желающим получить предварительное решение, необходимо подать заявление и необходимые документы в таможенный орган письменно или через веб-сайт.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -1522,7 +1666,10 @@
         "key_numbers": [
           "3207-2"
         ],
-        "action_required": "Soliq nazorati tadbirlarini tashkil etishda amaldagi umumiy qonunchilik talablariga rioya qilish zarur."
+        "action_required": "Soliq nazorati tadbirlarini tashkil etishda amaldagi umumiy qonunchilik talablariga rioya qilish zarur.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Regulations on video recording of tax control procedures have been repealed",
@@ -1538,7 +1685,10 @@
         "key_numbers": [
           "3207-2"
         ],
-        "action_required": "Comply with current general legislative requirements when organizing tax control measures."
+        "action_required": "Comply with current general legislative requirements when organizing tax control measures.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Положение о видеозаписи налогового контроля признано утратившим силу",
@@ -1554,7 +1704,10 @@
         "key_numbers": [
           "3207-2"
         ],
-        "action_required": "При организации мероприятий налогового контроля необходимо руководствоваться общими требованиями действующего законодательства."
+        "action_required": "При организации мероприятий налогового контроля необходимо руководствоваться общими требованиями действующего законодательства.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -1605,7 +1758,10 @@
         "key_numbers": [
           "3294-5"
         ],
-        "action_required": "Banklar pensionerlarga karta topshirishda Face-ID yoki muqobil usullarni qoʻllash tartibini taʼminlashi kerak."
+        "action_required": "Banklar pensionerlarga karta topshirishda Face-ID yoki muqobil usullarni qoʻllash tartibini taʼminlashi kerak.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Face-ID requirements for pensioners and Islamic banking provisions added to card rules",
@@ -1621,7 +1777,10 @@
         "key_numbers": [
           "3294-5"
         ],
-        "action_required": "Banks must ensure Face-ID or alternative authentication is applied when issuing cards to pensioners."
+        "action_required": "Banks must ensure Face-ID or alternative authentication is applied when issuing cards to pensioners.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Введены требования Face-ID для пенсионеров и нормы исламского банкинга при выдаче карт",
@@ -1637,7 +1796,10 @@
         "key_numbers": [
           "3294-5"
         ],
-        "action_required": "Банкам необходимо обеспечить применение Face-ID или альтернативных способов аутентификации при выдаче карт пенсионерам."
+        "action_required": "Банкам необходимо обеспечить применение Face-ID или альтернативных способов аутентификации при выдаче карт пенсионерам.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -1684,7 +1846,10 @@
         "who_affected": "Davlat organlari, tashkilotlar, idoraviy arxivlar va yuridik shaxslar.",
         "effective_date": "2025-yil 25-dekabrdan (rasmiy eʼlon qilingan kundan eʼtiboran).",
         "key_numbers": [],
-        "action_required": "Tashkilotlar oʻz elektron arxivlarini yangilangan talablarga muvofiqlashtirishi va hujjatlarni Yagona milliy arxiv axborot tizimi orqali yuritishi kerak."
+        "action_required": "Tashkilotlar oʻz elektron arxivlarini yangilangan talablarga muvofiqlashtirishi va hujjatlarni Yagona milliy arxiv axborot tizimi orqali yuritishi kerak.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Procedures for electronic archives and document expertise updated",
@@ -1698,7 +1863,10 @@
         "who_affected": "State bodies, organizations, departmental archives, and legal entities.",
         "effective_date": "From December 25, 2025 (effective from the date of official publication).",
         "key_numbers": [],
-        "action_required": "Organizations must align their electronic archives with updated requirements and manage documents through the Unified National Archive Information System."
+        "action_required": "Organizations must align their electronic archives with updated requirements and manage documents through the Unified National Archive Information System.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Обновлены порядки электронных архивов и экспертизы документов",
@@ -1712,7 +1880,10 @@
         "who_affected": "Государственные органы, организации, ведомственные архивы и юридические лица.",
         "effective_date": "С 25 декабря 2025 года (со дня официального опубликования).",
         "key_numbers": [],
-        "action_required": "Организациям необходимо привести свои электронные архивы в соответствие с новыми требованиями и вести документы через Единую национальную архивную информационную систему."
+        "action_required": "Организациям необходимо привести свои электронные архивы в соответствие с новыми требованиями и вести документы через Единую национальную архивную информационную систему.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -1767,7 +1938,10 @@
           "500 ming soʻm",
           "1.5 million soʻm"
         ],
-        "action_required": "Qishloq xoʻjaligi subyektlari subsidiyalar olish uchun Agroportal orqali belgilangan muddatlarda murojaat qilishlari kerak."
+        "action_required": "Qishloq xoʻjaligi subyektlari subsidiyalar olish uchun Agroportal orqali belgilangan muddatlarda murojaat qilishlari kerak.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Additional support measures for agricultural producers approved",
@@ -1787,7 +1961,10 @@
           "500 thousand soums",
           "1.5 million soums"
         ],
-        "action_required": "Agricultural entities must apply via Agroportal within established deadlines to receive subsidies."
+        "action_required": "Agricultural entities must apply via Agroportal within established deadlines to receive subsidies.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Утверждены дополнительные меры поддержки производителей сельхозпродукции",
@@ -1807,7 +1984,10 @@
           "500 тысяч сумов",
           "1.5 миллиона сумов"
         ],
-        "action_required": "Субъектам сельского хозяйства необходимо подать заявки через Агропортал в установленные сроки для получения субсидий."
+        "action_required": "Субъектам сельского хозяйства необходимо подать заявки через Агропортал в установленные сроки для получения субсидий.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -1852,7 +2032,10 @@
         "who_affected": "Taʼlim tashkilotlari, oʻqituvchilar, talabalar, oʻquvchilar va taʼlim tizimidagi barcha idoralar.",
         "effective_date": "2025-yil 25-dekabrdan rasmiy eʼlon qilingan kundan eʼtiboran kuchga kiradi.",
         "key_numbers": [],
-        "action_required": "Taʼlim tashkilotlari va masʼul xodimlar oʻz faoliyatida yangi idoraviy nomlar va atamalarni qoʻllashlari kerak."
+        "action_required": "Taʼlim tashkilotlari va masʼul xodimlar oʻz faoliyatida yangi idoraviy nomlar va atamalarni qoʻllashlari kerak.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Amendments made to departmental acts of the Ministry of Education and Science",
@@ -1866,7 +2049,10 @@
         "who_affected": "Educational institutions, teachers, students, pupils, and all entities within the education system.",
         "effective_date": "Enters into force from the date of official publication on December 25, 2026.",
         "key_numbers": [],
-        "action_required": "Educational organizations and responsible personnel must use the new departmental names and terms in their operations."
+        "action_required": "Educational organizations and responsible personnel must use the new departmental names and terms in their operations.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Внесены изменения в ведомственные акты Министерства образования и науки",
@@ -1880,7 +2066,10 @@
         "who_affected": "Образовательные организации, педагоги, студенты, учащиеся и все ведомства системы образования.",
         "effective_date": "Вступает в силу со дня официального опубликования 25 декабря 2026 года.",
         "key_numbers": [],
-        "action_required": "Образовательным организациям и ответственным сотрудникам необходимо использовать новые ведомственные наименования и термины в своей деятельности."
+        "action_required": "Образовательным организациям и ответственным сотрудникам необходимо использовать новые ведомственные наименования и термины в своей деятельности.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -1932,7 +2121,10 @@
           "5 baravarigacha bazaviy hisoblash miqdori (jarima)",
           "3 yildan 7 yilgacha ozodlikdan mahrum qilish"
         ],
-        "action_required": "Masʼul idoralar qonun hujjatlarini ushbu Qonunga muvofiqlashtirishi kerak."
+        "action_required": "Masʼul idoralar qonun hujjatlarini ushbu Qonunga muvofiqlashtirishi kerak.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Law on strengthening anti-corruption measures adopted",
@@ -1949,7 +2141,10 @@
           "Up to 5 times the basic calculation amount (fine)",
           "3 to 7 years of imprisonment"
         ],
-        "action_required": "Responsible authorities must bring legislation in line with this Law."
+        "action_required": "Responsible authorities must bring legislation in line with this Law.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Принят закон об усилении мер по борьбе с коррупцией",
@@ -1966,7 +2161,10 @@
           "До 5 размеров базовой расчетной величины (штраф)",
           "От 3 до 7 лет лишения свободы"
         ],
-        "action_required": "Ответственным ведомствам необходимо привести законодательство в соответствие с настоящим Законом."
+        "action_required": "Ответственным ведомствам необходимо привести законодательство в соответствие с настоящим Законом.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -2016,7 +2214,10 @@
           "1 yil",
           "3 yil"
         ],
-        "action_required": "Davlat organlari kadrlar bo'linmalari o'z faoliyatini yangi talablar, jumladan inson resurslarini boshqarish va majburiy malaka oshirish tartiblariga muvofiqlashtirishi kerak."
+        "action_required": "Davlat organlari kadrlar bo'linmalari o'z faoliyatini yangi talablar, jumladan inson resurslarini boshqarish va majburiy malaka oshirish tartiblariga muvofiqlashtirishi kerak.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Amendments introduced to laws on civil service and public administration",
@@ -2033,7 +2234,10 @@
           "1 year",
           "3 years"
         ],
-        "action_required": "State agency HR departments must align their operations with the new requirements, including human resources management and mandatory training rules."
+        "action_required": "State agency HR departments must align their operations with the new requirements, including human resources management and mandatory training rules.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Внесены изменения в законы о государственной гражданской службе и госуправлении",
@@ -2050,7 +2254,10 @@
           "1 год",
           "3 года"
         ],
-        "action_required": "Кадровым подразделениям государственных органов необходимо привести свою деятельность в соответствие с новыми требованиями."
+        "action_required": "Кадровым подразделениям государственных органов необходимо привести свою деятельность в соответствие с новыми требованиями.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -2098,7 +2305,10 @@
         "who_affected": "Tadbirkorlar, davlat organlari va texnik tartibga solish yoʻnalishidagi tashkilotlar",
         "effective_date": "24.12.2026",
         "key_numbers": [],
-        "action_required": "Tadbirkorlar va masʼul idoralar oʻzgarishlarni inobatga olgan holda faoliyatini muvofiqlashtirishi lozim."
+        "action_required": "Tadbirkorlar va masʼul idoralar oʻzgarishlarni inobatga olgan holda faoliyatini muvofiqlashtirishi lozim.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Amendments introduced to certain presidential decrees",
@@ -2112,7 +2322,10 @@
         "who_affected": "Entrepreneurs, state bodies, and organizations in technical regulation",
         "effective_date": "24.12.2026",
         "key_numbers": [],
-        "action_required": "Entrepreneurs and relevant agencies must align their activities with the new amendments."
+        "action_required": "Entrepreneurs and relevant agencies must align their activities with the new amendments.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Внесены изменения в некоторые акты Президента",
@@ -2126,7 +2339,10 @@
         "who_affected": "Предприниматели, государственные органы и организации сферы технического регулирования",
         "effective_date": "24.12.2026",
         "key_numbers": [],
-        "action_required": "Предпринимателям и ответственным ведомствам необходимо учесть данные изменения в своей работе."
+        "action_required": "Предпринимателям и ответственным ведомствам необходимо учесть данные изменения в своей работе.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -2175,7 +2391,10 @@
           "5 ta штаt birligi",
           "3 nafar qoʻshimcha vazir oʻrinbosari"
         ],
-        "action_required": "Tegishli vazirlik va idoralar rahbarlari bir hafta muddatda vazirlik markaziy apparati tuzilmasi hamda vazifalar taqsimotini qayta tasdiqlashi lozim."
+        "action_required": "Tegishli vazirlik va idoralar rahbarlari bir hafta muddatda vazirlik markaziy apparati tuzilmasi hamda vazifalar taqsimotini qayta tasdiqlashi lozim.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "On additional measures to improve the executive structure of the Cabinet of Ministers",
@@ -2192,7 +2411,10 @@
           "5 staff units",
           "3 deputy ministers"
         ],
-        "action_required": "Heads of relevant ministries and agencies must re-approve the structure of the central apparatus and the distribution of duties within one week."
+        "action_required": "Heads of relevant ministries and agencies must re-approve the structure of the central apparatus and the distribution of duties within one week.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "О дополнительных мерах по совершенствованию исполнительной структуры Кабинета Министров",
@@ -2209,7 +2431,10 @@
           "5 штатных единиц",
           "3 заместителя министра"
         ],
-        "action_required": "Руководителям соответствующих министерств и ведомств в недельный срок переутвердить структуру центрального аппарата и распределение обязанностей."
+        "action_required": "Руководителям соответствующих министерств и ведомств в недельный срок переутвердить структуру центрального аппарата и распределение обязанностей.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -2260,7 +2485,10 @@
           "2823-V",
           "2026-yil 1-dekabr"
         ],
-        "action_required": ""
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Next meeting of the Legislative Chamber of the Oliy Majlis scheduled",
@@ -2277,7 +2505,10 @@
           "2823-V",
           "December 1, 2026"
         ],
-        "action_required": ""
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Назначено очередное заседание Законодательной палаты Олий Мажлиса",
@@ -2294,7 +2525,10 @@
           "2823-V",
           "1 декабря 2026 года"
         ],
-        "action_required": ""
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -2344,7 +2578,10 @@
           "697-son",
           "2027 yil 1 yanvar"
         ],
-        "action_required": "Taʼlim muassasalari rahbarlari xodimlarning bazaviy tarif stavkalari va yangi nizomlar talablariga muvofiq ish tashkil etilishini taʼminlashi shart."
+        "action_required": "Taʼlim muassasalari rahbarlari xodimlarning bazaviy tarif stavkalari va yangi nizomlar talablariga muvofiq ish tashkil etilishini taʼminlashi shart.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Improved remuneration system for academic lyceum and technical school employees introduced",
@@ -2361,7 +2598,10 @@
           "No. 697",
           "January 1, 2027"
         ],
-        "action_required": "Educational institution heads must ensure work is organized in accordance with the new basic tariff rates and regulations."
+        "action_required": "Educational institution heads must ensure work is organized in accordance with the new basic tariff rates and regulations.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Введена усовершенствованная система оплаты труда работников академических лицеев и техникумов",
@@ -2378,7 +2618,10 @@
           "№ 697",
           "1 января 2027 года"
         ],
-        "action_required": "Руководителям образовательных учреждений необходимо обеспечить организацию работы в соответствии с новыми базовыми тарифными ставками и положениями."
+        "action_required": "Руководителям образовательных учреждений необходимо обеспечить организацию работы в соответствии с новыми базовыми тарифными ставками и положениями.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -2429,7 +2672,10 @@
           "2026-yil 23-dekabr",
           "696-son"
         ],
-        "action_required": "Mavsumiy qoʻriqlash yoki xavfli yuklarni kuzatish xizmatidan foydalanish uchun hududiy qoʻriqlash boʻlinmalariga ariza bilan murojaat qilish zarur."
+        "action_required": "Mavsumiy qoʻriqlash yoki xavfli yuklarni kuzatish xizmatidan foydalanish uchun hududiy qoʻriqlash boʻlinmalariga ariza bilan murojaat qilish zarur.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Rules for seasonal physical security and escorting hazardous goods approved",
@@ -2446,7 +2692,10 @@
           "December 23, 2026",
           "No. 696"
         ],
-        "action_required": "To use seasonal security or hazardous cargo escort services, apply to regional security units."
+        "action_required": "To use seasonal security or hazardous cargo escort services, apply to regional security units.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Утвержден порядок сезонной охраны объектов и сопровождения опасных грузов",
@@ -2463,7 +2712,10 @@
           "23 декабря 2026 года",
           "№ 696"
         ],
-        "action_required": "Для получения услуг сезонной охраны или сопровождения опасных грузов необходимо обратиться в территориальные подразделения охраны."
+        "action_required": "Для получения услуг сезонной охраны или сопровождения опасных грузов необходимо обратиться в территориальные подразделения охраны.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -2517,7 +2769,10 @@
           "2027-yil 1-fevral",
           "2028-yil 1-yanvar"
         ],
-        "action_required": "Tegishli davlat organlari va tadbirkorlar yangilangan nizomlar, elektron xizmatlar hamda masofaviy notariat tartib-qoidalariga amal qilishlari kerak."
+        "action_required": "Tegishli davlat organlari va tadbirkorlar yangilangan nizomlar, elektron xizmatlar hamda masofaviy notariat tartib-qoidalariga amal qilishlari kerak.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Amendments introduced to government resolutions regarding pharmaceuticals, notaries, and real estate cadastre",
@@ -2536,7 +2791,10 @@
           "February 1, 2027",
           "January 1, 2028"
         ],
-        "action_required": "Relevant state bodies and businesses must comply with the updated statutes, electronic services, and remote notarization procedures."
+        "action_required": "Relevant state bodies and businesses must comply with the updated statutes, electronic services, and remote notarization procedures.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Внесены изменения в решения правительства в сфере фармацевтики, нотариата и кадастра недвижимости",
@@ -2555,7 +2813,10 @@
           "1 февраля 2027 г.",
           "1 января 2028 г."
         ],
-        "action_required": "Соответствующим государственным органам и предпринимателям необходимо руководствоваться обновленными положениями, электронными услугами и правилами дистанционного нотариата."
+        "action_required": "Соответствующим государственным органам и предпринимателям необходимо руководствоваться обновленными положениями, электронными услугами и правилами дистанционного нотариата.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -2607,7 +2868,10 @@
           "3 kun",
           "30 daqiqa"
         ],
-        "action_required": "Viloyat, tuman va shahar Kengashlariga ushbu namunaviy tartibdan kelib chiqib oʻz sessiyalarida mahalliy tartiblarni tasdiqlash tavsiya etildi."
+        "action_required": "Viloyat, tuman va shahar Kengashlariga ushbu namunaviy tartibdan kelib chiqib oʻz sessiyalarida mahalliy tartiblarni tasdiqlash tavsiya etildi.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Model procedure approved for hearing executive heads' answers to deputies' questions in People's Deputies Councils",
@@ -2626,7 +2890,10 @@
           "3 days",
           "30 minutes"
         ],
-        "action_required": "Regional, district, and city Councils are recommended to approve their own local procedures at their sessions based on this model."
+        "action_required": "Regional, district, and city Councils are recommended to approve their own local procedures at their sessions based on this model.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Утвержден типовой порядок заслушивания ответов руководителей исполнительной власти на вопросы депутатов в Советах",
@@ -2645,7 +2912,10 @@
           "3 дня",
           "30 минут"
         ],
-        "action_required": "Областным, районным и городским Советам рекомендуется утвердить местный порядок на своих сессиях на основе данного типового порядка."
+        "action_required": "Областным, районным и городским Советам рекомендуется утвердить местный порядок на своих сессиях на основе данного типового порядка.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -2695,7 +2965,10 @@
           "KQ-437-V",
           "5 yil"
         ],
-        "action_required": "Mahalliy Kengashlar tasdiqlangan namunaviy reglament asosida oʻz reglamentlarini qayta koʻrib chiqib tasdiqlashi kerak."
+        "action_required": "Mahalliy Kengashlar tasdiqlangan namunaviy reglament asosida oʻz reglamentlarini qayta koʻrib chiqib tasdiqlashi kerak.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "New standard regulations for regional, district, and city Councils of People's Deputies approved",
@@ -2712,7 +2985,10 @@
           "KQ-437-V",
           "5 years"
         ],
-        "action_required": "Local Councils must review and approve their internal regulations based on the new standard regulation."
+        "action_required": "Local Councils must review and approve their internal regulations based on the new standard regulation.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Утвержден новый типовой регламент областных, районных и городских Кенгашей народных депутатов",
@@ -2729,7 +3005,10 @@
           "KQ-437-V",
           "5 лет"
         ],
-        "action_required": "Местным Кенгашам необходимо пересмотреть и утвердить свои регламенты на основе утвержденного типового регламента."
+        "action_required": "Местным Кенгашам необходимо пересмотреть и утвердить свои регламенты на основе утвержденного типового регламента.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -2782,7 +3061,10 @@
           "17.11.2026",
           "24.11.2026"
         ],
-        "action_required": "Qonun loyihasi hali qabul qilinmagani sababli, uning ikkinchi oʻqishdagi muhokamalari va yakuniy qabul qilinishini kuzatib borish tavsiya etiladi."
+        "action_required": "Qonun loyihasi hali qabul qilinmagani sababli, uning ikkinchi oʻqishdagi muhokamalari va yakuniy qabul qilinishini kuzatib borish tavsiya etiladi.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Administrative liability for failure to report offenses is being introduced",
@@ -2801,7 +3083,10 @@
           "17.11.2026",
           "24.11.2026"
         ],
-        "action_required": "Monitor the further discussions and final adoption of the draft law."
+        "action_required": "Monitor the further discussions and final adoption of the draft law.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Вводится административная ответственность за несообщение о правонарушениях",
@@ -2820,7 +3105,10 @@
           "17.11.2026",
           "24.11.2026"
         ],
-        "action_required": "Следить за дальнейшим обсуждением и принятием законопроекта во втором чтении."
+        "action_required": "Следить за дальнейшим обсуждением и принятием законопроекта во втором чтении.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -2867,7 +3155,10 @@
         "who_affected": "Aviatsiya sohasi xodimlari, davlat organlari va xalqaro huquq subyektlari",
         "effective_date": "2026-yil 24-noyabrdan",
         "key_numbers": [],
-        "action_required": "Fuqarolar yoki biznes uchun qoʻshimcha harakat talab etilmaydi."
+        "action_required": "Fuqarolar yoki biznes uchun qoʻshimcha harakat talab etilmaydi.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Law on accession to the Beijing Protocol adopted",
@@ -2880,7 +3171,10 @@
         "who_affected": "Aviation sector, state authorities, and international law entities",
         "effective_date": "November 24, 2026",
         "key_numbers": [],
-        "action_required": "No action required from citizens or businesses."
+        "action_required": "No action required from citizens or businesses.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Принят закон о присоединении к Пекинскому протоколу",
@@ -2893,7 +3187,10 @@
         "who_affected": "Работники авиационной сферы, государственные органы и субъекты международного права",
         "effective_date": "С 24 ноября 2026 года",
         "key_numbers": [],
-        "action_required": "Никаких дополнительных действий от граждан или бизнеса не требуется."
+        "action_required": "Никаких дополнительных действий от граждан или бизнеса не требуется.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -2940,7 +3237,10 @@
         "who_affected": "Davlat organlari va fuqaro aviatsiyasi sohasi mutasaddilari",
         "effective_date": "2024-yil 24-noyabrdan kuchga kirdi",
         "key_numbers": [],
-        "action_required": ""
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Draft law on accession to the Beijing Protocol adopted in the first reading",
@@ -2952,7 +3252,10 @@
         "who_affected": "Government agencies and civil aviation sector officials",
         "effective_date": "Entered into force on November 24, 2024",
         "key_numbers": [],
-        "action_required": ""
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Законопроект о присоединении к Пекинскому протоколу принят в первом чтении",
@@ -2964,7 +3267,10 @@
         "who_affected": "Государственные органы и специалисты сферы гражданской авиации",
         "effective_date": "Вступил в силу 24 ноября 2024 года",
         "key_numbers": [],
-        "action_required": ""
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -3009,7 +3315,10 @@
         "who_affected": "Davlat organlari, aviatsiya sohasidagi tashkilotlar va xalqaro transport xavfsizligi masalalari bilan shugʻullanuvchi tuzilmalar.",
         "effective_date": "2024-yil 24-noyabrdan kuchga kirdi.",
         "key_numbers": [],
-        "action_required": ""
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Bill on accession to the Beijing Convention adopted in the first reading",
@@ -3022,7 +3331,10 @@
         "who_affected": "Government agencies, aviation sector organizations, and international transport security entities.",
         "effective_date": "Entered into force on November 24, 2026.",
         "key_numbers": [],
-        "action_required": ""
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Законопроект о присоединении к Пекинской конвенции принят в первом чтении",
@@ -3035,7 +3347,10 @@
         "who_affected": "Государственные органы, организации авиационной сферы и структуры, занимающиеся вопросами международной транспортной безопасности.",
         "effective_date": "Вступило в силу 24 ноября 2026 года.",
         "key_numbers": [],
-        "action_required": ""
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -3084,7 +3399,10 @@
         "key_numbers": [
           "297"
         ],
-        "action_required": ""
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Draft law on amendments to the Criminal Code regarding crimes against peace and humanity adopted in first reading",
@@ -3099,7 +3417,10 @@
         "key_numbers": [
           "297"
         ],
-        "action_required": ""
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Принят в первом чтении законопроект об изменениях в Уголовный кодекс по преступлениям против мира и безопасности",
@@ -3114,7 +3435,10 @@
         "key_numbers": [
           "297"
         ],
-        "action_required": ""
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -3166,7 +3490,10 @@
           "2790-V",
           "2026-yil 24-noyabr"
         ],
-        "action_required": ""
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "The next meeting of the Legislative Chamber of the Oliy Majlis was scheduled",
@@ -3183,7 +3510,10 @@
           "2790-V",
           "November 24, 2026"
         ],
-        "action_required": ""
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Назначено очередное заседание Законодательной палаты Олий Мажлиса",
@@ -3200,7 +3530,10 @@
           "2790-V",
           "24 ноября 2026 года"
         ],
-        "action_required": ""
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -3254,7 +3587,10 @@
           "BHMning 15 baravari",
           "120 kalendar kun"
         ],
-        "action_required": "Yo‘lovchi va yuk tashish bilan shug‘ullanuvchi shaxslar soliq organlarining maxsus mobil ilovasi orqali fiskal belgili xarid cheklarini ro‘yxatdan o‘tkazishi zarur."
+        "action_required": "Yo‘lovchi va yuk tashish bilan shug‘ullanuvchi shaxslar soliq organlarining maxsus mobil ilovasi orqali fiskal belgili xarid cheklarini ro‘yxatdan o‘tkazishi zarur.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "VAT refund procedure introduced to reduce fuel expenses",
@@ -3273,7 +3609,10 @@
           "15 times BHM",
           "120 calendar days"
         ],
-        "action_required": "Passenger and cargo transporters must register fiscal purchase receipts through the tax authorities' special mobile application."
+        "action_required": "Passenger and cargo transporters must register fiscal purchase receipts through the tax authorities' special mobile application.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Введен порядок возврата НДС для снижения расходов на топливо",
@@ -3292,7 +3631,10 @@
           "15кратный размер БРВ",
           "120 календарных дней"
         ],
-        "action_required": "Лицам, занимающимся перевозкой пассажиров и грузов, необходимо регистрировать фискальные чеки покупок через специальное мобильное приложение налоговых органов."
+        "action_required": "Лицам, занимающимся перевозкой пассажиров и грузов, необходимо регистрировать фискальные чеки покупок через специальное мобильное приложение налоговых органов.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -3346,7 +3688,10 @@
           "0,1%",
           "3988"
         ],
-        "action_required": "Xizmatlardan foydalanishda belgilangan tariflar va imtiyozlar bilan tanishib chiqish, toʻlovlarni naqd pulsiz shaklda amalga oshirish."
+        "action_required": "Xizmatlardan foydalanishda belgilangan tariflar va imtiyozlar bilan tanishib chiqish, toʻlovlarni naqd pulsiz shaklda amalga oshirish.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Payment procedures for meetings and communication services in penitentiary institutions approved",
@@ -3367,7 +3712,10 @@
           "0.1%",
           "3988"
         ],
-        "action_required": "Review established tariffs and exemptions, and make payments via cashless methods."
+        "action_required": "Review established tariffs and exemptions, and make payments via cashless methods.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Утвержден порядок оплаты встреч и услуг связи в учреждениях по исполнению наказания",
@@ -3388,7 +3736,10 @@
           "0,1%",
           "3988"
         ],
-        "action_required": "Ознакомиться с установленными тарифами и льготами, осуществлять платежи в безналичной форме."
+        "action_required": "Ознакомиться с установленными тарифами и льготами, осуществлять платежи в безналичной форме.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -3440,7 +3791,10 @@
           "27.11.2026",
           "30.11.2026"
         ],
-        "action_required": "Davlat organlari va mansabdor shaxslar Administratsiya faoliyatiga oid normalarni tatbiq etishda ushbu rasmiy sharh talablariga amal qilishlari lozim."
+        "action_required": "Davlat organlari va mansabdor shaxslar Administratsiya faoliyatiga oid normalarni tatbiq etishda ushbu rasmiy sharh talablariga amal qilishlari lozim.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Official commentary on the Constitutional Law on the Presidential Administration issued",
@@ -3458,7 +3812,10 @@
           "27.11.2026",
           "30.11.2026"
         ],
-        "action_required": "State bodies and officials must comply with the requirements of this official commentary when applying norms related to the Administration's activities."
+        "action_required": "State bodies and officials must comply with the requirements of this official commentary when applying norms related to the Administration's activities.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Дано официальное толкование Конституционного закона об Администрации Президента",
@@ -3476,7 +3833,10 @@
           "27.11.2026",
           "30.11.2026"
         ],
-        "action_required": "Государственным органам и должностным лицам необходимо руководствоваться требованиями данного официального толкования при применении норм."
+        "action_required": "Государственным органам и должностным лицам необходимо руководствоваться требованиями данного официального толкования при применении норм.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -3526,7 +3886,10 @@
           "SQ-420-V",
           "2026-yil 10-dekabr"
         ],
-        "action_required": "Qonunchilik palatasi qoʻmita xulosasi asosida qonun yuzidan tegishli chora-tadbirlarni amalga oshiradi."
+        "action_required": "Qonunchilik palatasi qoʻmita xulosasi asosida qonun yuzidan tegishli chora-tadbirlarni amalga oshiradi.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Senate rejected the law on improving Constitutional Court protection of rights",
@@ -3542,7 +3905,10 @@
           "SQ-420-V",
           "December 10, 2026"
         ],
-        "action_required": "The Legislative Chamber will take appropriate measures regarding the law based on the committee's conclusion."
+        "action_required": "The Legislative Chamber will take appropriate measures regarding the law based on the committee's conclusion.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Сенат отклонил закон о совершенствовании защиты прав Конституционным судом",
@@ -3558,7 +3924,10 @@
           "SQ-420-V",
           "10 декабря 2026 года"
         ],
-        "action_required": "Законодательной палате необходимо принять соответствующие меры по закону на основе заключения комитета."
+        "action_required": "Законодательной палате необходимо принять соответствующие меры по закону на основе заключения комитета.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -3611,7 +3980,10 @@
           "2,3 trln soʻm zarar undirilgan",
           "2027-yil 20-yanvar"
         ],
-        "action_required": "Bosh prokuratura, IIV va SSV 2027-yilning 20-yanvariga qadar Senatga ijro yuzasidan axborot taqdim etishi shart."
+        "action_required": "Bosh prokuratura, IIV va SSV 2027-yilning 20-yanvariga qadar Senatga ijro yuzasidan axborot taqdim etishi shart.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Report on the activities of the Prosecutor General's Office for 2025 approved",
@@ -3630,7 +4002,10 @@
           "2.3 trillion UZS damage recovered",
           "January 20, 2027"
         ],
-        "action_required": "The Prosecutor General's Office, MIA, and Ministry of Health must submit information on implementation to the Senate by January 20, 2027."
+        "action_required": "The Prosecutor General's Office, MIA, and Ministry of Health must submit information on implementation to the Senate by January 20, 2027.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Утвержден отчет Генерального прокурора о деятельности за 2025 год",
@@ -3649,7 +4024,10 @@
           "2,3 трлн сумов возмещенного ущерба",
           "20 января 2027 года"
         ],
-        "action_required": "Генеральной прокуратуре, МВД и Минздраву представить информацию об исполнении в Сенат до 20 января 2027 года."
+        "action_required": "Генеральной прокуратуре, МВД и Минздраву представить информацию об исполнении в Сенат до 20 января 2027 года.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -3701,7 +4079,10 @@
           "QL-297",
           "QL-303"
         ],
-        "action_required": ""
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Bills on amending the Criminal Code and the Administrative Responsibility Code were merged",
@@ -3719,7 +4100,10 @@
           "QL-297",
           "QL-303"
         ],
-        "action_required": ""
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Законопроекты об изменениях в Уголовный кодекс и КоАО были объединены",
@@ -3737,7 +4121,10 @@
           "QL-297",
           "QL-303"
         ],
-        "action_required": ""
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -3789,7 +4176,10 @@
           "2 mingta ish oʻrni",
           "2028-yil"
         ],
-        "action_required": "Hukumat komissiyasi bir oy muddatda Boshqaruv kompaniyasi bilan investitsiya bitimini imzolashi lozim."
+        "action_required": "Hukumat komissiyasi bir oy muddatda Boshqaruv kompaniyasi bilan investitsiya bitimini imzolashi lozim.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Establishment of the Uzbekistan-Turkey Special Industrial Zone in Fergana Region",
@@ -3808,7 +4198,10 @@
           "2,000 jobs",
           "2028"
         ],
-        "action_required": "The Government Commission must sign an investment agreement with the Management Company within one month."
+        "action_required": "The Government Commission must sign an investment agreement with the Management Company within one month.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Создание узбекско-турецкой специальной индустриальной зоны в Ферганской области",
@@ -3827,7 +4220,10 @@
           "2 тысячи рабочих мест",
           "2028 год"
         ],
-        "action_required": "Правительственной комиссии в месячный срок необходимо подписать инвестиционное соглашение с управляющей компанией."
+        "action_required": "Правительственной комиссии в месячный срок необходимо подписать инвестиционное соглашение с управляющей компанией.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -3879,7 +4275,10 @@
           "3 oy",
           "2 oy"
         ],
-        "action_required": "Davlat buyurtmachilari va ishtirokchilar o'z faoliyatini yangi nizom talablari, xavf indikatorlari hamda axborot tizimlarining avtomatik cheklovlariga muvofiqlashtirishi lozim."
+        "action_required": "Davlat buyurtmachilari va ishtirokchilar o'z faoliyatini yangi nizom talablari, xavf indikatorlari hamda axborot tizimlarining avtomatik cheklovlariga muvofiqlashtirishi lozim.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "New procedures approved to prevent conflicts of interest and anticompetitive agreements in public procurement",
@@ -3897,7 +4296,10 @@
           "3 months",
           "2 months"
         ],
-        "action_required": "State procurers and participants must align their activities with the requirements of the new regulations, risk indicators, and automated electronic system restrictions."
+        "action_required": "State procurers and participants must align their activities with the requirements of the new regulations, risk indicators, and automated electronic system restrictions.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Утвержден порядок предотвращения конфликта интересов и ограничения конкуренции в госзакупках",
@@ -3915,7 +4317,10 @@
           "3 месяца",
           "2 месяца"
         ],
-        "action_required": "Государственным заказчикам и участникам необходимо привести свою деятельность в соответствие с требованиями новых положений, индикаторов риска и автоматических ограничений систем."
+        "action_required": "Государственным заказчикам и участникам необходимо привести свою деятельность в соответствие с требованиями новых положений, индикаторов риска и автоматических ограничений систем.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -3968,7 +4373,10 @@
           "2026-yil 1-dekabr",
           "16 yosh"
         ],
-        "action_required": "Masʼul muassasalar xodimlari aniqlangan huququruzarlik, zoʻravonlik yoki erta homiladorlik holatlari boʻyicha belgilangan tartibda zudlik bilan ichki ishlar organlari va “Inson” ijtimoiy xizmatlar markazlarini xabardor qilishlari shart."
+        "action_required": "Masʼul muassasalar xodimlari aniqlangan huququruzarlik, zoʻravonlik yoki erta homiladorlik holatlari boʻyicha belgilangan tartibda zudlik bilan ichki ishlar organlari va “Inson” ijtimoiy xizmatlar markazlarini xabardor qilishlari shart.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "New procedure for reporting offenses and violence cases approved",
@@ -3986,7 +4394,10 @@
           "December 1, 2026",
           "16 years old"
         ],
-        "action_required": "Responsible institutional staff must promptly notify internal affairs and 'Inson' centers about detected offenses, violence, or early pregnancy cases in accordance with the established procedure."
+        "action_required": "Responsible institutional staff must promptly notify internal affairs and 'Inson' centers about detected offenses, violence, or early pregnancy cases in accordance with the established procedure.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Утвержден новый порядок сообщения о правонарушениях и случаях насилия",
@@ -4004,7 +4415,10 @@
           "1 декабря 2026 года",
           "16 лет"
         ],
-        "action_required": "Сотрудники ответственных учреждений обязаны в установленном порядке незамедлительно информировать органы внутренних дел и центры «Инсон» о выявленных фактах правонарушений, насилия или ранней беременности."
+        "action_required": "Сотрудники ответственных учреждений обязаны в установленном порядке незамедлительно информировать органы внутренних дел и центры «Инсон» о выявленных фактах правонарушений, насилия или ранней беременности.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -4057,7 +4471,10 @@
           "3 million soʻm",
           "132 nafar"
         ],
-        "action_required": "Tegishli vazirliklar, idoralar va tashkilotlar dasturda belgilangan chora-tadbirlar va xatlovdan oʻtkazish ishlarini oʻz vaqtida bajarishi shart."
+        "action_required": "Tegishli vazirliklar, idoralar va tashkilotlar dasturda belgilangan chora-tadbirlar va xatlovdan oʻtkazish ishlarini oʻz vaqtida bajarishi shart.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Measures for further development of gymnastics sports approved",
@@ -4076,7 +4493,10 @@
           "3 million soums",
           "132 people"
         ],
-        "action_required": "Relevant ministries, departments, and organizations must timely implement the measures and inventories specified in the program."
+        "action_required": "Relevant ministries, departments, and organizations must timely implement the measures and inventories specified in the program.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Приняты меры по дальнейшему развитию гимнастических видов спорта",
@@ -4095,7 +4515,10 @@
           "3 млн сумов",
           "132 человека"
         ],
-        "action_required": "Соответствующим министерствам, ведомствам и организациям необходимо своевременно реализовать мероприятия и инвентаризацию, предусмотренные программой."
+        "action_required": "Соответствующим министерствам, ведомствам и организациям необходимо своевременно реализовать мероприятия и инвентаризацию, предусмотренные программой.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -4149,7 +4572,10 @@
           "5 ish kuni",
           "5 nafar"
         ],
-        "action_required": "Manfaatdor vazirlik va idoralar oʻz normativ-huquqiy hujjatlarini bir oy muddatda ushbu qarorga muvofiqlashtirishi lozim."
+        "action_required": "Manfaatdor vazirlik va idoralar oʻz normativ-huquqiy hujjatlarini bir oy muddatda ushbu qarorga muvofiqlashtirishi lozim.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Amendments introduced to government decisions in culture and arts",
@@ -4168,7 +4594,10 @@
           "5 working days",
           "5 members"
         ],
-        "action_required": "Interested ministries and agencies must bring their regulatory legal acts in line with this decision within one month."
+        "action_required": "Interested ministries and agencies must bring their regulatory legal acts in line with this decision within one month.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Внесены изменения в решения правительства в сфере культуры и искусства",
@@ -4187,7 +4616,10 @@
           "5 рабочих дней",
           "5 членов"
         ],
-        "action_required": "Заинтересованным министерствам и ведомствам необходимо в месячный срок привести свои нормативно-правовые акты в соответствие с настоящим постановлением."
+        "action_required": "Заинтересованным министерствам и ведомствам необходимо в месячный срок привести свои нормативно-правовые акты в соответствие с настоящим постановлением.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -4242,7 +4674,10 @@
           "200 mln AQSH dollari xalqaro moliya institutlari mablagʻlari",
           "177 mlrd soʻm raqamlashtirish uchun"
         ],
-        "action_required": "Fermer xoʻjaliklari va klasterlar tasdiqlangan reja-grafiklarga muvofiq kanallarni betonlashtirish va suv tejovchi texnologiyalarni joriy etish choralarini koʻrishi lozim."
+        "action_required": "Fermer xoʻjaliklari va klasterlar tasdiqlangan reja-grafiklarga muvofiq kanallarni betonlashtirish va suv tejovchi texnologiyalarni joriy etish choralarini koʻrishi lozim.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Priority tasks and digitalization measures in water management for 2027 defined",
@@ -4262,7 +4697,10 @@
           "200 million USD from international financial institutions",
           "177 billion UZS for digitalization"
         ],
-        "action_required": "Farms and clusters must take measures to concrete-lining canals and implement water-saving technologies in accordance with approved schedules."
+        "action_required": "Farms and clusters must take measures to concrete-lining canals and implement water-saving technologies in accordance with approved schedules.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Определены приоритетные задачи и меры цифровизации в водном хозяйстве на 2027 год",
@@ -4282,7 +4720,10 @@
           "200 млн долларов США от МФИ",
           "177 млрд сумов на цифровизацию"
         ],
-        "action_required": "Фермерским хозяйствам и кластерам необходимо принять меры по бетонированию каналов и внедрению водосберегающих технологий согласно утвержденным графикам."
+        "action_required": "Фермерским хозяйствам и кластерам необходимо принять меры по бетонированию каналов и внедрению водосберегающих технологий согласно утвержденным графикам.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -4335,7 +4776,10 @@
           "5 foiz",
           "2027–2030-yillar"
         ],
-        "action_required": "Hokimliklar va masʼul idoralar Jamgʻarma hisobvaraqlarini ochish, manzilli dasturlarni tasdiqlash va yashil hududlarni barpo etish choralarini koʻrishi shart."
+        "action_required": "Hokimliklar va masʼul idoralar Jamgʻarma hisobvaraqlarini ochish, manzilli dasturlarni tasdiqlash va yashil hududlarni barpo etish choralarini koʻrishi shart.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Green areas development funds established",
@@ -4353,7 +4797,10 @@
           "5 percent",
           "2027–2030"
         ],
-        "action_required": "Hokimiyats and responsible agencies must ensure the opening of fund accounts, approve targeted programs, and implement green area projects."
+        "action_required": "Hokimiyats and responsible agencies must ensure the opening of fund accounts, approve targeted programs, and implement green area projects.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Созданы фонды развития зеленых зон",
@@ -4371,7 +4818,10 @@
           "5 процентов",
           "2027–2030 годы"
         ],
-        "action_required": "Хокимиятам и ответственным ведомствам необходимо обеспечить открытие счетов фондов, утверждение адресных программ и создание зеленых зон."
+        "action_required": "Хокимиятам и ответственным ведомствам необходимо обеспечить открытие счетов фондов, утверждение адресных программ и создание зеленых зон.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -4421,7 +4871,10 @@
           "2028-yil 1-yanvar",
           "10 foiz"
         ],
-        "action_required": "Aholi isteʼmolchilari tasdiqlangan yangi tariflar asosida markazlashgan issiqlik taʼminoti va issiq suv xizmatlari uchun oʻz vaqtida toʻlovlarni amalga oshirishi shart."
+        "action_required": "Aholi isteʼmolchilari tasdiqlangan yangi tariflar asosida markazlashgan issiqlik taʼminoti va issiq suv xizmatlari uchun oʻz vaqtida toʻlovlarni amalga oshirishi shart.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "New tariffs for centralized heating services approved for the population",
@@ -4439,7 +4892,10 @@
           "January 1, 2028",
           "10 percent"
         ],
-        "action_required": "Residential consumers must make timely payments for centralized heating and hot water services based on the newly approved tariffs."
+        "action_required": "Residential consumers must make timely payments for centralized heating and hot water services based on the newly approved tariffs.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Утверждены новые тарифы на услуги централизованного теплоснабжения для населения",
@@ -4457,7 +4913,10 @@
           "1 января 2028 года",
           "10 процентов"
         ],
-        "action_required": "Бытовым потребителям необходимо своевременно производить оплату за услуги централизованного теплоснабжения и горячей воды на основе вновь утвержденных тарифов."
+        "action_required": "Бытовым потребителям необходимо своевременно производить оплату за услуги централизованного теплоснабжения и горячей воды на основе вновь утвержденных тарифов.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -4508,7 +4967,10 @@
           "18 yosh",
           "PQ-427"
         ],
-        "action_required": "Ijtimoiy himoya milliy agentligi bir hafta muddatda bolalarning dastlabki ro'yxatini shakllantirib, moliyaviy agentga taqdim etishi va mablag'larni omonatga qo'yishi shart."
+        "action_required": "Ijtimoiy himoya milliy agentligi bir hafta muddatda bolalarning dastlabki ro'yxatini shakllantirib, moliyaviy agentga taqdim etishi va mablag'larni omonatga qo'yishi shart.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Children in need of social protection to receive $500 for New Year",
@@ -4526,7 +4988,10 @@
           "18 years",
           "PQ-427"
         ],
-        "action_required": "The National Agency for Social Protection must form the initial list of children and transfer funds to deposits within one week."
+        "action_required": "The National Agency for Social Protection must form the initial list of children and transfer funds to deposits within one week.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Дети, нуждающиеся в соцзащите, получат по $500 к Новому году",
@@ -4544,7 +5009,10 @@
           "18 лет",
           "ПК-427"
         ],
-        "action_required": "Национальному агентству социальной защиты поручено в недельный срок сформировать список детей и перечислить средства на депозиты."
+        "action_required": "Национальному агентству социальной защиты поручено в недельный срок сформировать список детей и перечислить средства на депозиты.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -4592,7 +5060,10 @@
         "key_numbers": [
           "588-6"
         ],
-        "action_required": "Muddatidan oldin pensiya tayinlashda Vazirlar Mahkamasining 2026-yil 28-sentabrdagi 519-sonli qaroriga asosan tasdiqlangan ma'muriy reglamentlarga amal qilish lozim."
+        "action_required": "Muddatidan oldin pensiya tayinlashda Vazirlar Mahkamasining 2026-yil 28-sentabrdagi 519-sonli qaroriga asosan tasdiqlangan ma'muriy reglamentlarga amal qilish lozim.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Old instruction on early retirement assignment is repealed",
@@ -4608,7 +5079,10 @@
         "key_numbers": [
           "588-6"
         ],
-        "action_required": "Administrative regulations approved by Cabinet of Ministers Resolution No. 519 dated September 28, 2026, must be followed for early retirement."
+        "action_required": "Administrative regulations approved by Cabinet of Ministers Resolution No. 519 dated September 28, 2026, must be followed for early retirement.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Утратила силу старая инструкция о назначении досрочной пенсии",
@@ -4624,7 +5098,10 @@
         "key_numbers": [
           "588-6"
         ],
-        "action_required": "При назначении досрочной пенсии необходимо руководствоваться административными регламентами, утвержденными постановлением Кабинета Министров № 519 от 28 сентября 2026 года."
+        "action_required": "При назначении досрочной пенсии необходимо руководствоваться административными регламентами, утвержденными постановлением Кабинета Министров № 519 от 28 сентября 2026 года.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -4671,7 +5148,10 @@
         "key_numbers": [
           "1,8 m"
         ],
-        "action_required": "Koʻchmas mulkni texnik inventarizatsiyadan oʻtkazishda yangi balandlik mezonini hisobga olish."
+        "action_required": "Koʻchmas mulkni texnik inventarizatsiyadan oʻtkazishda yangi balandlik mezonini hisobga olish.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Amendments made to the instruction on technical inventory of immovable property",
@@ -4686,7 +5166,10 @@
         "key_numbers": [
           "1.8 m"
         ],
-        "action_required": "Take into account the new height criterion when conducting technical inventory of immovable property."
+        "action_required": "Take into account the new height criterion when conducting technical inventory of immovable property.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Внесены изменения в инструкцию по технической инвентаризации недвижимости",
@@ -4701,7 +5184,10 @@
         "key_numbers": [
           "1,8 м"
         ],
-        "action_required": "Учитывать новый критерий высоты при проведении технической инвентаризации недвижимости."
+        "action_required": "Учитывать новый критерий высоты при проведении технической инвентаризации недвижимости.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -4750,7 +5236,10 @@
         "key_numbers": [
           "2027-yil 1-mart"
         ],
-        "action_required": "Imtiyozli toifadagi fuqarolar shahar transportidan bepul foydalanishlari uchun ijtimoiy kartani rasmiylashtirib olishlari lozim."
+        "action_required": "Imtiyozli toifadagi fuqarolar shahar transportidan bepul foydalanishlari uchun ijtimoiy kartani rasmiylashtirib olishlari lozim.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Free travel in city transport will be provided exclusively via social cards",
@@ -4766,7 +5255,10 @@
         "key_numbers": [
           "March 1, 2027"
         ],
-        "action_required": "Eligible citizens should obtain a social card to use free urban transport services."
+        "action_required": "Eligible citizens should obtain a social card to use free urban transport services.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Бесшумный проезд в городском транспорте переводится на социальные карты",
@@ -4782,7 +5274,10 @@
         "key_numbers": [
           "1 марта 2027 года"
         ],
-        "action_required": "Гражданам льготных категорий необходимо оформить социальную карту для бесплатного пользования городским транспортом."
+        "action_required": "Гражданам льготных категорий необходимо оформить социальную карту для бесплатного пользования городским транспортом.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -4837,7 +5332,10 @@
           "50 million so'm",
           "10 barobar"
         ],
-        "action_required": "Tibbiyot muassasalari xodimlari belgilangan imtiyozlar, ipoteka kompensatsiyalari va startap tanlovlarida qatnashish uchun tegishli tashkilotlarga murojaat qilishlari mumkin."
+        "action_required": "Tibbiyot muassasalari xodimlari belgilangan imtiyozlar, ipoteka kompensatsiyalari va startap tanlovlarida qatnashish uchun tegishli tashkilotlarga murojaat qilishlari mumkin.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Additional support measures for medical and pharmaceutical workers",
@@ -4858,7 +5356,10 @@
           "50 million sums",
           "10 times"
         ],
-        "action_required": "Medical staff can apply to relevant organizations to benefit from mortgage compensations, bonuses, and startup programs."
+        "action_required": "Medical staff can apply to relevant organizations to benefit from mortgage compensations, bonuses, and startup programs.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Дополнительные меры поддержки медицинских и фармацевтических работников",
@@ -4879,7 +5380,10 @@
           "50 млн сумов",
           "10 раз"
         ],
-        "action_required": "Медицинским работникам следует обращаться в уполномоченные органы для получения ипотечных компенсаций, надбавок и участия в стартап-программах."
+        "action_required": "Медицинским работникам следует обращаться в уполномоченные органы для получения ипотечных компенсаций, надбавок и участия в стартап-программах.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -4933,7 +5437,10 @@
           "6 million soʻmgacha (Ota-onalar uchun JShDSdan ozod qilinadigan summa)",
           "7 yil (Imtiyozli kredit muddati)"
         ],
-        "action_required": "Pedagoglar, rahbarlar va nodavlat taʼlim tashkilotlari rahbarlari yangi tartiblar, reyestrlar va ochiq tanlov tizimlarida qatnashish shartlari bilan tanishib chiqishlari kerak."
+        "action_required": "Pedagoglar, rahbarlar va nodavlat taʼlim tashkilotlari rahbarlari yangi tartiblar, reyestrlar va ochiq tanlov tizimlarida qatnashish shartlari bilan tanishib chiqishlari kerak.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Measures for the development of preschool and secondary education and support for the non-state sector",
@@ -4952,7 +5459,10 @@
           "Up to 6 million soums (Monthly income tax exemption for parents)",
           "7 years (Soft loan term)"
         ],
-        "action_required": "Teachers, school leaders, and non-state education providers should review the new regulations, registries, and open competition terms."
+        "action_required": "Teachers, school leaders, and non-state education providers should review the new regulations, registries, and open competition terms.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Меры по развитию дошкольного и общего среднего образования и поддержке негосударственного сектора",
@@ -4971,7 +5481,10 @@
           "До 6 млн сумов (сумма освобождения от НДФЛ для родителей)",
           "7 лет (срок льготного кредита)"
         ],
-        "action_required": "Педагогам, руководителям и представителям негосударственного секторов следует ознакомиться с новыми правилами, реестрами и условиями открытых конкурсов."
+        "action_required": "Педагогам, руководителям и представителям негосударственного секторов следует ознакомиться с новыми правилами, реестрами и условиями открытых конкурсов.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -5023,7 +5536,10 @@
           "680-son",
           "2027-yil 17-mart"
         ],
-        "action_required": "Tashqi savdo operatsiyalarini amalga oshiruvchi tadbirkorlar bojxona auditining yangi turlari, talablari va baholash mezonlari bilan tanishib chiqishlari zarur."
+        "action_required": "Tashqi savdo operatsiyalarini amalga oshiruvchi tadbirkorlar bojxona auditining yangi turlari, talablari va baholash mezonlari bilan tanishib chiqishlari zarur.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Customs audit procedures simplified with a new regulation approved",
@@ -5041,7 +5557,10 @@
           "No. 680",
           "March 17, 2027"
         ],
-        "action_required": "Entrepreneurs engaged in foreign trade operations must familiarize themselves with the new types, requirements, and evaluation criteria of customs audits."
+        "action_required": "Entrepreneurs engaged in foreign trade operations must familiarize themselves with the new types, requirements, and evaluation criteria of customs audits.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Утвержден новый порядок проведения таможенного аудита и упрощены процедуры",
@@ -5059,7 +5578,10 @@
           "№ 680",
           "17 марта 2027 года"
         ],
-        "action_required": "Предпринимателям, осуществляющим внешнеторговую деятельность, необходимо ознакомиться с новыми видами, требованиями и критериями оценки таможенного аудита."
+        "action_required": "Предпринимателям, осуществляющим внешнеторговую деятельность, необходимо ознакомиться с новыми видами, требованиями и критериями оценки таможенного аудита.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -5113,7 +5635,10 @@
           "30 ish kuni",
           "20 ish kuni"
         ],
-        "action_required": "Nazorat ostidagi tashkilotlar o'z axborotlashtirish obyektlarini kiberxavfsizlik talablariga muvofiqlashtirishi va audit jarayonlari uchun shart-sharoit yaratishi shart."
+        "action_required": "Nazorat ostidagi tashkilotlar o'z axborotlashtirish obyektlarini kiberxavfsizlik talablariga muvofiqlashtirishi va audit jarayonlari uchun shart-sharoit yaratishi shart.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Procedure for cybersecurity audit of organizations under Central Bank control approved",
@@ -5132,7 +5657,10 @@
           "30 working days",
           "20 working days"
         ],
-        "action_required": "Supervised organizations must align their informatization objects with cybersecurity requirements and ensure conditions for audit processes."
+        "action_required": "Supervised organizations must align their informatization objects with cybersecurity requirements and ensure conditions for audit processes.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Утвержден порядок кибербезопасного аудита организаций под контролем Центробанка",
@@ -5151,7 +5679,10 @@
           "30 рабочих дней",
           "20 рабочих дней"
         ],
-        "action_required": "Поднадзорным организациям необходимо привести свои объекты информатизации в соответствие с требованиями кибербезопасности и обеспечить условия для проведения аудита."
+        "action_required": "Поднадзорным организациям необходимо привести свои объекты информатизации в соответствие с требованиями кибербезопасности и обеспечить условия для проведения аудита.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -5207,7 +5738,10 @@
           "20 BHM",
           "50 million AQSH dollari"
         ],
-        "action_required": "Informatika oʻqituvchilari milliy sertifikat olishga tayyorgarlik koʻrishi, iqtidorli yoshlar esa raqamli taʼlim loyihalarida qatnashishi mumkin."
+        "action_required": "Informatika oʻqituvchilari milliy sertifikat olishga tayyorgarlik koʻrishi, iqtidorli yoshlar esa raqamli taʼlim loyihalarida qatnashishi mumkin.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Measures for developing digital education and artificial intelligence technologies",
@@ -5228,7 +5762,10 @@
           "20 BCA",
           "50 million USD"
         ],
-        "action_required": "Computer science teachers should prepare for national certification, and talented youth can participate in digital education projects."
+        "action_required": "Computer science teachers should prepare for national certification, and talented youth can participate in digital education projects.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Меры по развитию цифрового образования и технологий искусственного интеллекта",
@@ -5249,7 +5786,10 @@
           "20 БРВ",
           "50 миллионов долларов США"
         ],
-        "action_required": "Учителям информатики следует подготовиться к национальной сертификации, а талантливой молодежи — участвовать в проектах цифрового образования."
+        "action_required": "Учителям информатики следует подготовиться к национальной сертификации, а талантливой молодежи — участвовать в проектах цифрового образования.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -5300,7 +5840,10 @@
           "10 ish kuni",
           "100 dan 600 gacha bazaviy hisoblash miqdori"
         ],
-        "action_required": "Tadbirkorlar oʻz mahsulotlarining texnik reglamentlar va xavfsizlik talablariga muvofiqligini taʼminlashi shart."
+        "action_required": "Tadbirkorlar oʻz mahsulotlarining texnik reglamentlar va xavfsizlik talablariga muvofiqligini taʼminlashi shart.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "New Law on Market Surveillance Adopted",
@@ -5317,7 +5860,10 @@
           "10 working days",
           "100 to 600 baseline calculation amounts"
         ],
-        "action_required": "Businesses must ensure their products comply with technical regulations and safety standards."
+        "action_required": "Businesses must ensure their products comply with technical regulations and safety standards.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Принят новый Закон о рыночном надзоре",
@@ -5334,7 +5880,10 @@
           "10 рабочих дней",
           "от 100 до 600 базовых расчетных величин"
         ],
-        "action_required": "Предпринимателям необходимо обеспечить соответствие своей продукции техническим регламентам и требованиям безопасности."
+        "action_required": "Предпринимателям необходимо обеспечить соответствие своей продукции техническим регламентам и требованиям безопасности.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -5387,7 +5936,10 @@
           "5 yil",
           "12 oy"
         ],
-        "action_required": "Tadbirkorlar va ishlab chiqaruvchilar o'z faoliyatini va mahsulotlarini yangi xavfsizlik talablariga muvofiqlashtirishi shart."
+        "action_required": "Tadbirkorlar va ishlab chiqaruvchilar o'z faoliyatini va mahsulotlarini yangi xavfsizlik talablariga muvofiqlashtirishi shart.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "New Law on General Product Safety Adopted",
@@ -5405,7 +5957,10 @@
           "5 years",
           "12 months"
         ],
-        "action_required": "Businesses and manufacturers must align their operations and products with the new safety requirements."
+        "action_required": "Businesses and manufacturers must align their operations and products with the new safety requirements.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Принят новый Закон об общей безопасности продукции",
@@ -5423,7 +5978,10 @@
           "5 лет",
           "12 месяцев"
         ],
-        "action_required": "Предприниматели и производители должны привести свою деятельность и продукцию в соответствие с новыми требованиями безопасности."
+        "action_required": "Предприниматели и производители должны привести свою деятельность и продукцию в соответствие с новыми требованиями безопасности.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     },
     {
@@ -5473,7 +6031,10 @@
           "Eskirgan buyumlar sotishdagi soliq stavkasi: 1%",
           "Yagona reyestr ishga tushish muddati: 2027-yil 1-iyul"
         ],
-        "action_required": "Soha tadbirkorlari va ishtirokchilari qimmatbaho metallar aylanmasi bo‘yicha yangi talablar, Yagona reyestr va komplayens qoidalariga rioya qilishga tayyorgarlik ko‘rishi lozim."
+        "action_required": "Soha tadbirkorlari va ishtirokchilari qimmatbaho metallar aylanmasi bo‘yicha yangi talablar, Yagona reyestr va komplayens qoidalariga rioya qilishga tayyorgarlik ko‘rishi lozim.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "en": {
         "headline": "Measures to develop the precious metals and jewelry industry",
@@ -5491,7 +6052,10 @@
           "Tax rate on scrap sales: 1%",
           "Single Register launch deadline: July 1, 2027"
         ],
-        "action_required": "Industry participants must prepare to comply with new turnover requirements, the Single Register, and compliance standards."
+        "action_required": "Industry participants must prepare to comply with new turnover requirements, the Single Register, and compliance standards.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       },
       "ru": {
         "headline": "Меры по развитию рынка драгоценных металлов и ювелирной промышленности",
@@ -5509,7 +6073,10 @@
           "Налоговая ставка при продаже лома: 1%",
           "Запуск Единого реестра: 1 июля 2027 года"
         ],
-        "action_required": "Субъектам рынка необходимо подготовиться к соблюдению новых требований оборота, использованию Единого реестра и комплаенс-контроля."
+        "action_required": "Субъектам рынка необходимо подготовиться к соблюдению новых требований оборота, использованию Единого реестра и комплаенс-контроля.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
       }
     }
   ]

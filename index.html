@@ -1017,6 +1017,21 @@
         }
       };
 
+      function loadLocalSet(key) {
+        try {
+          const raw = window.localStorage.getItem(key);
+          const arr = raw ? JSON.parse(raw) : [];
+          return new Set(Array.isArray(arr) ? arr.map(String) : []);
+        } catch (_) {
+          return new Set();
+        }
+      }
+      function saveLocalSet(key, setObj) {
+        try {
+          window.localStorage.setItem(key, JSON.stringify([...setObj]));
+        } catch (_) {}
+      }
+
       const params = new URLSearchParams(window.location.search);
       const state = {
         lang: ["uz", "en", "ru"].includes(params.get("lang")) ? params.get("lang") : "uz",
@@ -1027,6 +1042,8 @@
         sort: "newest",
         showAllSectors: false,
         expandedIds: new Set(),
+        savedIds: loadLocalSet("lextahlil_saved_ids"),
+        favSectors: loadLocalSet("lextahlil_fav_sectors"),
         data: null,
         sectorMap: new Map()
       };
@@ -1144,30 +1161,50 @@
       function renderSectors() {
         if (!state.data) return;
         const t = I18N[state.lang];
-        const allSectors = state.data.sectors || [];
+        const allSectors = [...(state.data.sectors || [])];
+        // Float user's pinned/favorite sectors to the front
+        allSectors.sort((a, b) => {
+          const af = state.favSectors.has(a.code) ? 1 : 0;
+          const bf = state.favSectors.has(b.code) ? 1 : 0;
+          return bf - af;
+        });
         const activeCount = allSectors.filter((s) => s.count > 0).length;
 
         const visible = state.showAllSectors
           ? allSectors
-          : allSectors.filter((s) => s.count > 0 || s.code === state.sector || (activeCount < 5 && ["it", "soliq", "biznes", "talim", "avto"].includes(s.code)));
+          : allSectors.filter((s) => state.favSectors.has(s.code) || s.count > 0 || s.code === state.sector || (activeCount < 5 && ["it", "soliq", "biznes", "talim", "avto"].includes(s.code)));
 
         els.sectorChips.classList.toggle("expanded", state.showAllSectors);
 
+        const savedLabel = state.lang === "en" ? "Saved" : state.lang === "ru" ? "Избранное" : "Saqlanganlar";
         const parts = [];
         parts.push(
           `<button type="button" class="chip ${state.sector === "all" ? "active" : ""}" data-sector="all">` +
             `${esc(t.allSectors)} <span class="chip-count">${state.data.total_documents || 0}</span></button>`
         );
+        parts.push(
+          `<button type="button" class="chip ${state.sector === "saved" ? "active" : ""}" data-sector="saved">` +
+            `<span>⭐️</span><span>${esc(savedLabel)}</span><span class="chip-count">${state.savedIds.size}</span></button>`
+        );
 
         visible.forEach((sec) => {
           const isActive = state.sector === sec.code;
+          const isFav = state.favSectors.has(sec.code);
           const mutedCls = sec.count === 0 && !isActive ? "muted" : "";
           parts.push(
             `<button type="button" class="chip ${isActive ? "active" : ""} ${mutedCls}" data-sector="${esc(sec.code)}">` +
-              `<span>${esc(sec.emoji)}</span><span>${esc(sec[state.lang] || sec.uz)}</span>` +
+              `<span>${isFav ? "📌" : esc(sec.emoji)}</span><span>${esc(sec[state.lang] || sec.uz)}</span>` +
               `<span class="chip-count">${sec.count}</span></button>`
           );
         });
+
+        if (state.sector && state.sector !== "all" && state.sector !== "saved" && state.sectorMap.has(state.sector)) {
+          const pinned = state.favSectors.has(state.sector);
+          const pinLbl = pinned
+            ? (state.lang === "en" ? "Pinned ✓" : state.lang === "ru" ? "Закреплено ✓" : "Pin olib tashlash")
+            : (state.lang === "en" ? "Pin sector" : state.lang === "ru" ? "Закрепить сферу" : "📌 Sohani pin qilish");
+          parts.push(`<button type="button" class="toggle-sectors-btn" data-pin-sector="${esc(state.sector)}">${esc(pinLbl)}</button>`);
+        }
 
         if (visible.length < allSectors.length || state.showAllSectors) {
           parts.push(
@@ -1183,7 +1220,9 @@
         if (!state.data) return [];
         const q = state.query.trim().toLowerCase();
         const docs = (state.data.documents || []).filter((doc) => {
-          if (state.sector && state.sector !== "all") {
+          if (state.sector === "saved") {
+            if (!state.savedIds.has(String(doc.doc_id))) return false;
+          } else if (state.sector && state.sector !== "all") {
             const matched = doc.sector === state.sector || (doc.secondary_sectors || []).includes(state.sector);
             if (!matched) return false;
           }
@@ -1242,9 +1281,9 @@
         if (filtered.length === 0) {
           els.docsList.innerHTML =
             `<div class="state-card">` +
-              `<span class="state-emoji" aria-hidden="true">🔎</span>` +
-              `<h2>${esc(t.emptyTitle)}</h2>` +
-              `<p>${esc(t.emptyText)}</p>` +
+              `<span class="state-emoji" aria-hidden="true">${state.sector === "saved" ? "⭐️" : "🔎"}</span>` +
+              `<h2>${esc(state.sector === "saved" ? (state.lang === "en" ? "No saved documents yet" : state.lang === "ru" ? "Нет сохранённых документов" : "Hozircha saqlangan hujjat yoʻq") : t.emptyTitle)}</h2>` +
+              `<p>${esc(state.sector === "saved" ? (state.lang === "en" ? "Tap ☆ Save on any card to bookmark it here." : state.lang === "ru" ? "Нажмите ☆ Сохранить на любой карточке." : "Istalgan hujjatdagi «☆ Saqlash» tugmasini bosing — shu yerda toʻplanadi.") : t.emptyText)}</p>` +
               `<div class="state-actions">` +
                 `<button type="button" class="btn-link primary" id="reset-filters-btn">${esc(t.resetBtn)}</button>` +
                 `<a class="btn-link" href="${esc(state.data.channel_url || "https://t.me/lextahlil")}" target="_blank" rel="noopener noreferrer">${esc(state.data.channel || "@lextahlil")}</a>` +
@@ -1258,8 +1297,13 @@
           const imp = Number(doc.importance || 5);
           const impClass = imp >= 8 ? "badge-high" : imp >= 5 ? "badge-mid" : "badge-low";
           const impLabel = imp >= 8 ? t.impHigh(imp) : imp >= 5 ? t.impMid(imp) : t.impLow(imp);
-          const changeLabel = t.changeLabels[loc.change_type] || t.changeLabels.info;
+          const draftLabel = state.lang === "en" ? "Draft" : state.lang === "ru" ? "Проект" : "🚧 Loyiha";
+          const changeLabel = loc.change_type === "draft" ? draftLabel : (t.changeLabels[loc.change_type] || t.changeLabels.info);
           const isExpanded = state.expandedIds.has(doc.doc_id);
+          const isSaved = state.savedIds.has(String(doc.doc_id));
+          const saveLbl = isSaved
+            ? (state.lang === "en" ? "⭐️ Saved" : state.lang === "ru" ? "⭐️ Сохранено" : "⭐️ Saqlangan")
+            : (state.lang === "en" ? "☆ Save" : state.lang === "ru" ? "☆ Сохранить" : "☆ Saqlash");
 
           const refParts = [];
           if (doc.doc_number) refParts.push(`№ ${doc.doc_number}`);
@@ -1302,6 +1346,8 @@
               `</div>` +
               `<div class="details-body">` +
                 (whatList ? `<div class="detail-block"><h3 class="detail-label">${esc(t.whatChanged)}</h3><ul class="detail-list">${whatList}</ul></div>` : "") +
+                (loc.old_vs_new ? `<div class="detail-block"><h3 class="detail-label">⚔️ Oldin → Hozir</h3><p class="detail-text">${esc(loc.old_vs_new)}</p></div>` : "") +
+                (loc.practical_example ? `<div class="detail-block"><h3 class="detail-label">🎯 Amalda misol</h3><p class="detail-text">${esc(loc.practical_example)}</p></div>` : "") +
                 (numList ? `<div class="detail-block"><h3 class="detail-label">${esc(t.keyNumbers)}</h3><ul class="detail-list">${numList}</ul></div>` : "") +
                 (loc.action_required ? `<div class="detail-block"><h3 class="detail-label">${esc(t.actionRequired)}</h3><p class="detail-text">${esc(loc.action_required)}</p></div>` : "") +
                 (tagsHtml ? `<div class="tag-row">${tagsHtml}</div>` : "") +
@@ -1312,6 +1358,7 @@
                   (ivUrl ? `<a class="btn-link" href="${esc(ivUrl)}" target="_blank" rel="noopener noreferrer">${esc(t.instantView)}</a>` : "") +
                   (officialUrl ? `<a class="btn-link" href="${esc(officialUrl)}" target="_blank" rel="noopener noreferrer">${esc(t.officialLink)}</a>` : "") +
                   (doc.pdf_url ? `<a class="btn-link" href="${esc(doc.pdf_url)}" target="_blank" rel="noopener noreferrer">${esc(t.pdf)}</a>` : "") +
+                  `<button type="button" class="btn-link ${isSaved ? "primary" : ""}" data-save-id="${esc(doc.doc_id)}">${esc(saveLbl)}</button>` +
                 `</div>` +
                 `<button type="button" class="expand-btn" data-toggle-id="${esc(doc.doc_id)}" aria-expanded="${isExpanded ? "true" : "false"}">` +
                   `${esc(isExpanded ? t.hideDetails : t.showDetails)} ${isExpanded ? "▲" : "▼"}` +
@@ -1340,7 +1387,7 @@
           state.data = data;
           state.sectorMap = new Map((data.sectors || []).map((s) => [s.code, s]));
 
-          if (state.sector !== "all" && !state.sectorMap.has(state.sector)) {
+          if (state.sector !== "all" && state.sector !== "saved" && !state.sectorMap.has(state.sector)) {
             state.sector = "all";
           }
           if (data.channel_url) {
@@ -1394,6 +1441,15 @@
       });
 
       els.sectorChips.addEventListener("click", (e) => {
+        const pinBtn = e.target.closest("[data-pin-sector]");
+        if (pinBtn) {
+          const code = pinBtn.dataset.pinSector;
+          if (state.favSectors.has(code)) state.favSectors.delete(code);
+          else state.favSectors.add(code);
+          saveLocalSet("lextahlil_fav_sectors", state.favSectors);
+          renderSectors();
+          return;
+        }
         const toggle = e.target.closest("#toggle-sectors-btn");
         if (toggle) {
           state.showAllSectors = !state.showAllSectors;
@@ -1424,6 +1480,16 @@
       });
 
       els.docsList.addEventListener("click", (e) => {
+        const saveBtn = e.target.closest("[data-save-id]");
+        if (saveBtn) {
+          const id = String(saveBtn.dataset.saveId);
+          if (state.savedIds.has(id)) state.savedIds.delete(id);
+          else state.savedIds.add(id);
+          saveLocalSet("lextahlil_saved_ids", state.savedIds);
+          renderSectors();
+          renderDocuments();
+          return;
+        }
         const retry = e.target.closest("#retry-load-btn");
         if (retry) {
           loadCatalog();
