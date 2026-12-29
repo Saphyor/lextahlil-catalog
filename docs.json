@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29T12:01:31+00:00",
+  "generated_at": "2026-12-29T19:49:45+00:00",
   "channel": "@lextahlil",
   "channel_url": "https://t.me/lextahlil",
-  "total_documents": 74,
+  "total_documents": 78,
   "sectors": [
     {
       "code": "it",
@@ -26,7 +26,7 @@
       "uz": "Biznes va tadbirkorlik",
       "en": "Business & Entrepreneurship",
       "ru": "Бизнес и предпринимательство",
-      "count": 39
+      "count": 41
     },
     {
       "code": "bank",
@@ -34,7 +34,7 @@
       "uz": "Bank va kredit",
       "en": "Banking & Credit",
       "ru": "Банки и кредиты",
-      "count": 4
+      "count": 5
     },
     {
       "code": "talim",
@@ -58,7 +58,7 @@
       "uz": "Transport va avto",
       "en": "Transport & Auto",
       "ru": "Транспорт и авто",
-      "count": 5
+      "count": 6
     },
     {
       "code": "uyjoy",
@@ -106,7 +106,7 @@
       "uz": "Qishloq xoʻjaligi",
       "en": "Agriculture",
       "ru": "Сельское хозяйство",
-      "count": 2
+      "count": 3
     },
     {
       "code": "turizm",
@@ -130,7 +130,7 @@
       "uz": "Sud va advokatura",
       "en": "Courts & Bar",
       "ru": "Суд и адвокатура",
-      "count": 7
+      "count": 8
     },
     {
       "code": "jinoyat",
@@ -146,7 +146,7 @@
       "uz": "Prokuratura va tergov",
       "en": "Prosecution & Investigation",
       "ru": "Прокуратура и следствие",
-      "count": 4
+      "count": 5
     },
     {
       "code": "kodeks",
@@ -154,7 +154,7 @@
       "uz": "Kodekslar va nazariya",
       "en": "Codes & Legal Theory",
       "ru": "Кодексы и теория права",
-      "count": 14
+      "count": 15
     },
     {
       "code": "xalqaro",
@@ -170,25 +170,25 @@
       "uz": "Davlat boshqaruvi",
       "en": "Governance & Law",
       "ru": "Госуправление и право",
-      "count": 36
+      "count": 38
     }
   ],
   "stats": {
-    "total": 74,
-    "lexuz_count": 69,
+    "total": 78,
+    "lexuz_count": 71,
     "official_count": 1,
-    "draft_count": 4,
-    "high_impact_count": 31,
-    "last_7d_count": 74,
+    "draft_count": 6,
+    "high_impact_count": 33,
+    "last_7d_count": 75,
     "avg_importance": 7.0,
     "source_counts": [
       {
         "label": "lex.uz",
-        "count": 69
+        "count": 71
       },
       {
         "label": "regulation.adliya.uz",
-        "count": 4
+        "count": 6
       },
       {
         "label": "Oliy sud",
@@ -196,16 +196,381 @@
       }
     ],
     "change_counts": {
-      "draft": 4,
-      "amendment": 20,
+      "draft": 6,
+      "new": 35,
+      "amendment": 21,
       "info": 3,
-      "new": 34,
       "organizational": 11,
       "repeal": 2
     },
     "recent_numbers": []
   },
   "documents": [
+    {
+      "doc_id": "reg:12541",
+      "doc_number": "12541",
+      "doc_type": "Loyiha (regulation.adliya.uz)",
+      "title": "“Yuk avtotransport vositalarini “Qamchiq” dovonidan oʻtishi va harakatlanishi ustidan nazorat qilish tartibi toʻgʻrisidagi nizomni tasdiqlash haqida”gi qarorga oʻzgartirish va qoʻshimchalar kiritish haqida",
+      "adopted_date": "29.12.2026",
+      "effective_date": "08.01.2027",
+      "importance": 5,
+      "sector": "avto",
+      "secondary_sectors": [
+        "davlat"
+      ],
+      "tags": [
+        "avto",
+        "davlat",
+        "qamchiq",
+        "yukavtotransporti",
+        "loyihas",
+        "ichkiishlarvazirligi"
+      ],
+      "url_uz": "https://regulation.adliya.uz/project/12541/41678",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "",
+      "telegraph_en_url": "https://telegra.ph/12541-Draft-on-amending-control-procedures-for-freight-transport-crossing-the-Kamchik-pass-12-29",
+      "telegraph_ru_url": "https://telegra.ph/12541-Proekt-ob-izmenenii-poryadka-kontrolya-za-proezdom-gruzovogo-transporta-cherez-pereval-Kamchik-12-29",
+      "telegram_message_id": 118,
+      "telegram_url": "https://t.me/lextahlil/118",
+      "published_at": "2026-12-29T19:49:12+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Qamchiq dovonidan yuk transportlari o‘tishini nazorat qilish tartibi o‘zgarmoqda",
+        "one_liner": "“Qamchiq” dovonida yuk avtotransport vositalari harakatini nazorat qilish nizomiga o‘zgartirish va qo‘shimchalar kiritish loyihasi muhokamaga qo‘yildi.",
+        "change_type": "draft",
+        "what_changed": [
+          "Ichki ishlar vazirligi tashabbusi bilan yangi o‘zgartirish va qo‘shimchalar loyihasi ishlab chiqildi",
+          "Yuk avtotransport vositalarining “Qamchiq” dovonidan o‘tishi hamda harakatlanishi ustidan nazorat qilish tartibi ko‘rib chiqilmoqda"
+        ],
+        "who_affected": "Yuk avtotransport vositalari haydovchilari, tashuvchi kompaniyalar va yo‘l harakati xavfsizligi xodimlari",
+        "effective_date": "Muhokama muddati: 29.12.2026 – 08.01.2027",
+        "key_numbers": [],
+        "action_required": "Loyihaning muhokama muddatida o‘z taklif va e’tirozlaringizni regulation.adliya.uz portali orqali bildiring.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": "Ushbu hujjat transport harakati xavfsizligi va nazorat tartiblariga qaratilgan bo‘lib, bazadagi xavfli yuklarni kuzatish va qo‘riqlash tartibini belgilovchi 696-sonli hujjatga yaqin yo‘nalishga ega."
+      },
+      "en": {
+        "headline": "Draft on amending control procedures for freight transport crossing the 'Kamchik' pass",
+        "one_liner": "A draft decision introducing amendments and additions to the regulation on controlling freight vehicles crossing the 'Kamchik' pass has been submitted for public discussion.",
+        "change_type": "draft",
+        "what_changed": [
+          "A draft amendment was initiated by the Ministry of Internal Affairs",
+          "Procedures for monitoring and controlling the movement of freight vehicles through the 'Kamchik' pass are under revision"
+        ],
+        "who_affected": "Freight vehicle drivers, transport companies, and road safety officers",
+        "effective_date": "Discussion period: 29.12.2026 – 08.01.2027",
+        "key_numbers": [],
+        "action_required": "Submit your feedback and suggestions through the regulation.adliya.uz portal during the discussion period.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": "This document relates to transport safety and control procedures, sharing a similar focus with document No. 696 regarding dangerous cargo tracking."
+      },
+      "ru": {
+        "headline": "Проект об изменении порядка контроля за проездом грузового транспорта через перевал «Камчик»",
+        "one_liner": "На общественное обсуждение вынесен проект о внесении изменений и дополнений в положение о порядке контроля за движением грузовых автотранспортных средств через перевал «Камчик».",
+        "change_type": "draft",
+        "what_changed": [
+          "Разработан проект изменений по инициативе Министерства внутренних дел",
+          "Пересматривается порядок контроля и надзора за движением грузовых автомобилей через перевал «Камчик»"
+        ],
+        "who_affected": "Водители грузовых транспортных средств, транспортные компании и сотрудники безопасности дорожного движения",
+        "effective_date": "Срок обсуждения: 29.12.2026 – 08.01.2027",
+        "key_numbers": [],
+        "action_required": "Высказать свои предложения и замечания на портале regulation.adliya.uz в период общественного обсуждения.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": "Данный документ направлен на обеспечение безопасности и контроля дорожного движения, перекликается по тематике безопасности с документом № 696 о сопровождении опасных грузов."
+      }
+    },
+    {
+      "doc_id": "reg:12596",
+      "doc_number": "12596",
+      "doc_type": "Loyiha (regulation.adliya.uz)",
+      "title": "Yangi yerlarni sugʻorish va oʻzlashtirish qiymati, lalmi shudgor va sugʻorilmaydigan koʻp yillik daraxtzorlar olib qoʻyilganda qishloq xoʻjaligi ishlab chiqarishi nobudgarchiliklarining ushbu qiymatni inobatga olib hisoblangan miqdori hamda pichanzorlar va yaylovlar holatini tubdan yaxshilash qiymatini indeksatsiya qilish haqida",
+      "adopted_date": "29.12.2026",
+      "effective_date": "08.01.2027",
+      "importance": 5,
+      "sector": "qishloq",
+      "secondary_sectors": [
+        "biznes"
+      ],
+      "tags": [
+        "qishloq",
+        "biznes",
+        "qishloqxoʻjaligi",
+        "yer",
+        "indeksatsiya",
+        "loyiha",
+        "qishloqxoʻjaligivazirligi"
+      ],
+      "url_uz": "https://regulation.adliya.uz/project/12596/41643",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "",
+      "telegraph_en_url": "https://telegra.ph/12596-Draft-on-indexing-the-cost-of-irrigation-land-development-and-agricultural-losses-12-29",
+      "telegraph_ru_url": "https://telegra.ph/12596-Proekt-ob-indeksacii-stoimosti-orosheniya-zemel-poter-sh-proizvodstva-i-uluchsheniya-pastbishch-12-29",
+      "telegram_message_id": 116,
+      "telegram_url": "https://t.me/lextahlil/116",
+      "published_at": "2026-12-29T19:49:00+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Yangi yerlarni sugʻorish va oʻzlashtirish qiymatini indeksatsiya qilish loyihasi",
+        "one_liner": "Qishloq xoʻjaligi yerlarini oʻzlashtirish, nobudgarchiliklar va yaylovlarni yaxshilash qiymatini indeksatsiya qilish boʻyicha jamoatchilik muhokamasi boshlandi.",
+        "change_type": "draft",
+        "what_changed": [
+          "Yangi yerlarni sugʻorish va oʻzlashtirish qiymatini indeksatsiya qilish belgilanmoqda.",
+          "Lalmi shudgor va sugʻorilmaydigan koʻp yillik daraxtzorlar olib qoʻyilganda qishloq xoʻjaligi ishlab chiqarishi nobudgarchiliklarini hisoblash tartibi koʻrib chiqilmoqda.",
+          "Pichanzorlar va yaylovlar holatini tubdan yaxshilash qiymatini indeksatsiya qilish rejalashtirilmoqda."
+        ],
+        "who_affected": "Qishloq xoʻjaligi korxonalari, fermer xoʻjaliklari, yer egalari va foydalanuvchilari.",
+        "effective_date": "2027-yil 8-yanvargacha jamoatchilik muhokamasida",
+        "key_numbers": [
+          "12596 (Loyiha ID)"
+        ],
+        "action_required": "Loyihaning muhokamasida oʻz taklif va mulohazalaringiz bilan qatnashing.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": "Ushbu hujjat bazadagi boshqa tibbiyot yoki huquqbuzarlikka oid hujjatlardan farqli oʻlaroq, qishloq xoʻjaligi va yer qiymatini indeksatsiya qilish masalalariga bagʻishlangan."
+      },
+      "en": {
+        "headline": "Draft on indexing the cost of irrigation, land development, and agricultural losses",
+        "one_liner": "Public discussion has started on indexing the cost of irrigating new lands, agricultural losses, and improving pastures.",
+        "change_type": "draft",
+        "what_changed": [
+          "Indexing the cost of irrigating and developing new lands is proposed.",
+          "Calculating agricultural production losses when non-irrigated arable lands and orchards are taken is being reviewed.",
+          "Indexing the cost of radically improving the condition of hayfields and pastures is planned."
+        ],
+        "who_affected": "Agricultural enterprises, farms, landowners, and land users.",
+        "effective_date": "Under public discussion until January 8, 2027",
+        "key_numbers": [
+          "12596 (Project ID)"
+        ],
+        "action_required": "Participate in the public discussion with your proposals and comments.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": "Unlike other medical or legal documents in the database, this document focuses on agriculture and land cost indexing."
+      },
+      "ru": {
+        "headline": "Проект об индексации стоимости орошения земель, потерь с/х производства и улучшения пастбищ",
+        "one_liner": "Началось общественное обсуждение индексации стоимости освоения новых земель, потерь сельхозпроизводства и улучшение пастбищ.",
+        "change_type": "draft",
+        "what_changed": [
+          "Предлагается индексация стоимости орошения и освоения новых земель.",
+          "Пересматривается расчет потерь сельскохозяйственного производства при изъятии богарных пашен и неорошаемых многолетних насаждений.",
+          "Планируется индексация стоимости коренного улучшения состояния сенокосов и пастбищ."
+        ],
+        "who_affected": "Сельскохозяйственные предприятия, фермерские хозяйства, собственники и землепользователи.",
+        "effective_date": "На общественном обсуждении до 8 января 2027 года",
+        "key_numbers": [
+          "12596 (ID проекта)"
+        ],
+        "action_required": "Принять участие в общественном обсуждении со своими предложениями и замечаниями.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": "В отличие от других медицинских или правовых документов в базе, данный документ касается сельского хозяйства и индексации стоимости земель."
+      }
+    },
+    {
+      "doc_id": "8702808",
+      "doc_number": "",
+      "doc_type": "Oʻzbekiston Respublikasi adliya vazirining buyrugʻi рег",
+      "title": "Yuridik shaxslarning toʻlovga qobiliyatsizligi tartib-taomillarining standartini tasdiqlash toʻgʻrisida",
+      "adopted_date": "28.12.2026",
+      "effective_date": "30.03.2027",
+      "importance": 9,
+      "sector": "biznes",
+      "secondary_sectors": [
+        "sud",
+        "bank"
+      ],
+      "tags": [
+        "biznes",
+        "sud",
+        "bank",
+        "tolovgaqobiliyatsizlik",
+        "bankrotlik",
+        "sudboshqaruvchisi",
+        "elektronplatforma",
+        "kreditorlar"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8702808",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/8702808",
+      "telegraph_en_url": "https://telegra.ph/Standard-for-insolvency-procedures-of-legal-entities-approved-12-29",
+      "telegraph_ru_url": "https://telegra.ph/Utverzhden-standart-procedur-nesostoyatelnosti-yuridicheskih-lic-12-29-2",
+      "telegram_message_id": 114,
+      "telegram_url": "https://t.me/lextahlil/114",
+      "published_at": "2026-12-29T19:48:50+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Yuridik shaxslarning toʻlovga qobiliyatsizligi tartib-taomillari standarti tasdiqlandi",
+        "one_liner": "Yuridik shaxslarning toʻlovga qobiliyatsizlik tartib-taomillarini tashkil etish, amalga oshirish va sud boshqaruvchilari faoliyatini tartibga solish standarti tasdiqlandi.",
+        "change_type": "new",
+        "what_changed": [
+          "Toʻlovga qobiliyatsizlik tartib-taomillari Yagona elektron platforma orqali elektron shaklda yuritilishi belgilandi.",
+          "Kuzatuv, sud sanatsiyasi, tashqi boshqaruv va tugatishga doir ish yuritish bosqichlarida sud boshqaruvchilarining huquq va majburiyatlari aniq belgilab berildi.",
+          "Kreditorlar yigʻilishlari va qoʻmitalari yigʻilishlarini masofadan turib oʻtkazish hamda ovoz berish imkoniyati yaratildi."
+        ],
+        "who_affected": "Tadbirkorlik subyektlari, yuridik shaxslar, kreditorlar, sud boshqaruvchilari va iqtisodiy sudlar.",
+        "effective_date": "30.03.2027",
+        "key_numbers": [
+          "4011",
+          "30.03.2027",
+          "10 kun",
+          "3 ish kuni"
+        ],
+        "action_required": "Tadbirkorlar va sud boshqaruvchilari toʻlovga qobiliyatsizlik jarayonlarini Yagona elektron platforma orqali amalga oshirishga oʻtishlari lozim.",
+        "old_vs_new": "Avval: Toʻlovga qobiliyatsizlik tartib-taomillari asosan qogʻoz shaklida va tarqoq tartibda amalga oshirilgan boʻlsa → Endi: Yagona elektron platforma orqali toʻliq raqamlashtirilgan yagona standart asosida yuritiladi.",
+        "practical_example": "Kompaniya toʻlovga qobiliyatsiz deb topilganda, muvaqqat boshqaruvchi tayinlanib, barcha eʼlonlar, kreditorlar reyestri va yigʻilishlar Yagona elektron platforma orqali masofadan boshqariladi.",
+        "related_comparison": "Hujjat elektron arxiv va hujjatlar ekspertizasi boʻyicha ilgari qabul qilingan idoraviy tartiblarga oʻxshash tarzda toʻlovga qobiliyatsizlik sohasini ham raqamli muhitga oʻtkazadi."
+      },
+      "en": {
+        "headline": "Standard for insolvency procedures of legal entities approved",
+        "one_liner": "A standard has been approved establishing procedures for organizing and implementing insolvency processes for legal entities and regulating the activities of court administrators.",
+        "change_type": "new",
+        "what_changed": [
+          "Insolvency procedures are established to be conducted electronically via a Unified Electronic Platform.",
+          "Rights and obligations of court administrators during observation, judicial rehabilitation, external management, and liquidation proceedings are clearly defined.",
+          "Opportunities for holding remote creditor meetings and voting were introduced."
+        ],
+        "who_affected": "Business entities, legal entities, creditors, court administrators, and economic courts.",
+        "effective_date": "30.03.2027",
+        "key_numbers": [
+          "4011",
+          "30.03.2027",
+          "10 days",
+          "3 working days"
+        ],
+        "action_required": "Businesses and court administrators must conduct insolvency procedures through the Unified Electronic Platform.",
+        "old_vs_new": "Before: Insolvency procedures were largely paper-based and fragmented → Now: Conducted via a unified standard fully digitized through the Unified Electronic Platform.",
+        "practical_example": "When a company faces insolvency, a temporary manager is appointed, and all notices, creditor registries, and meetings are managed remotely via the Unified Electronic Platform.",
+        "related_comparison": "Similar to previous departmental regulations on electronic archives, this document digitalizes the insolvency sector."
+      },
+      "ru": {
+        "headline": "Утвержден стандарт процедур несостоятельности юридических лиц",
+        "one_liner": "Утвержден стандарт, определяющий порядок организации и проведения процедур несостоятельности юридических лиц, а также регулирующий деятельность судебных управляющих.",
+        "change_type": "new",
+        "what_changed": [
+          "Установлено ведение процедур несостоятельности в электронной форме через Единую электронную платформу.",
+          "Четко определены права и обязанности судебных управляющих на этапах наблюдения, судебной санации, внешнего управления и ликвидационного производства.",
+          "Введена возможность проведения собраний и голосования кредиторов в дистанционном формате."
+        ],
+        "who_affected": "Субъекты предпринимательства, юридические лица, кредиторы, судебные управляющие и экономические суды.",
+        "effective_date": "30.03.2027",
+        "key_numbers": [
+          "4011",
+          "30.03.2027",
+          "10 дней",
+          "3 рабочих дня"
+        ],
+        "action_required": "Предпринимателям и судебным управляющим необходимо осуществлять процедуры несостоятельности через Единую электронную платформу.",
+        "old_vs_new": "Было: Процедуры несостоятельности велись в основном на бумажных носителях и разрозненно → Стало: Регулируются единым стандартом, полностью оцифрованным через Единую электронную платформу.",
+        "practical_example": "При признании компании неплатежеспособной назначается временный управляющий, а все уведомления, реестр кредиторов и собрания ведутся дистанционно через Единую электронную платформу.",
+        "related_comparison": "Аналогично ранее принятым ведомственным актам об электронных архивах, данный документ переводит сферу несостоятельности в цифровую среду."
+      }
+    },
+    {
+      "doc_id": "8697646",
+      "doc_number": "SQ-428-V",
+      "doc_type": "Oʻzbekiston Respublikasi Oliy Majlisi Senatining qarori",
+      "title": "“Korrupsiyaga qarshi kurashish choralarining kuchaytirilishi munosabati bilan Oʻzbekiston Respublikasining ayrim qonun hujjatlariga qoʻshimcha va oʻzgartirishlar kiritish toʻgʻrisida”gi Oʻzbekiston Respublikasi Qonuni haqida",
+      "adopted_date": "22.12.2026",
+      "effective_date": "22.12.2026",
+      "importance": 9,
+      "sector": "prokuratura",
+      "secondary_sectors": [
+        "kodeks",
+        "davlat"
+      ],
+      "tags": [
+        "prokuratura",
+        "kodeks",
+        "davlat",
+        "korrupsiya",
+        "senat",
+        "qonun",
+        "javobgarlik"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8697646",
+      "url_ru": "https://lex.uz/ru/docs/8697650",
+      "url_en": "",
+      "url_uz_cyrl": "https://lex.uz/docs/-8697646",
+      "pdf_url": "",
+      "telegraph_en_url": "https://telegra.ph/SQ-428-V-Senate-approved-the-law-on-strengthening-anti-corruption-measures-12-29",
+      "telegraph_ru_url": "https://telegra.ph/SQ-428-V-Senat-odobril-zakon-ob-usilenii-mer-po-borbe-s-korrupciej-12-29",
+      "telegram_message_id": 110,
+      "telegram_url": "https://t.me/lextahlil/110",
+      "published_at": "2026-12-29T19:48:35+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Korrupsiyaga qarshi kurashishni kuchaytirish haqidagi qonun Senat tomonidan maʼqullandi",
+        "one_liner": "Senat korrupsiyaga qarshi kurashish choralarini kuchaytirishga qaratilgan qonunni maʼqullab, Vazirlar Mahkamasiga uni ijro etish vazifasini yukladi.",
+        "change_type": "amendment",
+        "what_changed": [
+          "“Korrupsiyaga qarshi kurashish choralarining kuchaytirilishi munosabati bilan Oʻzbekiston Respublikasining ayrim qonun hujjatlariga qoʻshimcha va oʻzgartirishlar kiritish toʻgʻrisida”gi Oʻzbekiston Respublikasi Qonuni maʼqullandi.",
+          "Vazirlar Mahkamasiga qonunosti hujjatlarini ushbu Qonunga muvofiqlashtirish, ijrosini taʼminlash uchun 3 oy muddat berildi.",
+          "Vazirlar Mahkamasining amalga oshirilgan ishlar boʻyicha Senatga axborot kiritishi belgilandi."
+        ],
+        "who_affected": "Davlat organlari, vazirlik va idoralar, shuningdek korrupsiyaga qarshi kurashish choralariga aloqador barcha subyektlar.",
+        "effective_date": "22.12.2026",
+        "key_numbers": [
+          "3 oy",
+          "2 hafta"
+        ],
+        "action_required": "Vazirlar Mahkamasi va ijro etuvchi hokimiyat organlari oʻz normativ-huquqiy hujjatlarini yangi Qonunga muvofiqlashtirishi va qayta koʻrib chiqishi shart.",
+        "old_vs_new": "Avval: Korrupsiyaga qarshi kurashish boʻyicha ayrim cheklov va choralar amaldagi tarqoq normalar asosida tartibga solingan edi → Endi: Korrupsiyaga qarshi kurashish choralarini yanada kuchaytiruvchi yaxlit qonun hujjatlariga qoʻshimcha va oʻzgartirishlar kiritildi.",
+        "practical_example": "Davlat organlari va vazirliklar 3 oy ichida oʻz ichki idoraviy hujjatlarini ushbu qonunga muvofiqlashtirishi va qayta koʻrib chiqishi talab etiladi.",
+        "related_comparison": "Ushbu hujjat № O‘RQ-1211 raqamli korrupsiyaga qarshi kurashni kuchaytirish boʻyicha qabul qilingan qonun ijrosini taʼminlash va uni Senat darajasida tasdiqlash hamda nazorat qilishga qaratilgan."
+      },
+      "en": {
+        "headline": "Senate approved the law on strengthening anti-corruption measures",
+        "one_liner": "The Senate approved the law aimed at strengthening anti-corruption measures and instructed the Cabinet of Ministers to ensure its implementation.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Approved the Law of the Republic of Uzbekistan \"On introducing additions and amendments to certain legislative acts of the Republic of Uzbekistan in connection with the strengthening of anti-corruption measures\".",
+          "The Cabinet of Ministers was given a 3-month period to bring subordinate acts in line with this Law and ensure its execution.",
+          "The Cabinet of Ministers must submit a report on the work done to the Senate."
+        ],
+        "who_affected": "Government agencies, ministries, departments, and all entities related to anti-corruption measures.",
+        "effective_date": "22.12.2026",
+        "key_numbers": [
+          "3 months",
+          "2 weeks"
+        ],
+        "action_required": "The Cabinet of Ministers and executive authorities must review and harmonize their regulatory legal acts with the new Law.",
+        "old_vs_new": "Before: Anti-corruption measures were regulated by existing scattered norms -> Now: Additions and amendments were made to legislative acts further strengthening anti-corruption measures.",
+        "practical_example": "State bodies and ministries are required to harmonize their internal departmental documents with this law within 3 months.",
+        "related_comparison": "This document is aimed at ensuring the implementation, Senate approval, and monitoring of Law No. O‘RQ-1211 regarding the strengthening of anti-corruption efforts."
+      },
+      "ru": {
+        "headline": "Сенат одобрил закон об усилении мер по борьбе с коррупцией",
+        "one_liner": "Сенат одобрил закон, направленный на усиление мер по борьбе с коррупцией, и поручил Кабинету Министров обеспечить его исполнение.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Одобрен Закон Республики Узбекистан «О внесении дополнений и изменений в некоторые законодательные акты Республики Узбекистан в связи с усилением мер по борьбе с коррупцией».",
+          "Кабинету Министров поручено в трехмесячный срок привести подзаконные акты в соответствие с данным Законом и обеспечить его исполнение.",
+          "Кабинет Министров должен представить информацию о проделанной работе в Сенат."
+        ],
+        "who_affected": "Государственные органы, министерства, ведомства, а также все субъекты, задействованные в мерах по борьбе с коррупцией.",
+        "effective_date": "22.12.2026",
+        "key_numbers": [
+          "3 месяца",
+          "2 недели"
+        ],
+        "action_required": "Кабинету Министров и органам исполнительной власти необходимо пересмотреть и привести свои нормативно-правовые акты в соответствие с новым Законом.",
+        "old_vs_new": "Было: Меры по борьбе с коррупцией регулировались действующими разрозненными нормами -> Стало: В законодательные акты внесены дополнения и изменения, еще более усиливающие меры по борьбе с коррупцией.",
+        "practical_example": "Государственные органы и министерства обязаны в течение 3 месяцев привести свои внутренние ведомственные документы в соответствие с данным законом.",
+        "related_comparison": "Данный документ направлен на обеспечение реализации, одобрение Сенатом и контроль за исполнением Закона № O‘RQ-1211 об усилении борьбы с коррупцией."
+      }
+    },
     {
       "doc_id": "reg:12110",
       "doc_number": "12110",
