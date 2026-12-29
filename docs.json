@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29T03:53:48+00:00",
+  "generated_at": "2026-12-29T12:01:31+00:00",
   "channel": "@lextahlil",
   "channel_url": "https://t.me/lextahlil",
-  "total_documents": 64,
+  "total_documents": 74,
   "sectors": [
     {
       "code": "it",
@@ -26,7 +26,7 @@
       "uz": "Biznes va tadbirkorlik",
       "en": "Business & Entrepreneurship",
       "ru": "Бизнес и предпринимательство",
-      "count": 35
+      "count": 39
     },
     {
       "code": "bank",
@@ -34,7 +34,7 @@
       "uz": "Bank va kredit",
       "en": "Banking & Credit",
       "ru": "Банки и кредиты",
-      "count": 3
+      "count": 4
     },
     {
       "code": "talim",
@@ -42,7 +42,7 @@
       "uz": "Taʼlim va fan",
       "en": "Education & Science",
       "ru": "Образование и наука",
-      "count": 8
+      "count": 9
     },
     {
       "code": "tibbiyot",
@@ -50,7 +50,7 @@
       "uz": "Sogʻliqni saqlash",
       "en": "Healthcare",
       "ru": "Здравоохранение",
-      "count": 5
+      "count": 6
     },
     {
       "code": "avto",
@@ -74,7 +74,7 @@
       "uz": "Mehnat va bandlik",
       "en": "Labor & Employment",
       "ru": "Труд и занятость",
-      "count": 6
+      "count": 9
     },
     {
       "code": "ijtimoiy",
@@ -82,7 +82,7 @@
       "uz": "Ijtimoiy himoya",
       "en": "Social Protection",
       "ru": "Социальная защита",
-      "count": 6
+      "count": 8
     },
     {
       "code": "energetika",
@@ -114,7 +114,7 @@
       "uz": "Turizm va madaniyat",
       "en": "Tourism & Culture",
       "ru": "Туризм и культура",
-      "count": 1
+      "count": 2
     },
     {
       "code": "sport",
@@ -154,7 +154,7 @@
       "uz": "Kodekslar va nazariya",
       "en": "Codes & Legal Theory",
       "ru": "Кодексы и теория права",
-      "count": 13
+      "count": 14
     },
     {
       "code": "xalqaro",
@@ -162,7 +162,7 @@
       "uz": "Xalqaro munosabatlar",
       "en": "International Relations",
       "ru": "Международные отношения",
-      "count": 3
+      "count": 4
     },
     {
       "code": "davlat",
@@ -170,25 +170,25 @@
       "uz": "Davlat boshqaruvi",
       "en": "Governance & Law",
       "ru": "Госуправление и право",
-      "count": 31
+      "count": 36
     }
   ],
   "stats": {
-    "total": 64,
-    "lexuz_count": 61,
+    "total": 74,
+    "lexuz_count": 69,
     "official_count": 1,
-    "draft_count": 2,
-    "high_impact_count": 29,
-    "last_7d_count": 64,
-    "avg_importance": 7.1,
+    "draft_count": 4,
+    "high_impact_count": 31,
+    "last_7d_count": 74,
+    "avg_importance": 7.0,
     "source_counts": [
       {
         "label": "lex.uz",
-        "count": 61
+        "count": 69
       },
       {
         "label": "regulation.adliya.uz",
-        "count": 2
+        "count": 4
       },
       {
         "label": "Oliy sud",
@@ -196,16 +196,880 @@
       }
     ],
     "change_counts": {
-      "amendment": 17,
-      "draft": 2,
-      "new": 31,
-      "info": 1,
+      "draft": 4,
+      "amendment": 20,
+      "info": 3,
+      "new": 34,
       "organizational": 11,
       "repeal": 2
     },
     "recent_numbers": []
   },
   "documents": [
+    {
+      "doc_id": "reg:12110",
+      "doc_number": "12110",
+      "doc_type": "Loyiha (regulation.adliya.uz)",
+      "title": "O‘zbekiston Respublikasining ayrim qonun hujjatlariga tadbirkorlik subyektlarining haqlilik prezumpsiyasini mustahkamlash hamda shikoyat qilishda huquqiy himoya kafolatlarini kuchaytirishga qaratilgan o‘zgartirish va qo‘shimchalar kiritish to‘g‘risida",
+      "adopted_date": "29.12.2026",
+      "effective_date": "13.01.2027",
+      "importance": 9,
+      "sector": "biznes",
+      "secondary_sectors": [
+        "davlat",
+        "kodeks"
+      ],
+      "tags": [
+        "biznes",
+        "davlat",
+        "kodeks",
+        "tadbirkor",
+        "haqlilikprezumpsiyasi",
+        "huquqiyhimoya",
+        "loyiha",
+        "adliyavazirligi"
+      ],
+      "url_uz": "https://regulation.adliya.uz/project/12110/41601",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "",
+      "telegraph_en_url": "https://telegra.ph/12110-Draft-on-strengthening-the-presumption-of-innocence-for-entrepreneurs-and-legal-protection-guarantees-12-29",
+      "telegraph_ru_url": "https://telegra.ph/12110-Proekt-o-prezumpcii-pravoty-predprinimatelej-i-usilenii-garantij-pravovoj-zashchity-12-29",
+      "telegram_message_id": 104,
+      "telegram_url": "https://t.me/lextahlil/104",
+      "published_at": "2026-12-29T12:01:11+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Tadbirkorlarning haqlilik prezumpsiyasi va huquqiy himoyasini kuchaytirish loyihasi",
+        "one_liner": "Qonun hujjatlariga tadbirkorlarning haqlilik prezumpsiyasini mustahkamlash hamda shikoyat qilishda huquqiy himoya kafolatlarini oshirishga qaratilgan oʻzgartirishlar kiritish muhokamaga qoʻyildi.",
+        "change_type": "draft",
+        "what_changed": [
+          "Tadbirkorlik subyektlarining haqlilik prezumpsiyasini qonunchilikda mustahkamlash belgilanmoqda",
+          "Shikoyat qilish jarayonida huquqiy himoya kafolatlarini kuchaytirish nazarda tutilmoqda",
+          "Ayrim qonun hujjatlariga tegishli oʻzgartirish va qoʻshimchalar kiritish rejalashtirilmoqda"
+        ],
+        "who_affected": "Barcha tadbirkorlik subyektlari, davlat organlari va huquqshunoslar",
+        "effective_date": "2027-yil 13-yanvargacha (jamoatchilik muhokamasi muddati)",
+        "key_numbers": [
+          "12110"
+        ],
+        "action_required": "Tadbirkorlar va jamoatchilik vakillari loyiha yuzasidan oʻz taklif va eʼtiozlarini regulation.adliya.uz portali orqali bildirishlari mumkin.",
+        "old_vs_new": "",
+        "practical_example": "Tadbirkorlik faoliyatida yuzaga keladigan tushunmovchiliklar va nizolarda qonunchilikdagi noaniqliklar tadbirkor foydasiga hal etilishini taʼminlash mexanizmlari kuchaytirilishi kutilmoqda.",
+        "related_comparison": "Ushbu hujjat Konstitutsiyaviy sud himoyasini kuchaytirishga qaratilgan boshqa huquqiy tashabbuslardan farqli ravishda, bevosita tadbirkorlik subyektlarining haqlilik prezumpsiyasiga bagʻishlangan."
+      },
+      "en": {
+        "headline": "Draft on strengthening the presumption of innocence for entrepreneurs and legal protection guarantees",
+        "one_liner": "A draft introducing amendments to legislation to strengthen the presumption of innocence for business entities and enhance legal protection guarantees in appeals is open for discussion.",
+        "change_type": "draft",
+        "what_changed": [
+          "Establishing the presumption of innocence for business entities in legislation",
+          "Strengthening legal protection guarantees during the complaint process",
+          "Planning relevant amendments and additions to certain legislative acts"
+        ],
+        "who_affected": "All business entities, state bodies, and legal professionals",
+        "effective_date": "Until January 13, 2027 (public discussion deadline)",
+        "key_numbers": [
+          "12110"
+        ],
+        "action_required": "Entrepreneurs and the public can submit their proposals and comments via the regulation.adliya.uz portal.",
+        "old_vs_new": "",
+        "practical_example": "Mechanisms ensuring that legal ambiguities in business disputes are interpreted in favor of the entrepreneur are expected to be strengthened.",
+        "related_comparison": "Unlike other legal initiatives aimed at strengthening Constitutional Court protection, this document focuses directly on the presumption of innocence for business entities."
+      },
+      "ru": {
+        "headline": "Проект о презумпции правоты предпринимателей и усилении гарантий правовой защиты",
+        "one_liner": "Вынесен на обсуждение проект об изменениях в законодательстве для закрепления презумпции правоты субъектов предпринимательства и усиления гарантий правовой защиты при подаче жалоб.",
+        "change_type": "draft",
+        "what_changed": [
+          "Закрепление презумпции правоты субъектов предпринимательства в законодательстве",
+          "Усиление гарантий правовой защиты в процессе подачи жалоб",
+          "Планирование внесения соответствующих изменений и дополнений в некоторые законодательные акты"
+        ],
+        "who_affected": "Все субъекты предпринимательства, государственные органы и юристы",
+        "effective_date": "До 13 января 2027 года (срок общественного обсуждения)",
+        "key_numbers": [
+          "12110"
+        ],
+        "action_required": "Предприниматели и общественность могут направить свои предложения и замечания через портал regulation.adliya.uz.",
+        "old_vs_new": "",
+        "practical_example": "Ожидается усиление механизмов, обеспечивающих толкование неясностей законодательства в пользу предпринимателя при возникновении споров.",
+        "related_comparison": "В отличие от других правовых инициатив, направленных на усиление защиты Конституционного суда, данный документ напрямую посвящен презумпции правоты субъектов предпринимательства."
+      }
+    },
+    {
+      "doc_id": "reg:12293",
+      "doc_number": "12293",
+      "doc_type": "Loyiha (regulation.adliya.uz)",
+      "title": "Oliy taʼlim tashkilotlari milliy reytingini yuritish va ragʻbatlantirish toʻgʻrisidagi nizomga oʻzgartirish va qoʻshimchalar kiritish toʻgʻrisida",
+      "adopted_date": "29.12.2026",
+      "effective_date": "08.01.2027",
+      "importance": 5,
+      "sector": "talim",
+      "secondary_sectors": [
+        "davlat"
+      ],
+      "tags": [
+        "talim",
+        "davlat",
+        "oliytaʼlim",
+        "milliyreyting",
+        "taʼlimsifati",
+        "loyiha"
+      ],
+      "url_uz": "https://regulation.adliya.uz/project/12293/41614",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "",
+      "telegraph_en_url": "https://telegra.ph/12293-Amendments-to-the-regulation-on-national-ranking-and-incentivization-of-higher-education-institutions-12-29",
+      "telegraph_ru_url": "https://telegra.ph/12293-Vnosyatsya-izmeneniya-v-polozhenie-o-nacionalnom-rejtinge-i-stimulirovanii-vuzov-12-29",
+      "telegram_message_id": 102,
+      "telegram_url": "https://t.me/lextahlil/102",
+      "published_at": "2026-12-29T12:00:59+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Oliy taʼlim tashkilotlari milliy reytingi nizomiga oʻzgartirishlar kiritilmoqda",
+        "one_liner": "Oliy taʼlim tashkilotlari milliy reytingini yuritish va ragʻbatlantirish tartibini takomillashtirish boʻyicha jamoatchilik muhokamasi boshlandi.",
+        "change_type": "draft",
+        "what_changed": [
+          "Oliy taʼlim tashkilotlari milliy reytingini yuritish tartibiga oʻzgartirish va qoʻshimchalar kiritish nazarda tutilmoqda",
+          "Reyting koʻrsatkichlari boʻyicha ragʻbatlantirish mexanizmlari koʻrib chiqilmoqda",
+          "Loyihani muhokama qilish va takliflar kiritish imkoniyati yaratilgan"
+        ],
+        "who_affected": "Oliy taʼlim tashkilotlari, rektorlar, professor-oʻqituvchilar va taʼlim sohasi mutaxassislari",
+        "effective_date": "2027-yil 8-yanvargacha (jamoatchilik muhokamasi muddati)",
+        "key_numbers": [
+          "ID: 12293",
+          "Muhokama muddati: 29.12.2026 – 08.01.2027"
+        ],
+        "action_required": "Oliy taʼlim tashkilotlari va manfaatdor shaxslar loyiha yuzasidan oʻz taklif va mulohazalarini regulation.adliya.uz portali orqali bildirishlari mumkin.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": "Bazadagi elektron arxiv hujjatlaridan farqli oʻlaroq, ushbu hujjat bevosita oliy taʼlim muassasalarining milliy reytingini yuritish va ragʻbatlantirish masalalariga bagʻishlangan."
+      },
+      "en": {
+        "headline": "Amendments to the regulation on national ranking and incentivization of higher education institutions",
+        "one_liner": "Public discussion has started on amending the procedure for maintaining the national ranking and incentivizing higher education organizations.",
+        "change_type": "draft",
+        "what_changed": [
+          "Introduction of amendments and additions to the procedure for maintaining the national ranking of higher education institutions",
+          "Review of incentivization mechanisms based on ranking indicators",
+          "Creation of an opportunity to discuss the project and submit proposals"
+        ],
+        "who_affected": "Higher education institutions, rectors, academic staff, and education sector specialists",
+        "effective_date": "Until January 8, 2027 (public discussion period)",
+        "key_numbers": [
+          "ID: 12293",
+          "Discussion period: 29.12.2026 – 08.01.2027"
+        ],
+        "action_required": "Higher education institutions and stakeholders can submit their proposals and comments through the regulation.adliya.uz portal.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": "Unlike electronic archiving documents in the database, this document focuses directly on the national ranking and incentivization of higher education institutions."
+      },
+      "ru": {
+        "headline": "Вносятся изменения в положение о национальном рейтинге и стимулировании вузов",
+        "one_liner": "Началось общественное обсуждение изменений и дополнений в порядок ведения национального рейтинга и стимулирования организаций высшего образования.",
+        "change_type": "draft",
+        "what_changed": [
+          "Предусмотрено внесение изменений и дополнений в порядок ведения национального рейтинга высших учебных заведений",
+          "Пересматриваются механизмы стимулирования на основе рейтинговых показателей",
+          "Предоставлена возможность обсуждения проекта и внесения предложений"
+        ],
+        "who_affected": "Организации высшего образования, ректоры, профессорско-преподавательский состав и специалисты сферы образования",
+        "effective_date": "До 8 января 2027 года (срок общественного обсуждения)",
+        "key_numbers": [
+          "ID: 12293",
+          "Срок обсуждения: 29.12.2026 – 08.01.2027"
+        ],
+        "action_required": "Организации высшего образования и заинтересованные лица могут направить свои предложения и замечания через портал regulation.adliya.uz.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": "В отличие от документов по электронному архиву в базе, данный документ непосредственно посвящен национальному рейтингу и стимулированию высших учебных заведений."
+      }
+    },
+    {
+      "doc_id": "8697058",
+      "doc_number": "",
+      "doc_type": "Oʻzbekiston Respublikasi sogʻliqni saqlash vazirining buyrugʻi рег",
+      "title": "Reimbursatsiya dasturiga kiritiladigan kasalliklar va ularni davolashda beriladigan dori vositalari roʻyxatiga qoʻshimchalar kiritish haqida",
+      "adopted_date": "28.12.2026",
+      "effective_date": "01.01.2027",
+      "importance": 7,
+      "sector": "tibbiyot",
+      "secondary_sectors": [
+        "ijtimoiy"
+      ],
+      "tags": [
+        "tibbiyot",
+        "ijtimoiy",
+        "reimbursatsiya",
+        "dori",
+        "kasallik",
+        "soglik",
+        "myasthenia_gravis"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8697058",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/8697058",
+      "telegraph_en_url": "https://telegra.ph/Additions-made-to-the-list-of-diseases-and-medicines-in-the-reimbursement-program-12-29",
+      "telegraph_ru_url": "https://telegra.ph/V-perechen-zabolevanij-i-lekarstv-programmy-reimbursacii-vneseny-dopolneniya-12-29",
+      "telegram_message_id": 100,
+      "telegram_url": "https://t.me/lextahlil/100",
+      "published_at": "2026-12-29T12:00:50+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Reimbursatsiya dasturiga dori vositalari va kasalliklar qoʻshildi",
+        "one_liner": "Ambulator sharoitda davolashda dori vositalari xarajatlarini qoplash (reimbursatsiya) dasturiga nerv-mushak va myasthenia gravis kasalliklari boʻyicha yangi dori qoʻshildi.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Nerv-mushak sinapsi va mushaklarning kasalliklari boʻyicha 13-bob qoʻshildi.",
+          "Piridostigmina bromid (60 mg) tabletkasi roʻyxatga kiritildi.",
+          "Myasthenia gravis va nerv-mushak sinapsining boshqa buzilishlari (G.70) tashxisi qoʻyilgan bemorlarga tayinlanishi belgilandi."
+        ],
+        "who_affected": "Myasthenia gravis va nerv-mushak sinapsining boshqa buzilishlari tashxisi qoʻyilgan bemorlar hamda tibbiyot muassasalari.",
+        "effective_date": "2027-yil 1-yanvardan",
+        "key_numbers": [
+          "3822-1-son",
+          "60 mg"
+        ],
+        "action_required": "Tegishli tashxisga ega bemorlar imtiyozli dori vositalarini olish uchun oʻzlarining davolash muassasalariga murojaat qilishlari mumkin.",
+        "old_vs_new": "Avval: Nerv-mushak kasalliklari boʻyicha dori xarajatlarini qoplash dasturi mavjud emas edi → Endi: Piridostigmina bromid (60 mg) dori vositasi reimbursatsiya dasturiga kiritildi.",
+        "practical_example": "Myasthenia gravis tashxisi qoʻyilgan bemor ambulator sharoitda davolanishi davrida Piridostigmina bromid dori vositasini reimbursatsiya dasturi asosida olish imkoniyatiga ega boʻladi.",
+        "related_comparison": "Oldingi hujjatlar roʻyxatidan farqli oʻlaroq, bu bevosita amaldagi roʻyxatga qoʻshimcha kiritish haqidagi rasmiy buyruqdir."
+      },
+      "en": {
+        "headline": "Additions made to the list of diseases and medicines in the reimbursement program",
+        "one_liner": "New medications for neuromuscular diseases have been added to the outpatient drug cost reimbursement program.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Added Chapter 13 on neuromuscular synapse and muscle diseases.",
+          "Included Pyridostigmine bromide (60 mg) tablets in the list.",
+          "Specified that it is prescribed for patients diagnosed with Myasthenia gravis and other disorders of the neuromuscular synapse (G.70)."
+        ],
+        "who_affected": "Patients diagnosed with Myasthenia gravis and other neuromuscular synapse disorders, and medical institutions.",
+        "effective_date": "January 1, 2027",
+        "key_numbers": [
+          "No. 3822-1",
+          "60 mg"
+        ],
+        "action_required": "Patients with the relevant diagnosis can contact their medical facilities to receive subsidised medicines.",
+        "old_vs_new": "Before: Neuromuscular disease drugs were not covered under the reimbursement program → Now: Pyridostigmine bromide (60 mg) is included in the reimbursement program.",
+        "practical_example": "A patient diagnosed with Myasthenia gravis can receive Pyridostigmine bromide under the outpatient reimbursement program.",
+        "related_comparison": "Unlike draft proposals, this is an official approved ministerial order introducing direct additions."
+      },
+      "ru": {
+        "headline": "В перечень заболеваний и лекарств программы реимбурсации внесены дополнения",
+        "one_liner": "В программу компенсации расходов на лекарства при амбулаторном лечении добавлены новые препараты для лечения нервно-мышечных заболеваний.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Добавлена глава 13 по заболеваниям нервно-мышечного синапса и мышц.",
+          "Включен пиридостигмина бромид в таблетках (60 мг).",
+          "Установлено, что препарат назначается пациентам с диагнозом Myasthenia gravis и другими нарушениями нервно-мышечного синапса (G.70)."
+        ],
+        "who_affected": "Пациенты с диагнозом Myasthenia gravis и другими нарушениями нервно-мышечного синапса, а также медицинские учреждения.",
+        "effective_date": "С 1 января 2027 года",
+        "key_numbers": [
+          "№ 3822-1",
+          "60 мг"
+        ],
+        "action_required": "Пациентам с соответствующим диагнозом следует обратиться в свои медицинские учреждения для получения льготных лекарств.",
+        "old_vs_new": "Было: Препараты для нервно-мышечных заболеваний не входили в программу реимбурсации → Стало: Пиридостигмина бромид (60 мг) включен в программу реимбурсации.",
+        "practical_example": "Пациент с диагнозом Myasthenia gravis сможет получить пиридостигмина бромид в рамках программы амбулаторной реимбурсации.",
+        "related_comparison": "В отличие от проектов об отмене актов, данный документ является утвержденным приказом, расширяющим льготный перечень."
+      }
+    },
+    {
+      "doc_id": "-8696864",
+      "doc_number": "O‘RQ-1212",
+      "doc_type": "Oʻzbekiston Respublikasining Qonuni",
+      "title": "Harbiy xizmatchilarning (xodimlarning) va ular oila aʼzolarining davlat pensiya taʼminoti toʻgʻrisida",
+      "adopted_date": "28.12.2026",
+      "effective_date": "01.01.2027",
+      "importance": 5,
+      "sector": "ijtimoiy",
+      "secondary_sectors": [],
+      "tags": [
+        "ijtimoiy",
+        "lexuz"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8696864",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8696864",
+      "telegraph_en_url": "https://telegra.ph/ORQ-1212-Harbiy-xizmatchilarning-xodimlarning-va-ular-oila-aʼzolarining-davlat-pensiya-taʼminoti-toʻgʻrisida-12-29",
+      "telegraph_ru_url": "https://telegra.ph/ORQ-1212-Harbiy-xizmatchilarning-xodimlarning-va-ular-oila-aʼzolarining-davlat-pensiya-taʼminoti-toʻgʻrisida-12-29-2",
+      "telegram_message_id": 97,
+      "telegram_url": "https://t.me/lextahlil/97",
+      "published_at": "2026-12-29T12:00:35+00:00",
+      "is_fallback": true,
+      "uz": {
+        "headline": "Harbiy xizmatchilarning (xodimlarning) va ular oila aʼzolarining davlat pensiya taʼminoti toʻgʻrisida",
+        "one_liner": "Oʻzbekiston Respublikasining Qonuni №O‘RQ-1212. Qabul qilingan sana 28.12.2026. Kuchga kirish sanasi 01.01.2027",
+        "change_type": "info",
+        "what_changed": [
+          "Oʻzbekiston Respublikasining Qonuni №O‘RQ-1212. Qabul qilingan sana 28.12.2026. Kuchga kirish sanasi 01.01.2027"
+        ],
+        "who_affected": "Hujjat doirasidagi shaxslar va tashkilotlar",
+        "effective_date": "01.01.2027",
+        "key_numbers": [],
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
+      },
+      "en": {
+        "headline": "Harbiy xizmatchilarning (xodimlarning) va ular oila aʼzolarining davlat pensiya taʼminoti toʻgʻrisida",
+        "one_liner": "Oʻzbekiston Respublikasining Qonuni №O‘RQ-1212. Qabul qilingan sana 28.12.2026. Kuchga kirish sanasi 01.01.2027",
+        "change_type": "info",
+        "what_changed": [
+          "Official document published on lex.uz. Open the official link below for full details."
+        ],
+        "who_affected": "Entities and citizens covered by the act",
+        "effective_date": "01.01.2027",
+        "key_numbers": [],
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
+      },
+      "ru": {
+        "headline": "Harbiy xizmatchilarning (xodimlarning) va ular oila aʼzolarining davlat pensiya taʼminoti toʻgʻrisida",
+        "one_liner": "Oʻzbekiston Respublikasining Qonuni №O‘RQ-1212. Qabul qilingan sana 28.12.2026. Kuchga kirish sanasi 01.01.2027",
+        "change_type": "info",
+        "what_changed": [
+          "Официальный документ опубликован на lex.uz. Откройте ссылку ниже для подробностей."
+        ],
+        "who_affected": "Лица и организации, на которых распространяется акт",
+        "effective_date": "01.01.2027",
+        "key_numbers": [],
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
+      }
+    },
+    {
+      "doc_id": "8697408",
+      "doc_number": "",
+      "doc_type": "Oʻzbekiston Respublikasi Markaziy banki boshqaruvining qarori рег",
+      "title": "Bank faoliyatiga ruxsat berish tartibi va shartlari toʻgʻrisidagi nizomga oʻzgartirish va qoʻshimchalar kiritish haqida",
+      "adopted_date": "28.12.2026",
+      "effective_date": "29.12.2026",
+      "importance": 8,
+      "sector": "bank",
+      "secondary_sectors": [
+        "biznes"
+      ],
+      "tags": [
+        "bank",
+        "biznes",
+        "markaziybank",
+        "banklitsenziyasi",
+        "biznesreja",
+        "prudensialnormativlar",
+        "islomiymoliya"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8697408",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/8697408",
+      "telegraph_en_url": "https://telegra.ph/Procedures-for-bank-authorization-and-business-plan-evaluation-strengthened-12-29",
+      "telegraph_ru_url": "https://telegra.ph/Uzhestochen-poryadok-vydachi-razreshenij-na-bankovskuyu-deyatelnost-i-ocenki-biznes-planov-12-29",
+      "telegram_message_id": 96,
+      "telegram_url": "https://t.me/lextahlil/96",
+      "published_at": "2026-12-29T12:00:03+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Bank faoliyatiga ruxsat berish va biznes-rejalarni baholash tartibi kuchaytirildi",
+        "one_liner": "Yangi bank ochish yoki aksiyalarini sotib olishda asosiy va salbiy ssenariylar boʻyicha biznes-reja taqdim etish hamda dastlabki maslahat olish tartibi joriy etildi.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Bankni tashkil etishga dastlabki ruxsatnoma olishdan oldin Markaziy bankdan ariza topshirish oldi maslahatini (pre-application support) olish imkoniyati yaratildi.",
+          "Bank faoliyatining dastlabki uch yili uchun asosiy va salbiy ssenariylarda prudensial normativlarni bajarishni taʼminlash talabi kuchaytirildi.",
+          "Biznes-rejalarning haqiqatga yaqinligi, daromadlar diversifikatsiyasi va tavakkalchiliklarni baholash boʻyicha 11 ta aniq mezon belgilandi.",
+          "Bank aksiyalarining 50 foizidan ortigʻiga egalik qilishni koʻzlagan potensial oluvchilar uchun yangi talablar va 3 yillik biznes-reja topshirish majburiyati kiritildi."
+        ],
+        "who_affected": "Tijorat banklarini taʼsis etishni rejalashtirayotgan shaxslar, bank aksiyalarining 50 foizidan ortigʻini sotib olmoqchi boʻlgan potensial oluvchilar va amaldagi tijorat banklari.",
+        "effective_date": "29.12.2026",
+        "key_numbers": [
+          "15 ish kuni (ariza topshirish oldi maslahatini koʻrib chiqish muddati)",
+          "3 yil (biznes-reja prognoz davri)",
+          "5 foiz (hal qiluvchi egalik chegarasi)"
+        ],
+        "action_required": "Yangi bank ochish yoki bank aksiyalarini sotib olishni rejalashtirayotgan investorlar Markaziy bankning yangilangan talablariga muvofiq asosiy va salbiy ssenariylarni oʻz ichiga olgan biznes-rejani tayyorlashlari kerak.",
+        "old_vs_new": "Avval: Biznes-rejalarni baholash va litsenziyalash jarayonida faqat umumiy talablar mavjud boʻlib, salbiy ssenariylar va batafsil mezonlar toʻliq tartibga solinmagan edi. → Endi: Bank faoliyatini boshlashda asosiy va salbiy ssenariylar boʻyicha aniq 11 ta mezon asosida baholash hamda dastlabki maslahat olish tartibi qatʼiy belgilandi.",
+        "practical_example": "Tadbirkorlar guruhi yangi bank ochishga qaror qilsa, hujjat topshirishdan oldin Markaziy bankdan 15 ish kuni ichida pre-application support olib, keyinchalik 3 yillik biznes-rejasida salbiy ssenariy sharoitida ham prudensial normativlarni bajarishini isbotlab berishi shart.",
+        "related_comparison": "Mazkur qaror avvalgi kiberxavfsizlik auditi va Face-ID talablarini joriy etgan hujjatlar mantiqiy davomi boʻlib, bank bozoriga kirish bosqichidagi prudensial nazoratni yanada kuchaytiradi."
+      },
+      "en": {
+        "headline": "Procedures for bank authorization and business plan evaluation strengthened",
+        "one_liner": "New rules introduce pre-application consultations and mandatory stress-test scenarios (base and adverse) for business plans when establishing or acquiring banks.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Introduced pre-application support (consultations) with the Central Bank before applying for preliminary authorization to establish a bank.",
+          "Strengthened requirements to comply with prudential norms under both base and adverse scenarios for the first three years of operations.",
+          "Established 11 clear criteria for evaluating business plans, including realism, risk management, and income diversification.",
+          "Mandated potential investors acquiring more than 50% of bank shares to submit a 3-year business plan aligned with the new criteria."
+        ],
+        "who_affected": "Founders of new commercial banks, potential investors acquiring over 50% of bank shares, and existing commercial banks.",
+        "effective_date": "29.12.2026",
+        "key_numbers": [
+          "15 working days (review period for pre-application support)",
+          "3 years (business plan forecast period)",
+          "5 percent (threshold for decisive ownership)"
+        ],
+        "action_required": "Investors planning to establish a bank or acquire a controlling stake must prepare detailed business plans incorporating base and adverse scenarios according to the updated requirements.",
+        "old_vs_new": "Before: Business plan evaluations lacked granular adverse-scenario stress testing and formal pre-application consultation mechanisms. → Now: Strict evaluation criteria including base and adverse economic scenarios and pre-application support are officially mandated.",
+        "practical_example": "If an investor group plans to open a bank, they must first request a pre-application consultation reviewed within 15 working days and submit a 3-year business plan proving compliance with prudential norms under adverse market conditions.",
+        "related_comparison": "This regulation builds upon previous banking sector updates by tightening prudential entry barriers and risk management standards."
+      },
+      "ru": {
+        "headline": "Ужесточен порядок выдачи разрешений на банковскую деятельность и оценки бизнес-планов",
+        "one_liner": "Введены предварительные консультации и обязательное моделирование базовых и неблагоприятных сценариев в бизнес-планах при создании или приобретении банков.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Предусмотрена возможность получения предварительной консультации (pre-application support) в Центральном банке до подачи заявки на предварительное разрешение.",
+          "Ужесточены требования по соблюдению пруденциальных нормативов в рамках базового и неблагоприятного сценариев на первые три года деятельности банка.",
+          "Установлено 11 четких критериев оценки бизнес-планов, включая реалистичность прогнозов, управление рисками и диверсификацию доходов.",
+          "Инвесторы, приобретающие более 50% акций банка, обязаны предоставлять трехлетний бизнес-план с учетом стресс-тестирования."
+        ],
+        "who_affected": "Учредители новых коммерческих банков, потенциальные инвесторы, приобретающие более 50% акций банка, а также действующие коммерческие банки.",
+        "effective_date": "29.12.2026",
+        "key_numbers": [
+          "15 рабочих дней (срок рассмотрения запроса на консультацию)",
+          "3 года (период прогнозирования бизнес-плана)",
+          "5 процентов (порог решающего участия)"
+        ],
+        "action_required": "Инвесторам, планирующим открытие банка или покупку контрольного пакета акций, необходимо подготовить бизнес-план с расчетами по базовому и неблагоприятному сценариям в соответствии с новыми требованиями.",
+        "old_vs_new": "Было: Оценка бизнес-планов регулировалась общими нормами без детальных требований к стресс-тестированию сценариев и официальных предлицензионных консультаций. → Стало: Введены четкие критерии оценки бизнес-моделей с моделированием неблагоприятных макроэкономических условий и механизм предварительных консультаций.",
+        "practical_example": "Группа инвесторов перед созданием банка должна запросить предварительную консультацию ЦБ, которая рассматривается до 15 рабочих дней, и обосновать способность банка соблюдать нормативы при ухудшении рыночных условий.",
+        "related_comparison": "Данное постановление продолжает политику усиления пруденциального контроля и требований к корпоративному управлению в банковском секторе."
+      }
+    },
+    {
+      "doc_id": "-8697079",
+      "doc_number": "PF-282",
+      "doc_type": "Oʻzbekiston Respublikasi Prezidentining Farmoni",
+      "title": "Tashqi mehnat migratsiyasi sohasida islohotlarni izchil davom ettirish chora-tadbirlari toʻgʻrisida",
+      "adopted_date": "28.12.2026",
+      "effective_date": "29.12.2026",
+      "importance": 7,
+      "sector": "mehnat",
+      "secondary_sectors": [
+        "davlat"
+      ],
+      "tags": [
+        "mehnat",
+        "davlat",
+        "migratsiya",
+        "tashqimehnatmigratsiyasi",
+        "prezidentfarmoni"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8697079",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8697079",
+      "telegraph_en_url": "https://telegra.ph/PF-282-Measures-to-consistently-continue-reforms-in-the-field-of-external-labor-migration-12-29",
+      "telegraph_ru_url": "https://telegra.ph/PF-282-Mery-po-posledovatelnomu-prodolzheniyu-reform-v-sfere-vneshnej-trudovoj-migracii-12-29",
+      "telegram_message_id": 92,
+      "telegram_url": "https://t.me/lextahlil/92",
+      "published_at": "2026-12-29T11:59:43+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Tashqi mehnat migratsiyasi sohasida islohotlarni davom ettirish chora-tadbirlari",
+        "one_liner": "Tashqi mehnat migratsiyasi sohasidagi islohotlarni izchil davom ettirishga qaratilgan Prezident farmoni qabul qilindi.",
+        "change_type": "new",
+        "what_changed": [
+          "Tashqi mehnat migratsiyasi sohasida islohotlarni izchil davom ettirish chora-tadbirlari belgilandi."
+        ],
+        "who_affected": "Tashqi mehnat migratsiyasi sohasidagi mutasaddi idoralar va migrantlar",
+        "effective_date": "29.12.2026",
+        "key_numbers": [],
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": "Mazkur hujjat oldingi mehnat va idoraviy hujjatlarga o'zgartirish kiritishga oid qoidalardan farqli ravishda tashqi mehnat migratsiyasi sohasidagi islohotlarni davom ettirishga bag'ishlangan."
+      },
+      "en": {
+        "headline": "Measures to consistently continue reforms in the field of external labor migration",
+        "one_liner": "A Presidential Decree aimed at consistently continuing reforms in the field of external labor migration was adopted.",
+        "change_type": "new",
+        "what_changed": [
+          "Measures for the consistent continuation of reforms in the field of external labor migration were defined."
+        ],
+        "who_affected": "Responsible agencies in the field of external labor migration and migrants",
+        "effective_date": "29.12.2026",
+        "key_numbers": [],
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": "Unlike previous documents related to amending labor regulations, this decree focuses on continuing reforms in external labor migration."
+      },
+      "ru": {
+        "headline": "Меры по последовательному продолжению реформ в сфере внешней трудовой миграции",
+        "one_liner": "Принят Указ Президента, направленный на последовательное продолжение реформ в сфере внешней трудовой миграции.",
+        "change_type": "new",
+        "what_changed": [
+          "Определены меры по последовательному продолжению реформ в сфере внешней трудовой миграции."
+        ],
+        "who_affected": "Ответственные ведомства в сфере внешней трудовой миграции и мигранты",
+        "effective_date": "29.12.2026",
+        "key_numbers": [],
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": "В отличие от прежних документов о внесении изменений в правила охраны труда, данный указ посвящен продолжению реформ во внешней трудовой миграции."
+      }
+    },
+    {
+      "doc_id": "-8697052",
+      "doc_number": "PQ-443",
+      "doc_type": "Oʻzbekiston Respublikasi Prezidentining qarori",
+      "title": "Xalqaro shartnomani tasdiqlash toʻgʻrisida",
+      "adopted_date": "28.12.2026",
+      "effective_date": "29.12.2026",
+      "importance": 6,
+      "sector": "mehnat",
+      "secondary_sectors": [
+        "xalqaro",
+        "davlat"
+      ],
+      "tags": [
+        "mehnat",
+        "xalqaro",
+        "davlat",
+        "migratsiya",
+        "belarusiya",
+        "ishgajoylashtirish",
+        "xalqaroshartnoma"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8697052",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8697052",
+      "telegraph_en_url": "https://telegra.ph/PQ-443-Agreement-on-temporary-labor-activities-between-Uzbekistan-and-Belarus-approved-12-29",
+      "telegraph_ru_url": "https://telegra.ph/PQ-443-Utverzhden-mezhdunarodnyj-dogovor-o-vremennoj-trudovoj-deyatelnosti-mezhdu-Uzbekistanom-i-Belarusyu-12-29",
+      "telegram_message_id": 90,
+      "telegram_url": "https://t.me/lextahlil/90",
+      "published_at": "2026-12-29T11:59:33+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Oʻzbekiston va Belarusiya oʻrtasidagi vaqtinchalik mehnat faoliyati toʻgʻrisidagi bitim tasdiqlandi",
+        "one_liner": "2026-yil 9-iyulda Minsk shahrida imzolangan Oʻzbekiston fuqarolarini Belarusiya hududida vaqtinchalik mehnat faoliyatiga jalb qilish toʻgʻrisidagi xalqaro shartnoma tasdiqlandi.",
+        "change_type": "new",
+        "what_changed": [
+          "2026-yil 9-iyulda Minsk shahrida imzolangan Oʻzbekiston va Belarusiya hukumatlari oʻrtasidagi vaqtinchalik mehnat faoliyati toʻgʻrisidagi bitim tasdiqlandi.",
+          "Migratsiya agentligi ushbu xalqaro shartnomani amalga oshirish uchun masʼul boʻlgan vakolatli organ etib belgilandi.",
+          "Tashqi ishlar vazirligiga davlat ichki tartib-taomillari bajarilganligi va vakolatli organ toʻgʻrisida Belarus tomoniga bildirishnoma yuborish vazifasi yuklatildi."
+        ],
+        "who_affected": "Belarusiya Respublikasida vaqtinchalik mehnat faoliyatini amalga oshirmoqchi boʻlgan Oʻzbekiston Respublikasi fuqarolari va tegishli davlat idoralari.",
+        "effective_date": "29.12.2026",
+        "key_numbers": [],
+        "action_required": "Belarusiya hududida vaqtinchalik mehnat faoliyatini amalga oshirishni rejalashtirgan fuqarolar Migratsiya agentligiga murojaat qilishlari mumkin.",
+        "old_vs_new": "",
+        "practical_example": "Oʻzbekiston fuqarosi Belarusiya hududida tashkillashtirilgan holda vaqtinchalik ishga joylashish uchun Migratsiya agentligi orqali belgilangan tartibda murojaat qilishi mumkin.",
+        "related_comparison": ""
+      },
+      "en": {
+        "headline": "Agreement on temporary labor activities between Uzbekistan and Belarus approved",
+        "one_liner": "The international agreement on the organized recruitment and employment of citizens of Uzbekistan for temporary labor activities in Belarus, signed in Minsk on July 9, 2026, has been approved.",
+        "change_type": "new",
+        "what_changed": [
+          "The intergovernmental agreement on temporary labor activities between Uzbekistan and Belarus, signed on July 9, 2026, in Minsk, was approved.",
+          "The Migration Agency was designated as the authorized body responsible for implementing this international agreement.",
+          "The Ministry of Foreign Affairs was instructed to send a notification to the Belarusian side regarding the completion of internal state procedures and the authorized body."
+        ],
+        "who_affected": "Citizens of Uzbekistan planning to engage in temporary labor activities in Belarus and relevant state authorities.",
+        "effective_date": "29.12.2026",
+        "key_numbers": [],
+        "action_required": "Citizens planning to work temporarily in Belarus should contact the Migration Agency for organized placement.",
+        "old_vs_new": "",
+        "practical_example": "A citizen of Uzbekistan can apply through the Migration Agency for organized and legal temporary employment in Belarus.",
+        "related_comparison": ""
+      },
+      "ru": {
+        "headline": "Утвержден международный договор о временной трудовой деятельности между Узбекистаном и Беларусью",
+        "one_liner": "Утверждено соглашение между правительствами Узбекистана и Беларуси об организованном наборе и трудоустройстве граждан Узбекистана для осуществления временной трудовой деятельности в Беларуси, подписанное 9 июля 2026 года в Минске.",
+        "change_type": "new",
+        "what_changed": [
+          "Утверждено соглашение между правительствами Узбекистана и Беларуси о временной трудовой деятельности граждан в Беларуси, подписанное 9 июля 2026 года в Минске.",
+          "Агентство миграции определено уполномоченным органом, ответственным за реализацию данного международного договора.",
+          "Министерству иностранных дел поручено направить белорусской стороне уведомление о выполнении внутригосударственных процедур."
+        ],
+        "who_affected": "Граждане Республики Узбекистан, планирующие осуществлять временную трудовую деятельность в Республике Беларусь, и профильные ведомства.",
+        "effective_date": "29.12.2026",
+        "key_numbers": [],
+        "action_required": "Гражданам, желающим осуществлять временную трудовую деятельность в Беларуси, следует обращаться в Агентство миграции.",
+        "old_vs_new": "",
+        "practical_example": "Гражданин Узбекистана может обратиться в Агентство миграции для организованного выезда и временного трудоустройства на территории Беларуси.",
+        "related_comparison": ""
+      }
+    },
+    {
+      "doc_id": "-8696933",
+      "doc_number": "703",
+      "doc_type": "Oʻzbekiston Respublikasi Vazirlar Mahkamasining qarori",
+      "title": "Sanoat kooperatsiyasini rivojlantirish davlat maqsadli jamgʻarmasi, uning mablagʻlari hisobidan tadbirkorlik subyektlarining loyihalarini tijorat banklari orqali moliyalashtirish va tadbirkorlarga subsidiyalar ajratish, shuningdek, yangi raqobatbardosh mahsulotlarni oʻzlashtirishda ishtirok etgan xodimlarni moddiy ragʻbatlantirish tartiblari toʻgʻrisidagi nizomlarni tasdiqlash haqida",
+      "adopted_date": "28.12.2026",
+      "effective_date": "29.12.2026",
+      "importance": 5,
+      "sector": "biznes",
+      "secondary_sectors": [],
+      "tags": [
+        "biznes",
+        "lexuz"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8696933",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8696933",
+      "telegraph_en_url": "https://telegra.ph/703-Sanoat-kooperatsiyasini-rivojlantirish-davlat-maqsadli-jamgʻarmasi-uning-mablagʻlari-hisobidan-tadbirkorlik-subyektlarining--12-29",
+      "telegraph_ru_url": "https://telegra.ph/703-Sanoat-kooperatsiyasini-rivojlantirish-davlat-maqsadli-jamgʻarmasi-uning-mablagʻlari-hisobidan-tadbirkorlik-subyektlarining--12-29-2",
+      "telegram_message_id": 89,
+      "telegram_url": "https://t.me/lextahlil/89",
+      "published_at": "2026-12-29T11:59:25+00:00",
+      "is_fallback": true,
+      "uz": {
+        "headline": "Sanoat kooperatsiyasini rivojlantirish davlat maqsadli jamgʻarmasi, uning mablagʻlari hisobidan tadbirkorlik subyektlarining loyihalarini tijorat banklari orqali moliyalashtirish va tadbirkorlarga subsidiyalar ajratish, shuningdek, yangi raqobatbardosh mahsulotlarni oʻzlashtirishda ishtirok etgan xodimlarni moddiy ragʻbatlantirish tartiblari toʻgʻrisidagi nizomlarni tasdiqlash haqida",
+        "one_liner": "Oʻzbekiston Respublikasi Vazirlar Mahkamasining qarori №703. Qabul qilingan sana 28.12.2026. Kuchga kirish sanasi 29.12.2026",
+        "change_type": "info",
+        "what_changed": [
+          "Oʻzbekiston Respublikasi Vazirlar Mahkamasining qarori №703. Qabul qilingan sana 28.12.2026. Kuchga kirish sanasi 29.12.2026"
+        ],
+        "who_affected": "Hujjat doirasidagi shaxslar va tashkilotlar",
+        "effective_date": "29.12.2026",
+        "key_numbers": [],
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
+      },
+      "en": {
+        "headline": "Sanoat kooperatsiyasini rivojlantirish davlat maqsadli jamgʻarmasi, uning mablagʻlari hisobidan tadbirkorlik subyektlarining loyihalarini tijorat banklari orqali moliyalashtirish va tadbirkorlarga subsidiyalar ajratish, shuningdek, yangi raqobatbardosh mahsulotlarni oʻzlashtirishda ishtirok etgan xodimlarni moddiy ragʻbatlantirish tartiblari toʻgʻrisidagi nizomlarni tasdiqlash haqida",
+        "one_liner": "Oʻzbekiston Respublikasi Vazirlar Mahkamasining qarori №703. Qabul qilingan sana 28.12.2026. Kuchga kirish sanasi 29.12.2026",
+        "change_type": "info",
+        "what_changed": [
+          "Official document published on lex.uz. Open the official link below for full details."
+        ],
+        "who_affected": "Entities and citizens covered by the act",
+        "effective_date": "29.12.2026",
+        "key_numbers": [],
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
+      },
+      "ru": {
+        "headline": "Sanoat kooperatsiyasini rivojlantirish davlat maqsadli jamgʻarmasi, uning mablagʻlari hisobidan tadbirkorlik subyektlarining loyihalarini tijorat banklari orqali moliyalashtirish va tadbirkorlarga subsidiyalar ajratish, shuningdek, yangi raqobatbardosh mahsulotlarni oʻzlashtirishda ishtirok etgan xodimlarni moddiy ragʻbatlantirish tartiblari toʻgʻrisidagi nizomlarni tasdiqlash haqida",
+        "one_liner": "Oʻzbekiston Respublikasi Vazirlar Mahkamasining qarori №703. Qabul qilingan sana 28.12.2026. Kuchga kirish sanasi 29.12.2026",
+        "change_type": "info",
+        "what_changed": [
+          "Официальный документ опубликован на lex.uz. Откройте ссылку ниже для подробностей."
+        ],
+        "who_affected": "Лица и организации, на которых распространяется акт",
+        "effective_date": "29.12.2026",
+        "key_numbers": [],
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
+      }
+    },
+    {
+      "doc_id": "8696877",
+      "doc_number": "",
+      "doc_type": "Oʻzbekiston Respublikasi kambagʻallikni qisqartirish va bandlik vazirining buyrugʻi рег",
+      "title": "Oʻzbekiston Respublikasi Kambagʻallikni qisqartirish va bandlik vazirligi tomonidan qabul qilingan ayrim idoraviy normativ-huquqiy hujjatlarga oʻzgartirishlar kiritish toʻgʻrisida",
+      "adopted_date": "26.12.2026",
+      "effective_date": "29.12.2026",
+      "importance": 7,
+      "sector": "mehnat",
+      "secondary_sectors": [
+        "biznes"
+      ],
+      "tags": [
+        "mehnat",
+        "biznes",
+        "mehnatnimuhofazaqilish",
+        "baxtsizhodisa",
+        "ishlabchiqarish",
+        "vazirlikbuyrugi"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8696877",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/8696877",
+      "telegraph_en_url": "https://telegra.ph/References-in-occupational-safety-rules-updated-12-29",
+      "telegraph_ru_url": "https://telegra.ph/Obnovleny-ssylki-v-pravilah-ohrany-truda-12-29",
+      "telegram_message_id": 88,
+      "telegram_url": "https://t.me/lextahlil/88",
+      "published_at": "2026-12-29T11:59:10+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Mehnatni muhofaza qilish qoidalaridagi havolalar yangilandi",
+        "one_liner": "Ayrim tarmoqlardagi mehnatni muhofaza qilish qoidalarida baxtsiz hodisalarni tekshirish bo'yicha eskirgan havolalar yangi hukumat qaroriga muvofiqlashtirildi.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Vino, spirt, farmatsevtika va boshqa ko'plab tarmoqlar bo'yicha mehnatni muhofaza qilish qoidalariga o'zgartirish kiritildi.",
+          "Qoidalardagi 1997-yil 6-iyundagi 286-sonli qarorga havolalar olib tashlandi.",
+          "Barcha qoidalar Vazirlar Mahkamasining 2026-yil 22-sentabrdagi 505-son qaroriga muvofiqlashtirildi."
+        ],
+        "who_affected": "Ishlab chiqarish korxonalari, xodimlar va mehnatni muhofaza qilish xizmatlari.",
+        "effective_date": "29.12.2026",
+        "key_numbers": [
+          "4005",
+          "505",
+          "2026"
+        ],
+        "action_required": "Korxonalar o'zlarining ichki yo'riqnomalari va mehnatni muhofaza qilish hujjatlaridagi havolalarni yangi tartibga muvofiq tekshirib chiqishi lozim.",
+        "old_vs_new": "Avval: Mehnatni muhofaza qilish qoidalarida 1997-yil 6-iyundagi 286-sonli qaror eslatib o'tilgan edi → Endi: Vazirlar Mahkamasining 2026-yil 22-sentabrdagi 505-sonli qarori ko'rsatildi.",
+        "practical_example": "Ishlab chiqarish korxonasida baxtsiz hodisa ro'y berganda, endilikda 1997-yildagi eskirgan nizom emas, balki 2026-yilgi 505-sonli qaror bilan tasdiqlangan yangi tartib qo'llaniladi.",
+        "related_comparison": "Ushbu hujjat bazadagi boshqa idoraviy o'zgarishlar kabi amaldagi qonunchilik hujjatlarini o'zaro muvofiqlashtirish maqsadida qabul qilingan."
+      },
+      "en": {
+        "headline": "References in occupational safety rules updated",
+        "one_liner": "Outdated references regarding accident investigations in occupational safety rules for various sectors have been harmonized with the new government resolution.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Amendments were made to occupational safety rules for wine, alcohol, pharmaceutical, and other industrial sectors.",
+          "References to the previous Cabinet of Ministers resolution No. 286 dated June 6, 1997, were removed.",
+          "All rules were aligned with Cabinet of Ministers resolution No. 505 dated September 22, 2026."
+        ],
+        "who_affected": "Industrial enterprises, employees, and occupational safety services.",
+        "effective_date": "29.12.2026",
+        "key_numbers": [
+          "4005",
+          "505",
+          "2026"
+        ],
+        "action_required": "Enterprises should review internal instructions and occupational safety documentation to update references according to the new procedure.",
+        "old_vs_new": "Before: Occupational safety rules referred to resolution No. 286 of June 6, 1997 -> Now: Rules refer to Cabinet of Ministers resolution No. 505 of September 22, 2026.",
+        "practical_example": "In case of an industrial accident, enterprises will now follow the new procedure approved by resolution No. 505 of 2026 instead of the outdated 1997 regulations.",
+        "related_comparison": "Like other departmental changes in the database, this document aims to harmonize regulatory acts with current legislation."
+      },
+      "ru": {
+        "headline": "Обновлены ссылки в правилах охраны труда",
+        "one_liner": "Устаревшие ссылки на расследование несчастных случаев в правилах охраны труда различных отраслей приведены в соответствие с новым постановлением правительства.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Внесены изменения в правила охраны труда для работников винодельческой, спиртовой, фармацевтической и других отраслей промышленности.",
+          "Исключены ссылки на прежнее постановление от 6 июня 1997 года за № 286.",
+          "Все правила приведены в соответствие с постановлением Кабинета Министров от 22 сентября 2026 года № 505."
+        ],
+        "who_affected": "Промышленные предприятия, работники и службы охраны труда.",
+        "effective_date": "29.12.2026",
+        "key_numbers": [
+          "4005",
+          "505",
+          "2026"
+        ],
+        "action_required": "Предприятиям необходимо проверить внутренние инструкции и документацию по охране труда для актуализации ссылок.",
+        "old_vs_new": "Было: В правилах охраны труда упоминалось постановление от 6 июня 1997 года № 286 -> Стало: Указано постановление Кабинета Министров от 22 сентября 2026 года № 505.",
+        "practical_example": "При возникновении несчастного случая на производстве теперь применяется новый порядок, утвержденный постановлением № 505 от 2026 года, вместо устаревшего положения 1997 года.",
+        "related_comparison": "Данный документ, как и другие ведомственные изменения в базе, направлен на приведение подзаконных актов в соответствие с действующим законодательством."
+      }
+    },
+    {
+      "doc_id": "8696850",
+      "doc_number": "",
+      "doc_type": "Oʻzbekiston Respublikasi Turizm qoʻmitasining qarori рег",
+      "title": "Turizm tashrif obyektlarida gidlar (gid-tarjimonlar) tomonidan identifikatsiya kartalaridan (beyjiklardan) foydalanish hamda ularning mavjudligini nazorat qilish tartibi toʻgʻrisidagi nizomni tasdiqlash haqida",
+      "adopted_date": "26.12.2026",
+      "effective_date": "29.12.2026",
+      "importance": 7,
+      "sector": "turizm",
+      "secondary_sectors": [
+        "davlat"
+      ],
+      "tags": [
+        "turizm",
+        "davlat",
+        "gid",
+        "beyjik",
+        "identifikatsiyakartasi",
+        "turizmqomitasi",
+        "ekskursiya"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8696850",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/8696850",
+      "telegraph_en_url": "https://telegra.ph/Rules-for-using-and-controlling-ID-cards-badges-for-tourist-guides-approved-12-29",
+      "telegraph_ru_url": "https://telegra.ph/Utverzhden-poryadok-ispolzovaniya-i-kontrolya-identifikacionnyh-kart-gidov-na-turisticheskih-obektah-12-29",
+      "telegram_message_id": 85,
+      "telegram_url": "https://t.me/lextahlil/85",
+      "published_at": "2026-12-29T11:58:56+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Turizm obyektlarida gidlar uchun beyjik taqish va nazorat tartibi tasdiqlandi",
+        "one_liner": "Turizm tashrif obyektlarida gidlar va gid-tarjimonlarning identifikatsiya kartalaridan (beyjiklardan) foydalanish hamda ularning mavjudligini nazorat qilish tartibi belgilandi.",
+        "change_type": "new",
+        "what_changed": [
+          "Gidlar va gid-tarjimonlar turizm tashrif obyektlarida kasbiy vazifalarini bajarish vaqtida beyjikni ma'lumotlar va fotosurat koʻrinadigan qilib taqib yurishi shart.",
+          "Beyjiklar mavjudligi va ulardan foydalanish ustidan nazorat ichki ishlar organlarining transport va turizm obyektlarida xavfsizlikni taʼminlash boʻlinmalari xodimlari tomonidan amalga oshiriladi.",
+          "Beyjik yoʻqolgan yoki yaroqsiz holga kelgan taqdirda, gid uni Milliy turizm yagona platformasidan ariza bermasdan qayta yuklab olib chop etishi mumkin."
+        ],
+        "who_affected": "Gidlar, gid-tarjimonlar, turoperatorlar, turizm tashrif obyektlari ma'muriyatlari va ichki ishlar organlarining transport va turizm obyektlarida xavfsizlikni taʼminlash boʻlinmalari.",
+        "effective_date": "29.12.2026",
+        "key_numbers": [
+          "3999-son (Adliya vazirligida davlat roʻyxatidan oʻtkazilgan raqam)"
+        ],
+        "action_required": "Gidlar oʻz kasbiy faoliyatida beyjikni koʻrinadigan qilib taqib yurishi, uning yoʻqolgan holatida esa Yagona platformadan qayta yuklab olishi lozim.",
+        "old_vs_new": "",
+        "practical_example": "Gid turizm obyektida ekskursiya oʻtkazayotganda ichki ishlar xodimi uning beyjigini koʻrsatishni talab qilishi mumkin. Agar beyjik yuzasida ma'lumotlar koʻrinib tursa va reyestrda tasdiqlansa, ekskursiya toʻxtatilmasdan davom ettiriladi.",
+        "related_comparison": "Mazkur hujjat turizm sohasidagi xizmatlarni tartibga solishga qaratilgan boʻlib, boshqa tarmoqlardagi (masalan, bojxona yoki mehnatni muhofaza qilish) yangi tartiblardan farqli oʻlaroq, toʻgʻridan-toʻgʻri gidlar faoliyatiga taalluqlidir."
+      },
+      "en": {
+        "headline": "Rules for using and controlling ID cards (badges) for tourist guides approved",
+        "one_liner": "The procedure for the use of identification cards (badges) by guides and interpreters at tourist sites and control over their presence has been established.",
+        "change_type": "new",
+        "what_changed": [
+          "Guides and interpreters must wear their ID badges visibly showing their data and photo while performing professional duties at tourist sites.",
+          "Control over the presence and use of badges is carried out by internal affairs officers ensuring safety at transport and tourism facilities.",
+          "If a badge is lost or damaged, the guide can re-download and print it from the National Tourism Single Platform without filing an application."
+        ],
+        "who_affected": "Guides, tour guides, tour operators, tourist site administrations, and internal affairs security units.",
+        "effective_date": "29.12.2026",
+        "key_numbers": [
+          "No. 3999 (State registration number)"
+        ],
+        "action_required": "Guides must visibly wear badges during tours and re-download them from the platform if necessary.",
+        "old_vs_new": "",
+        "practical_example": "During a tour, an officer may check the guide's badge. If valid and verified in the registry, the tour continues uninterrupted.",
+        "related_comparison": "Unlike customs or occupational safety regulations, this document specifically governs tourist guide activities."
+      },
+      "ru": {
+        "headline": "Утвержден порядок использования и контроля идентификационных карт гидов на туристических объектах",
+        "one_liner": "Установлен регламент использования бейджей гидами и переводцами на туристических объектах и порядок контроля их наличия.",
+        "change_type": "new",
+        "what_changed": [
+          "Гиды и гиды-переводчики обязаны носить бейджи на видном месте с отображением данных и фото во время работы на туристических объектах.",
+          "Контроль за наличием и использованием бейджей осуществляют сотрудники органов внутренних дел по обеспечению безопасности на транспорте и объектах туризма.",
+          "В случае утери или порчи бейджа гид может повторно скачать и распечатать его с Национальной единой туристической платформы без подачи заявления."
+        ],
+        "who_affected": "Гиды, гиды-переводчики, туроператоры, администрации туристических объектов и подразделения безопасности органов внутренних дел.",
+        "effective_date": "29.12.2026",
+        "key_numbers": [
+          "№ 3999 (Регистрационный номер Минюста)"
+        ],
+        "action_required": "Гиды должны носить бейджи во время проведения экскурсий и при необходимости скачивать их через единую платформу.",
+        "old_vs_new": "",
+        "practical_example": "При проведении экскурсии сотрудник внутренних дел может проверить наличие бейджа. Если данные подтверждены в реестре, экскурсия продолжается без остановки.",
+        "related_comparison": "В отличие от норм охраны труда или таможенных правил, данный документ регулирует именно сферу деятельности гидов."
+      }
+    },
     {
       "doc_id": "sud:54614",
       "doc_number": "54614",
