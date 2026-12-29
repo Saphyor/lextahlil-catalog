@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-28T21:21:01+00:00",
+  "generated_at": "2026-12-29T03:53:48+00:00",
   "channel": "@lextahlil",
   "channel_url": "https://t.me/lextahlil",
-  "total_documents": 63,
+  "total_documents": 64,
   "sectors": [
     {
       "code": "it",
@@ -130,7 +130,7 @@
       "uz": "Sud va advokatura",
       "en": "Courts & Bar",
       "ru": "Суд и адвокатура",
-      "count": 6
+      "count": 7
     },
     {
       "code": "jinoyat",
@@ -138,7 +138,7 @@
       "uz": "Jinoyat va JPK",
       "en": "Criminal Law & Procedure",
       "ru": "Уголовное право и УПК",
-      "count": 5
+      "count": 6
     },
     {
       "code": "prokuratura",
@@ -154,7 +154,7 @@
       "uz": "Kodekslar va nazariya",
       "en": "Codes & Legal Theory",
       "ru": "Кодексы и теория права",
-      "count": 12
+      "count": 13
     },
     {
       "code": "xalqaro",
@@ -174,12 +174,12 @@
     }
   ],
   "stats": {
-    "total": 63,
+    "total": 64,
     "lexuz_count": 61,
-    "official_count": 0,
+    "official_count": 1,
     "draft_count": 2,
     "high_impact_count": 29,
-    "last_7d_count": 63,
+    "last_7d_count": 64,
     "avg_importance": 7.1,
     "source_counts": [
       {
@@ -189,19 +189,115 @@
       {
         "label": "regulation.adliya.uz",
         "count": 2
+      },
+      {
+        "label": "Oliy sud",
+        "count": 1
       }
     ],
     "change_counts": {
+      "amendment": 17,
       "draft": 2,
       "new": 31,
       "info": 1,
-      "amendment": 16,
       "organizational": 11,
       "repeal": 2
     },
     "recent_numbers": []
   },
   "documents": [
+    {
+      "doc_id": "sud:54614",
+      "doc_number": "54614",
+      "doc_type": "Rasmiy axborot (Oliy sud)",
+      "title": "Yetkazilgan moddiy zarar qoplangani sababli ozodlikdan mahrum qilish jazosi axloq tuzatish ishlari jazosiga almashtirildi",
+      "adopted_date": "2026-12-28",
+      "effective_date": "2026-12-28",
+      "importance": 7,
+      "sector": "sud",
+      "secondary_sectors": [
+        "jinoyat",
+        "kodeks"
+      ],
+      "tags": [
+        "sud",
+        "jinoyat",
+        "kodeks",
+        "oliysud",
+        "firibgarlik",
+        "moddiyzarar",
+        "ozodlikdanmahrumqilish",
+        "axloqtuzatishishlari"
+      ],
+      "url_uz": "https://t.me/oliysuduz/54614",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "",
+      "telegraph_en_url": "",
+      "telegraph_ru_url": "",
+      "telegram_message_id": 82,
+      "telegram_url": "https://t.me/lextahlil/82",
+      "published_at": "2026-12-29T03:53:48+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Moddiy zarar qoplanganligi sababli ozodlikdan mahrum qilish jazosi yengillashtirildi",
+        "one_liner": "Jabrlanuvchiga yetkazilgan 170 million so‘m zarar to‘liq qoplangani tufayli taftish instansiyasi sud qarorini o‘zgartirib, mahkumni ozodlikdan mahrum qilish jazosidan ozod qildi va uni axloq tuzatish ishlariga almashtirdi.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Jabrlanuvchi E. Quvondiqovga yetkazilgan 170 million so‘m miqdoridagi moddiy zarar to‘liq qoplandi, bu esa sud tomonidan asosiy eʼtiborga olindi.",
+          "Taftish instansiyasi ajrimi bilan firibgarlik jinoyatini sodir etgan E. Roziqovga nisbatan tayinlangan ozodlikdan mahrum qilish jazosi axloq tuzatish ishlari jazosiga almashtirildi.",
+          "Mahkum E. Roziqov jazoni ijro etish muassasasidan ozod qilindi, bu esa yetkazilgan zararni qoplash mahkumlarga jazo yengilligini taqdim etishda muhim huquqiy omil ekanini ko‘rsatadi."
+        ],
+        "who_affected": "Sudlangan shaxslar, jabrlanuvchilar, huquq-tartibot organlari va sud tizimi amaliyotchilari.",
+        "effective_date": "2026-12-28",
+        "key_numbers": [
+          "170 million so'm"
+        ],
+        "action_required": "Jinoyat sodir etgan shaxslar tomonidan yetkazilgan zararni o‘z vaqtida qoplash jazo turini yengillashtirishda muhim huquqiy natija berishini inobatga olish zarur.",
+        "old_vs_new": "Avval: Jinoyat sodir etgan shaxsga nisbatan og‘irroq bo‘lgan ozodlikdan mahrum qilish jazosi tayinlangan edi → Endi: Yetkazilgan 170 million so‘m zarar to‘liq qoplangani inobatga olinib, ozodlikdan mahrum qilish jazosi axloq tuzatish ishlari jazosiga almashtirildi va mahkum ozod qilindi.",
+        "practical_example": "Agar ayblanuvchi jabrlanuvchiga yetkazilgan zararni to‘liq qoplasa, taftish sudi uni qattiq jazo muassasasidan ozod qilib, axloq tuzatish ishlariga almashtirishi mumkinligi ushbu amaliyotda yaqqol ko‘rindi.",
+        "related_comparison": "Mazkur xabar jazoni ijro etish muassasalari va sud amaliyotidagi o‘zgarishlarga doir bo‘lib, moddiy zararni qoplash mexanizmlarining amaldagi sud-tergov amaliyotidagi muhim taʼsirini ko‘rsatib beradi."
+      },
+      "en": {
+        "headline": "Imprisonment sentence commuted to corrective labor due to compensation for material damage",
+        "one_liner": "Due to the full compensation of 170 million soums of material damage caused to the victim, the cassation instance changed the court decision and released the convict from imprisonment.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Full compensation of 170 million soums in material damage to victim E. Kuvondikov was taken into account by the court.",
+          "The imprisonment sentence imposed on E. Rozikov, who committed fraud, was replaced with corrective labor by the ruling of the cassation instance.",
+          "Convict E. Rozikov was released from the penitentiary institution, demonstrating that compensating for damage is a crucial legal factor for sentence mitigation."
+        ],
+        "who_affected": "Convicts, victims, law enforcement agencies, and judicial practitioners.",
+        "effective_date": "2026-12-28",
+        "key_numbers": [
+          "170 million soums"
+        ],
+        "action_required": "It is necessary to consider that timely compensation of damage caused by criminal offenses can serve as an important legal ground for mitigating punishment.",
+        "old_vs_new": "Before: A stricter imprisonment sentence was imposed on the perpetrator → Now: Considering the full compensation of 170 million soums in damages, the imprisonment sentence was commuted to corrective labor and the convict was released.",
+        "practical_example": "If a defendant fully compensates the damage caused to the victim, the cassation court may release them from a strict penal institution and commute the sentence to corrective labor.",
+        "related_comparison": "This news reflects judicial practice regarding penal institutions and highlights the significant impact of damage compensation mechanisms in judicial proceedings."
+      },
+      "ru": {
+        "headline": "Наказание в виде лишения свободы заменено на исправительные работы в связи с возмещением материального ущерба",
+        "one_liner": "В связи с полным возмещением материального ущерба потерпевшему в размере 170 млн сумов кассационная инстанция изменила судебное решение и освободила осужденного от лишения свободы.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Суд принял во внимание полное возмещение материального ущерба потерпевшему Э. Кувондикову в размере 170 миллионов сумов.",
+          "Определением кассационной инстанции назначенное Э. Розикову, совершившему мошенничество, наказание в виде лишения свободы было заменено на исправительные работы.",
+          "Осужденный Э. Розиков был освобожден из учреждения по исполнению наказания, что демонстрирует важность возмещения ущерба для смягчения наказания."
+        ],
+        "who_affected": "Осужденные, потерпевшие, правоохранительные органы и судебные практикующие юристы.",
+        "effective_date": "2026-12-28",
+        "key_numbers": [
+          "170 миллионов сумов"
+        ],
+        "action_required": "Следует учитывать, что своевременное возмещение причиненного преступлением ущерба может стать важным правовым основанием для смягчения наказания.",
+        "old_vs_new": "Было: К виновному было применено более строгое наказание в виде лишения свободы → Стало: Учитывая полное возмещение ущерба в размере 170 миллионов сумов, лишение свободы заменено на исправительные работы, и осужденный освобожден.",
+        "practical_example": "Если подсудимый полностью возмещает ущерб, причиненный потерпевшему, кассационный суд может освободить его из исправительного учреждения и заменить наказание на исправительные работы.",
+        "related_comparison": "Данное сообщение отражает судебную практику в отношении учреждений по исполнению наказаний и подчеркивает значительное влияние механизмов возмещения ущерба в судебных процессах."
+      }
+    },
     {
       "doc_id": "reg:12062",
       "doc_number": "12062",
