@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-30T01:10:58+00:00",
+  "generated_at": "2026-12-30T08:16:59+00:00",
   "channel": "@lextahlil",
   "channel_url": "https://t.me/lextahlil",
-  "total_documents": 78,
+  "total_documents": 81,
   "sectors": [
     {
       "code": "it",
@@ -26,7 +26,7 @@
       "uz": "Biznes va tadbirkorlik",
       "en": "Business & Entrepreneurship",
       "ru": "Бизнес и предпринимательство",
-      "count": 41
+      "count": 42
     },
     {
       "code": "bank",
@@ -42,7 +42,7 @@
       "uz": "Taʼlim va fan",
       "en": "Education & Science",
       "ru": "Образование и наука",
-      "count": 9
+      "count": 10
     },
     {
       "code": "tibbiyot",
@@ -74,7 +74,7 @@
       "uz": "Mehnat va bandlik",
       "en": "Labor & Employment",
       "ru": "Труд и занятость",
-      "count": 9
+      "count": 10
     },
     {
       "code": "ijtimoiy",
@@ -82,7 +82,7 @@
       "uz": "Ijtimoiy himoya",
       "en": "Social Protection",
       "ru": "Социальная защита",
-      "count": 8
+      "count": 9
     },
     {
       "code": "energetika",
@@ -114,7 +114,7 @@
       "uz": "Turizm va madaniyat",
       "en": "Tourism & Culture",
       "ru": "Туризм и культура",
-      "count": 2
+      "count": 3
     },
     {
       "code": "sport",
@@ -170,25 +170,25 @@
       "uz": "Davlat boshqaruvi",
       "en": "Governance & Law",
       "ru": "Госуправление и право",
-      "count": 38
+      "count": 39
     }
   ],
   "stats": {
-    "total": 78,
-    "lexuz_count": 71,
+    "total": 81,
+    "lexuz_count": 72,
     "official_count": 1,
-    "draft_count": 6,
-    "high_impact_count": 33,
-    "last_7d_count": 53,
+    "draft_count": 8,
+    "high_impact_count": 34,
+    "last_7d_count": 55,
     "avg_importance": 7.0,
     "source_counts": [
       {
         "label": "lex.uz",
-        "count": 71
+        "count": 72
       },
       {
         "label": "regulation.adliya.uz",
-        "count": 6
+        "count": 8
       },
       {
         "label": "Oliy sud",
@@ -196,8 +196,8 @@
       }
     ],
     "change_counts": {
-      "draft": 6,
-      "new": 35,
+      "draft": 8,
+      "new": 36,
       "amendment": 21,
       "info": 3,
       "organizational": 11,
@@ -206,6 +206,285 @@
     "recent_numbers": []
   },
   "documents": [
+    {
+      "doc_id": "reg:10487",
+      "doc_number": "10487",
+      "doc_type": "Loyiha (regulation.adliya.uz)",
+      "title": "Тошкент вилоятини 2030 йилгача ривожлантириш стратегияси тўғрисида",
+      "adopted_date": "30.12.2026",
+      "effective_date": "14.01.2027",
+      "importance": 6,
+      "sector": "davlat",
+      "secondary_sectors": [
+        "biznes"
+      ],
+      "tags": [
+        "davlat",
+        "biznes",
+        "toshkentviloyati",
+        "strategiya",
+        "2030yil",
+        "loyiha",
+        "toshkentviloyatihokimligi"
+      ],
+      "url_uz": "https://regulation.adliya.uz/project/10487/36925",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "",
+      "telegraph_en_url": "https://telegra.ph/10487-Strategy-for-the-development-of-Tashkent-region-until-2030-under-discussion-12-30",
+      "telegraph_ru_url": "https://telegra.ph/10487-Strategiya-razvitiya-Tashkentskoj-oblasti-do-2030-goda-vynesena-na-obsuzhdenie-12-30",
+      "telegram_message_id": 126,
+      "telegram_url": "https://t.me/lextahlil/126",
+      "published_at": "2026-12-30T08:16:32+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Toshkent viloyatini 2030 yilgacha rivojlantirish strategiyasi muhokamada",
+        "one_liner": "Toshkent viloyati hokimligi tomonidan viloyatni 2030 yilgacha rivojlantirishga qaratilgan strategiya loyihasi jamoatchilik muhokamasiga kiritildi.",
+        "change_type": "draft",
+        "what_changed": [
+          "Toshkent viloyatini 2030 yilgacha rivojlantirish strategiyasi loyihasi eʼlon qilindi",
+          "Tashabbuskor tashkilot sifatida Toshkent viloyati hokimligi belgilandi",
+          "Loyiha yuzasidan jamoatchilik muhokamasi boshlandi"
+        ],
+        "who_affected": "Toshkent viloyatida yashovchi fuqarolar, tadbirkorlar va hududda faoliyat yurituvchi tashkilotlar",
+        "effective_date": "Muhokama muddati: 30.12.2026 – 14.01.2027",
+        "key_numbers": [
+          "2030",
+          "10487"
+        ],
+        "action_required": "Loyihaning rasmiy havolasi orqali tanishib, o'z taklif va mulohazalaringizni bildiring.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": "Ushbu hujjat elektron arxiv yoki idoraviy hujjatlar ekspertizasiga oid avvalgi tartiblardan farqli o'laroq, hududni uzoq muddatli rivojlantirish va strategik rejalashtirishga qaratilgan."
+      },
+      "en": {
+        "headline": "Strategy for the development of Tashkent region until 2030 under discussion",
+        "one_liner": "A draft strategy for the development of Tashkent region until 2030 has been submitted for public discussion by the Tashkent Region Khokimiyat.",
+        "change_type": "draft",
+        "what_changed": [
+          "Draft strategy for the development of Tashkent region until 2030 was published",
+          "Tashkent Region Khokimiyat is designated as the initiator",
+          "Public discussion on the project has been launched"
+        ],
+        "who_affected": "Residents, entrepreneurs, and organizations operating in Tashkent region",
+        "effective_date": "Discussion period: 30.12.2026 – 14.01.2027",
+        "key_numbers": [
+          "2030",
+          "10487"
+        ],
+        "action_required": "Review the draft via the official link and share your feedback.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": "Unlike previous regulations on electronic archives and document expertise, this document focuses on long-term regional development and strategic planning."
+      },
+      "ru": {
+        "headline": "Стратегия развития Ташкентской области до 2030 года вынесена на обсуждение",
+        "one_liner": "Хокимиятом Ташкентской области опубликован проект стратегии развития региона до 2030 года для общественного обсуждения.",
+        "change_type": "draft",
+        "what_changed": [
+          "Опубликован проект стратегии развития Ташкентской области до 2030 года",
+          "Инициатором выступает хокимият Ташкентской области",
+          "Запущено общественное обсуждение проекта"
+        ],
+        "who_affected": "Жители, предприниматели и организации, осуществляющие деятельность в Ташкентской области",
+        "effective_date": "Срок обсуждения: 30.12.2026 – 14.01.2027",
+        "key_numbers": [
+          "2030",
+          "10487"
+        ],
+        "action_required": "Ознакомиться с проектом по официальной ссылке и направить свои предложения.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": "В отличие от предыдущих актов об электронных архивах и экспертизе документов, данный документ направлен на долгосрочное развитие и стратегическое планирование региона."
+      }
+    },
+    {
+      "doc_id": "reg:12310",
+      "doc_number": "12310",
+      "doc_type": "Loyiha (regulation.adliya.uz)",
+      "title": "Nodavlat umumiy oʻrta taʼlim tashkilotida korreksion sinfni tashkil etish, korreksion sinf joylashtiriladigan bino va xonalarga qoʻyiladigan talablar hamda korreksion sinflarda alohida taʼlim ehtiyojlari boʻlgan bolalarni oʻqitishda foydalaniladigan assistiv (yordamchi) jihozlar, vositalar va texnik uskunalar roʻyxatini tasdiqlash toʻgʻrisida",
+      "adopted_date": "30.12.2026",
+      "effective_date": "09.01.2027",
+      "importance": 7,
+      "sector": "talim",
+      "secondary_sectors": [
+        "ijtimoiy"
+      ],
+      "tags": [
+        "talim",
+        "ijtimoiy",
+        "korreksionsinf",
+        "nodavlatmaktab",
+        "inklyusivtalim",
+        "ijtimoiyhimoya",
+        "loyiha"
+      ],
+      "url_uz": "https://regulation.adliya.uz/project/12310/41689",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "",
+      "telegraph_en_url": "https://telegra.ph/12310-Draft-on-establishing-correctional-classes-in-non-state-secondary-schools-12-30",
+      "telegraph_ru_url": "https://telegra.ph/12310-Proekt-ob-organizacii-korrekcionnyh-klassov-v-negosudarstvennyh-shkolah-12-30",
+      "telegram_message_id": 124,
+      "telegram_url": "https://t.me/lextahlil/124",
+      "published_at": "2026-12-30T08:16:21+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Nodavlat maktablarda korreksion sinflar tashkil etish tartibi belgilanmoqda",
+        "one_liner": "Nodavlat umumiy oʻrta taʼlim tashkilotlarida korreksion sinflarni ochish, bino va xonalarga qoʻyiladigan talablar hamda yordamchi jihozlar roʻyxatini tasdiqlash boʻyicha jamoatchilik muhokamasi boshlandi.",
+        "change_type": "draft",
+        "what_changed": [
+          "Nodavlat umumiy oʻrta taʼlim tashkilotida korreksion sinfni tashkil etish tartibi belgilanmoqda.",
+          "Korreksion sinf joylashtiriladigan bino va xonalarga qoʻyiladigan maxsus talablar tasdiqlanmoqda.",
+          "Korreksion sinflarda alohida taʼlim ehtiyojlari boʻlgan bolalarni oʻqitishda foydalaniladigan assistiv (yordamchi) jihozlar, vositalar va texnik uskunalar roʻyxati belgilanmoqda."
+        ],
+        "who_affected": "Nodavlat umumiy oʻrta taʼlim tashkilotlari, alohida taʼlim ehtiyojlari boʻlgan bolalar va ularning ota-onalari.",
+        "effective_date": "2027-yil 9-yanvargacha jamoatchilik muhokamasida",
+        "key_numbers": [
+          "12310",
+          "09.01.2027"
+        ],
+        "action_required": "Loyihaning muhokama muddati tugagunga qadar oʻz taklif va mulohazalaringizni regulation.adliya.uz portali orqali bildiring.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": "Ushbu hujjat ijtimoiy yoʻnalishdagi boshqa tashabbuslar kabi aholining muayyan qatlamlarini qoʻllab-quvvatlashga qaratilgan boʻlib, toʻgʻridan-toʻgʻri moddiy yordam beruvchi PQ-427 sonli qarordan farqli ravishda taʼlim infratuzilmasini tartibga solishga bagʻishlangan."
+      },
+      "en": {
+        "headline": "Draft on establishing correctional classes in non-state secondary schools",
+        "one_liner": "A public discussion has been launched on organizing correctional classes in non-state schools, building requirements, and lists of assistive equipment.",
+        "change_type": "draft",
+        "what_changed": [
+          "Procedures for organizing correctional classes in non-state general secondary education institutions are being established.",
+          "Special requirements for buildings and rooms housing correctional classes are being approved.",
+          "A list of assistive equipment, tools, and technical devices for teaching children with special educational needs in correctional classes is being defined."
+        ],
+        "who_affected": "Non-state secondary schools, children with special educational needs, and their parents.",
+        "effective_date": "Under public discussion until January 9, 2027",
+        "key_numbers": [
+          "12310",
+          "09.01.2027"
+        ],
+        "action_required": "Submit your proposals and comments via the regulation.adliya.uz portal before the discussion period ends.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": "Unlike document PQ-427 which provides direct financial assistance, this project focuses on regulating educational infrastructure and standards for children with special needs."
+      },
+      "ru": {
+        "headline": "Проект об организации коррекционных классов в негосударственных школах",
+        "one_liner": "Началось общественное обсуждение порядка организации коррекционных классов в негосударственных школах, требований к помещениям и перечня вспомогательного оборудования.",
+        "change_type": "draft",
+        "what_changed": [
+          "Устанавливается порядок организации коррекционного класса в негосударственной общеобразовательной организации.",
+          "Утверждаются специальные требования к зданиям и помещениям, где размещаются коррекционные классы.",
+          "Определяется перечень ассистивных (вспомогательных) приспособлений, средств и технического оборудования для обучения детей с особыми образовательными потребностями."
+        ],
+        "who_affected": "Негосударственные общеобразовательные организации, дети с особыми образовательными потребностями и их родители.",
+        "effective_date": "На общественном обсуждении до 9 января 2027 года",
+        "key_numbers": [
+          "12310",
+          "09.01.2027"
+        ],
+        "action_required": "Направьте свои предложения и замечания через портал regulation.adliya.uz до окончания срока обсуждения.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": "В отличие от документа № PQ-427, направленного на прямую финансовую помощь, данный проект регулирует образовательную инфраструктуру и стандарты для детей с особыми потребностями."
+      }
+    },
+    {
+      "doc_id": "-8705373",
+      "doc_number": "PF-286",
+      "doc_type": "Oʻzbekiston Respublikasi Prezidentining Farmoni",
+      "title": "2027-yilda rasmiy sanalarni nishonlash davrida qoʻshimcha ishlanmaydigan kunlarni belgilash va dam olish kunlarini koʻchirish toʻgʻrisida",
+      "adopted_date": "29.12.2026",
+      "effective_date": "30.12.2026",
+      "importance": 8,
+      "sector": "mehnat",
+      "secondary_sectors": [
+        "turizm"
+      ],
+      "tags": [
+        "mehnat",
+        "turizm",
+        "damolishkunlari",
+        "2027yil",
+        "bayram",
+        "ishlanmaydigankunlar",
+        "farmon"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8705373",
+      "url_ru": "https://lex.uz/ru/docs/8705385",
+      "url_en": "https://lex.uz/en/docs/8705510",
+      "url_uz_cyrl": "https://lex.uz/docs/8705373",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8705373",
+      "telegraph_en_url": "https://telegra.ph/PF-286-Additional-non-working-days-and-holidays-for-2027-established-12-30",
+      "telegraph_ru_url": "https://telegra.ph/PF-286-Ustanovleny-dopolnitelnye-nerabochie-dni-i-perenos-vyhodnyh-na-2027-god-12-30",
+      "telegram_message_id": 122,
+      "telegram_url": "https://t.me/lextahlil/122",
+      "published_at": "2026-12-30T08:16:07+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "2027-yilda qoʻshimcha dam olish kunlari va bayramlar belgilanndi",
+        "one_liner": "2027-yilda fuqarolarning dam olishi va ichki turizmni rivojlantirish uchun qoʻshimcha ishlanmaydigan kunlar belgilanib, dam olish kunlari koʻchirildi.",
+        "change_type": "new",
+        "what_changed": [
+          "Barcha xodimlar uchun qoʻshimcha dam olish kunlari: 10-mart, 18-may, 3-sentabr va 31-dekabr etib belgilandi.",
+          "Olti kunlik ish haftasida ishlaydiganlar uchun qoʻshimcha dam olish kunlari: 2-yanvar, 19-may, 2-sentabr va 4-sentabr belgilandi.",
+          "21-mart (Navroʻz) va 9-may (Xotira va qadrlash kuni) yakshanbaga toʻgʻri kelgani sababli mos ravishda 22-mart va 10-dushanba kunlariga koʻchirildi."
+        ],
+        "who_affected": "Barcha ish beruvchilar, xodimlar va Oʻzbekiston Respublikasi aholisi",
+        "effective_date": "30.12.2026",
+        "key_numbers": [
+          "PF-286",
+          "2027"
+        ],
+        "action_required": "Tashkilotlar va korxonalar ish jadvalini yangi qoʻshimcha dam olish kunlariga muvofiq rejalashtirishi lozim.",
+        "old_vs_new": "",
+        "practical_example": "Masalan, 2027-yilda 31-dekabr juma kuniga toʻgʻri kelib, barcha xodimlar uchun qoʻshimcha dam olish kuni sifatida belgilandi.",
+        "related_comparison": ""
+      },
+      "en": {
+        "headline": "Additional non-working days and holidays for 2027 established",
+        "one_liner": "Additional non-working days and rescheduled weekends were introduced for 2027 to ensure proper rest and boost domestic tourism.",
+        "change_type": "new",
+        "what_changed": [
+          "Additional days off for all employees: March 10, May 18, September 3, and December 31.",
+          "Additional days off for six-day workweek employees: January 2, May 19, September 2, and September 4.",
+          "Holidays falling on Sunday (Navruz on March 21, Memorial Day on May 9) were postponed to March 22 and May 10 respectively."
+        ],
+        "who_affected": "All employers, employees, and residents of Uzbekistan",
+        "effective_date": "30.12.2026",
+        "key_numbers": [
+          "PF-286",
+          "2027"
+        ],
+        "action_required": "Organizations and enterprises should adjust their work schedules according to the new additional days off.",
+        "old_vs_new": "",
+        "practical_example": "For example, December 31, 2027 falls on a Friday and is set as an additional day off for all employees.",
+        "related_comparison": ""
+      },
+      "ru": {
+        "headline": "Установлены дополнительные нерабочие дни и перенос выходных на 2027 год",
+        "one_liner": "В 2027 году введены дополнительные нерабочие дни и перенесены выходные в целях создания условий для отдыха граждан и развития внутреннего туризма.",
+        "change_type": "new",
+        "what_changed": [
+          "Дополнительные выходные для всех работников: 10 марта, 18 мая, 3 сентября и 31 декабря.",
+          "Дополнительные выходные при шестидневной рабочей неделе: 2 января, 19 мая, 2 сентября и 4 сентября.",
+          "Праздники, совпавшие с воскресеньем (21 марта — Навруз, 9 мая — День памяти и почестей), перенесены на 22 марта и 10 мая соответственно."
+        ],
+        "who_affected": "Все работодатели, работники и жители Узбекистана",
+        "effective_date": "30.12.2026",
+        "key_numbers": [
+          "ПФ-286",
+          "2027"
+        ],
+        "action_required": "Организациям и предприятиям необходимо спланировать рабочий график с учетом новых дополнительных выходных дней.",
+        "old_vs_new": "",
+        "practical_example": "Например, 31 декабря 2027 года приходится на пятницу и установлено в качестве дополнительного выходного дня для всех работников.",
+        "related_comparison": ""
+      }
+    },
     {
       "doc_id": "reg:12541",
       "doc_number": "12541",
