@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-30T16:25:35+00:00",
+  "generated_at": "2026-12-30T22:18:33+00:00",
   "channel": "@lextahlil",
   "channel_url": "https://t.me/lextahlil",
-  "total_documents": 87,
+  "total_documents": 88,
   "sectors": [
     {
       "code": "it",
@@ -18,7 +18,7 @@
       "uz": "Soliq va moliya",
       "en": "Tax & Finance",
       "ru": "Налоги и финансы",
-      "count": 17
+      "count": 18
     },
     {
       "code": "biznes",
@@ -26,7 +26,7 @@
       "uz": "Biznes va tadbirkorlik",
       "en": "Business & Entrepreneurship",
       "ru": "Бизнес и предпринимательство",
-      "count": 45
+      "count": 46
     },
     {
       "code": "bank",
@@ -174,12 +174,12 @@
     }
   ],
   "stats": {
-    "total": 87,
+    "total": 88,
     "lexuz_count": 77,
-    "official_count": 1,
+    "official_count": 2,
     "draft_count": 9,
-    "high_impact_count": 37,
-    "last_7d_count": 61,
+    "high_impact_count": 38,
+    "last_7d_count": 52,
     "avg_importance": 7.0,
     "source_counts": [
       {
@@ -191,13 +191,17 @@
         "count": 9
       },
       {
+        "label": "Soliq qoʻmitasi",
+        "count": 1
+      },
+      {
         "label": "Oliy sud",
         "count": 1
       }
     ],
     "change_counts": {
+      "amendment": 24,
       "draft": 9,
-      "amendment": 23,
       "new": 38,
       "organizational": 12,
       "info": 3,
@@ -206,6 +210,99 @@
     "recent_numbers": []
   },
   "documents": [
+    {
+      "doc_id": "soliq:22069",
+      "doc_number": "22069",
+      "doc_type": "Rasmiy axborot (Soliq qoʻmitasi)",
+      "title": "qonunchilikdagi_yangiliklar",
+      "adopted_date": "2026-12-30",
+      "effective_date": "2026-12-29 (OʻRQ-1216 qonuni asosida)",
+      "importance": 9,
+      "sector": "soliq",
+      "secondary_sectors": [
+        "biznes"
+      ],
+      "tags": [
+        "soliq",
+        "biznes",
+        "soliqagenti",
+        "marketpleys",
+        "yakkatartibdagitadbirkor",
+        "oʻzinioʻzibandqilgan",
+        "aylanmadansoliq"
+      ],
+      "url_uz": "https://t.me/soliqnews/22069",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "",
+      "telegraph_en_url": "",
+      "telegraph_ru_url": "",
+      "telegram_message_id": 150,
+      "telegram_url": "https://t.me/lextahlil/150",
+      "published_at": "2026-12-30T22:18:21+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Marketpleyslar va yuridik shaxslar soliq agentiga aylandi",
+        "one_liner": "Yakka tartibdagi tadbirkorlar va oʻzini oʻzi band qilganlar uchun aylanmadan olinadigan soliqni hisoblash, ushlab qolish va hisobot topshirish majburiyati xaridor yuridik shaxslar hamda platformalarga yuklatildi.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Marketpleyslar va agregatorlar operatorlari, shuningdek yuridik shaxslar soliq agenti etib belgilandi, bu esa ularga soliqni ushlab qolish vazifasini yuklaydi.",
+          "Yakka tartibdagi tadbirkorlar va oʻzini oʻzi band qilgan shaxslarning 1 foizlik stavkadagi aylanma soligʻini byudjetga oʻtkazish va hisobot taqdim etish majburiyati ularning hamkorlari zimmasiga oʻtdi.",
+          "Oʻzgarish soliq maʼmurchiligini soddalashtirish va soliq toʻlovchilar bazasini qamrab olishni yaxshilashga qaratilgan boʻlib, kichik biznes subyektlarining hisobot topshirish yukini kamaytiradi."
+        ],
+        "who_affected": "Yakka tartibdagi tadbirkorlar, oʻzini oʻzi band qilgan shaxslar, marketpleyslar, buyurtma agregatorlari va ular bilan ishlovchi yuridik shaxslar.",
+        "effective_date": "2026-12-29 (OʻRQ-1216 qonuni asosida)",
+        "key_numbers": [
+          "1%",
+          "2026-12-29"
+        ],
+        "action_required": "Marketpleyslar, agregatorlar va yuridik shaxslar yakka tartibdagi tadbirkorlar hamda oʻzini oʻzi band qilganlardan tovar/xizmat xarid qilishda 1 foizlik soliqni ushlab qolish va hisobot topshirish jarayonlarini oʻz dasturiy taʼminotida yoʻlga qoʻyishi kerak.",
+        "old_vs_new": "Avval: Soliqni hisoblash va hisobot taqdim etish majburiyatining asosiy qismi yakka tartibdagi tadbirkorlar va oʻzini oʻzi band qilganlarning oʻzida edi → Endi: Bu majburiyat elektron savdo platformalari, agregatorlar va xaridor yuridik shaxslar zimmasiga yuklatildi.",
+        "practical_example": "Agar yuridik shaxs oʻzini oʻzi band qilgan shaxsdan xizmat sotib olsa, endi soliqni oʻsha shaxsning oʻzi emas, balki xaridni amalga oshirgan yuridik shaxs soliq agenti sifatida ushlab qolib byudjetga oʻtkazadi va hisobot topshiradi.",
+        "related_comparison": "Ushbu hujjat soliq maʼmurchiligini raqamlashtirish va nazorat mexanizmlarini optimallashtirishga qaratilgan boʻlib, bazadagi boshqa bojxona auditini soddalashtirishga oid tartiblardan farqli ravishda bevosita ichki soliq agentlari doirasini kengaytiradi."
+      },
+      "en": {
+        "headline": "Marketplaces and legal entities become tax agents",
+        "one_liner": "The obligation to withhold, transfer turn-over tax at 1%, and submit reports for individual entrepreneurs and self-employed persons has been assigned to platforms and business buyers.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Marketplaces, order aggregators, and legal entities purchasing goods/services directly are designated as tax agents.",
+          "The duty to calculate and remit 1% turnover tax and file reports for individual entrepreneurs and self-employed individuals shifts to these agents.",
+          "This aims to streamline tax administration and reduce reporting burdens for small-scale independent earners."
+        ],
+        "who_affected": "Individual entrepreneurs, self-employed individuals, marketplace operators, aggregators, and corporate buyers.",
+        "effective_date": "2026-12-29 (Law No. ZRU-1216)",
+        "key_numbers": [
+          "1%",
+          "29.12.2026"
+        ],
+        "action_required": "Platforms and corporate buyers must adapt their operational and accounting systems to automatically withhold and report the 1% tax on transactions with self-employed and individual entrepreneurs.",
+        "old_vs_new": "Before: Individual entrepreneurs and self-employed persons managed their own turnover tax calculations and filings → Now: Marketplaces, aggregators, and corporate buyers act as tax agents handling withholding and reporting.",
+        "practical_example": "When a company buys services from a self-employed provider, the company now acts as a tax agent to withhold the 1% tax and submit the tax report.",
+        "related_comparison": "Unlike customs audit rules, this update directly broadens internal tax agency mechanisms for platform economy workers."
+      },
+      "ru": {
+        "headline": "Маркетплейсы и юрлица стали налоговыми агентами",
+        "one_liner": "Обязанность по удержанию налога с оборота по ставке 1%, его перечислению и сдаче отчетности за ИП и самозанятых возложена на платформы и покупателей-юрлиц.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Операторы маркетплейсов, агрегаторов заказов и юридические лица признаны налоговыми агентами.",
+          "Обязанность удерживать 1% налога с оборота у индивидуальных предпринимателей и самозанятых, перечислять его в бюджет и сдавать отчетность перешла на них.",
+          "Нововведение направлено на упрощение налогового администрирования и автоматизацию сбора налогов с малого бизнеса."
+        ],
+        "who_affected": "Индивидуальные предприниматели, самозанятые граждане, операторы маркетплейсов, агрегаторы и покупающие у них юридические лица.",
+        "effective_date": "29.12.2026 г. (ЗРУ-1216)",
+        "key_numbers": [
+          "1%",
+          "29.12.2026"
+        ],
+        "action_required": "Маркетплейсам, агрегаторам и юридическим лицам необходимо настроить процессы удержания 1% налога и сдачи отчетности при расчетах с самозанятыми и ИП.",
+        "old_vs_new": "Было: ИП и самозанятые самостоятельно исчисляли и уплачивали налог с оборота → Стало: Обязанность по удержанию, перечислению и отчетности возложена на маркетплейсы, агрегаторы и юрлиц-покупателей.",
+        "practical_example": "Если юридическое лицо приобретает товары у самозанятого через платформу, теперь именно налоговый агент удерживает 1% налога и отчитывается по нему.",
+        "related_comparison": "В отличие от изменений таможенного аудита, данная норма напрямую регулирует внутренний налоговый контроль в сфере электронной коммерции."
+      }
+    },
     {
       "doc_id": "reg:12358",
       "doc_number": "12358",
