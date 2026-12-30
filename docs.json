@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-30T08:16:59+00:00",
+  "generated_at": "2026-12-30T16:25:35+00:00",
   "channel": "@lextahlil",
   "channel_url": "https://t.me/lextahlil",
-  "total_documents": 81,
+  "total_documents": 87,
   "sectors": [
     {
       "code": "it",
@@ -18,7 +18,7 @@
       "uz": "Soliq va moliya",
       "en": "Tax & Finance",
       "ru": "Налоги и финансы",
-      "count": 16
+      "count": 17
     },
     {
       "code": "biznes",
@@ -26,7 +26,7 @@
       "uz": "Biznes va tadbirkorlik",
       "en": "Business & Entrepreneurship",
       "ru": "Бизнес и предпринимательство",
-      "count": 42
+      "count": 45
     },
     {
       "code": "bank",
@@ -42,7 +42,7 @@
       "uz": "Taʼlim va fan",
       "en": "Education & Science",
       "ru": "Образование и наука",
-      "count": 10
+      "count": 14
     },
     {
       "code": "tibbiyot",
@@ -74,7 +74,7 @@
       "uz": "Mehnat va bandlik",
       "en": "Labor & Employment",
       "ru": "Труд и занятость",
-      "count": 10
+      "count": 11
     },
     {
       "code": "ijtimoiy",
@@ -130,7 +130,7 @@
       "uz": "Sud va advokatura",
       "en": "Courts & Bar",
       "ru": "Суд и адвокатура",
-      "count": 8
+      "count": 9
     },
     {
       "code": "jinoyat",
@@ -154,7 +154,7 @@
       "uz": "Kodekslar va nazariya",
       "en": "Codes & Legal Theory",
       "ru": "Кодексы и теория права",
-      "count": 15
+      "count": 16
     },
     {
       "code": "xalqaro",
@@ -170,25 +170,25 @@
       "uz": "Davlat boshqaruvi",
       "en": "Governance & Law",
       "ru": "Госуправление и право",
-      "count": 39
+      "count": 42
     }
   ],
   "stats": {
-    "total": 81,
-    "lexuz_count": 72,
+    "total": 87,
+    "lexuz_count": 77,
     "official_count": 1,
-    "draft_count": 8,
-    "high_impact_count": 34,
-    "last_7d_count": 55,
+    "draft_count": 9,
+    "high_impact_count": 37,
+    "last_7d_count": 61,
     "avg_importance": 7.0,
     "source_counts": [
       {
         "label": "lex.uz",
-        "count": 72
+        "count": 77
       },
       {
         "label": "regulation.adliya.uz",
-        "count": 8
+        "count": 9
       },
       {
         "label": "Oliy sud",
@@ -196,16 +196,609 @@
       }
     ],
     "change_counts": {
-      "draft": 8,
-      "new": 36,
-      "amendment": 21,
+      "draft": 9,
+      "amendment": 23,
+      "new": 38,
+      "organizational": 12,
       "info": 3,
-      "organizational": 11,
       "repeal": 2
     },
     "recent_numbers": []
   },
   "documents": [
+    {
+      "doc_id": "reg:12358",
+      "doc_number": "12358",
+      "doc_type": "Loyiha (regulation.adliya.uz)",
+      "title": "Toʻlovga qobiliyatsizlik ishlarini yuritishning yagona elektron platformasidan foydalanish uchun abonent toʻlovi miqdori va uni to‘lash tartibi toʻgʻrisidagi nizomni tasdiqlash haqida",
+      "adopted_date": "30.12.2026",
+      "effective_date": "09.01.2027",
+      "importance": 5,
+      "sector": "biznes",
+      "secondary_sectors": [
+        "davlat"
+      ],
+      "tags": [
+        "biznes",
+        "davlat",
+        "tolovgaqobiliyatsizlik",
+        "elektronplatforma",
+        "abonenttolovi",
+        "adliyavazirligi",
+        "loyiha"
+      ],
+      "url_uz": "https://regulation.adliya.uz/project/12358/41612",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "",
+      "telegraph_en_url": "https://telegra.ph/12358-Subscription-fee-procedure-for-the-single-electronic-platform-of-insolvency-cases-is-proposed-12-30",
+      "telegraph_ru_url": "https://telegra.ph/12358-Predlagaetsya-poryadok-abonentskoj-platy-za-edinuyu-ehlektronnuyu-platformu-del-o-nesostoyatelnosti-12-30",
+      "telegram_message_id": 143,
+      "telegram_url": "https://t.me/lextahlil/143",
+      "published_at": "2026-12-30T16:25:11+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Toʻlovga qobiliyatsizlik yagona elektron platformasi abonent toʻlovi tartibi belgilanmoqda",
+        "one_liner": "Toʻlovga qobiliyatsizlik ishlarini yuritishning yagona elektron platformasidan foydalanish uchun abonent toʻlovi miqdori va uni toʻlash tartibi tasdiqlanishi rejalashtirilmoqda.",
+        "change_type": "draft",
+        "what_changed": [
+          "Toʻlovga qobiliyatsizlik ishlarini yuritishning yagona elektron platformasi yaratilmoqda",
+          "Platformadan foydalanish uchun abonent toʻlovi miqdori belgilanmoqda",
+          "Abonent toʻlovini toʻlash tartibi tasdiqlanishi koʻzda tutilmoqda"
+        ],
+        "who_affected": "Tadbirkorlar, toʻlovga qobiliyatsizlik jarayonlarida qatnashuvchi shaxslar va Adliya vazirligi",
+        "effective_date": "2027-yil 9-yanvargacha jamoatchilik muhokamasida",
+        "key_numbers": [
+          "ID: 12358",
+          "Muhokama muddati: 30.12.2026 – 09.01.2027"
+        ],
+        "action_required": "Loyihaning jamoatchilik muhokamasida oʻz taklif va eʼtirozlaringizni bildiring.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": "Ushbu hujjat boshqa sohalardagi tartibga solish loyihalari kabi jamoatchilik muhokamasiga qoʻyilgan boʻlib, aniq elektron platforma va xizmatlar uchun toʻlov mexanizmini belgilashga qaratilgan."
+      },
+      "en": {
+        "headline": "Subscription fee procedure for the single electronic platform of insolvency cases is proposed",
+        "one_liner": "A draft regulation on the amount and payment procedure of subscription fees for using the single electronic platform for insolvency cases is being introduced.",
+        "change_type": "draft",
+        "what_changed": [
+          "A single electronic platform for conducting insolvency cases is being established",
+          "Subscription fee amounts for platform usage are being determined",
+          "The payment procedure for subscription fees is planned to be approved"
+        ],
+        "who_affected": "Entrepreneurs, participants in insolvency proceedings, and the Ministry of Justice",
+        "effective_date": "Public discussion until January 9, 2027",
+        "key_numbers": [
+          "ID: 12358",
+          "Discussion period: 30.12.2026 – 09.01.2027"
+        ],
+        "action_required": "Submit your proposals and comments during the public discussion of the draft.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": "Similar to other regulatory drafts on the portal, this document establishes payment mechanisms for digital platform services."
+      },
+      "ru": {
+        "headline": "Предлагается порядок абонентской платы за единую электронную платформу дел о несостоятельности",
+        "one_liner": "Планируется утверждение положения о размере и порядке уплаты абонентской платы за пользование единой электронной платформой по ведению дел о неплатежеспособности.",
+        "change_type": "draft",
+        "what_changed": [
+          "Создается единая электронная платформа по ведению дел о неплатежеспособности",
+          "Определяется размер абонентской платы за пользование платформой",
+          "Предусматривается утверждение порядка уплаты абонентской платы"
+        ],
+        "who_affected": "Предприниматели, участники процедур несостоятельности и Министерство юстиции",
+        "effective_date": "Общественное обсуждение до 9 января 2027 года",
+        "key_numbers": [
+          "ID: 12358",
+          "Период обсуждения: 30.12.2026 – 09.01.2027"
+        ],
+        "action_required": "Высказать свои предложения и замечания в ходе общественного обсуждения проекта.",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": "Как и другие проекты нормативных документов на портале, данный документ направлен на установление механизма оплаты услуг цифровой платформы."
+      }
+    },
+    {
+      "doc_id": "8707033",
+      "doc_number": "",
+      "doc_type": "Oʻzbekiston Respublikasi taʼlim va ilm-fan vazirining buyrugʻi рег",
+      "title": "Oʻzbekiston Respublikasi Taʼlim va ilm-fan vazirligining ayrim idoraviy normativ-huquqiy hujjatlariga oʻzgartirishlar kiritish haqida",
+      "adopted_date": "30.12.2026",
+      "effective_date": "30.12.2026",
+      "importance": 5,
+      "sector": "talim",
+      "secondary_sectors": [],
+      "tags": [
+        "talim",
+        "akademiklitsey",
+        "kasbiytalim",
+        "tolovkontrakt",
+        "reytingtizimi"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8707033",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/8707033",
+      "telegraph_en_url": "https://telegra.ph/Amendments-made-to-departmental-documents-of-the-Ministry-of-Education-and-Science-12-30",
+      "telegraph_ru_url": "https://telegra.ph/Vneseny-izmeneniya-v-vedomstvennye-dokumenty-Ministerstva-obrazovaniya-i-nauki-12-30",
+      "telegram_message_id": 141,
+      "telegram_url": "https://t.me/lextahlil/141",
+      "published_at": "2026-12-30T16:25:00+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Taʼlim va ilm-fan vazirligining idoraviy hujjatlariga oʻzgartirishlar kiritildi",
+        "one_liner": "Akademik litseylar va kasbiy taʼlim tashkilotlarini tartibga soluvchi ayrim idoraviy normativ-huquqiy hujjatlar Vazirlar Mahkamasining qaroriga muvofiqlashtirildi.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Akademik litseylar oʻquvchilarining bilimini nazorat qilish reyting tizimi toʻgʻrisidagi nizomdan professional taʼlim tashkilotlari chiqarib tashlandi.",
+          "Toʻlov-kontrakt shakli va mablagʻlarni taqsimlash tartibiga oid hujjatlardagi \"professional\" soʻzi \"kasbiy\" soʻziga almashtirildi.",
+          "Kasbiy taʼlim tashkilotlari oʻquvchilarini kursda qoldirish (akademik qarzdorlik, GPA koʻrsatkichi va amaliyot boʻyicha) tartiblari yangi tahrirda tasdiqlandi."
+        ],
+        "who_affected": "Akademik litseylar, kasbiy taʼlim tashkilotlari rahbarlari, oʻqituvchilari va oʻquvchilari.",
+        "effective_date": "30.12.2026",
+        "key_numbers": [
+          "4013 (roʻyxat raqami)",
+          "159-son (buyruq raqami)",
+          "526-son (Vazirlar Mahkamasi qarori)"
+        ],
+        "action_required": "Taʼlim muassasalari rahbarlari va xodimlari oʻquv jarayonini yangilangan tartib va meʼyorlarga muvofiq tashkil etishlari lozim.",
+        "old_vs_new": "Avval: Akademik litseylar va professional taʼlim tashkilotlari uchun yagona reyting tizimi va atamalar qoʻllanilgan edi → Endi: Atamalar va tartiblar yangi hukumat qaroriga muvofiq akademik litseylar hamda kasbiy taʼlim boʻyicha alohida ajratib tartibga solindi.",
+        "practical_example": "Kasbiy taʼlim tashkilotida kredit-modul tizimi boʻyicha oʻqiyotgan oʻquvchining GPA koʻrsatkichi 2,4 dan kam boʻlsa yoki kamida 3 ta fandan akademik qarzdorligi saqlanib qolsa, u kursda qoldiriladi.",
+        "related_comparison": "Taʼlim va ilm-fan vazirligining idoraviy hujjatlariga oʻzgartirishlar kiritildi hujjati avvalgi shunga oʻxshash idoraviy muvofiqlashtirish hujjatlari kabi yangi qabul qilingan hukumat qarorlariga moslashtirish maqsadida qabul qilingan boʻlib, bu safar aynan taʼlim atamalari va kursda qoldirish mezonlari aniqlashtirildi."
+      },
+      "en": {
+        "headline": "Amendments made to departmental documents of the Ministry of Education and Science",
+        "one_liner": "Certain departmental regulatory legal documents regulating academic lyceums and vocational education organizations were brought into compliance with the Government's decision.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Vocational education organizations were excluded from the regulations on the rating system for monitoring the knowledge of academic lyceum students.",
+          "The word \"professional\" was replaced with \"vocational\" in documents regarding paid-contract forms and funds distribution procedures.",
+          "The procedures for leaving vocational education students in courses for academic backlog, GPA indicators, and internships were revised."
+        ],
+        "who_affected": "Academic lyceums, vocational education organizations, their administration, teachers, and students.",
+        "effective_date": "30.12.2026",
+        "key_numbers": [
+          "4013 (registration number)",
+          "159 (order number)",
+          "526 (CM resolution)"
+        ],
+        "action_required": "Educational institution administration and staff must organize the educational process in accordance with the updated procedures and standards.",
+        "old_vs_new": "Before: A single rating system and terminology applied to both academic lyceums and vocational education organizations → Now: Terms and procedures are separated and harmonized with the new government decision for academic lyceums and vocational education respectively.",
+        "practical_example": "If a vocational education student under the credit-module system has a GPA below 2.4 or retains academic arrears in at least 3 subjects, they will be retained for a second year in the course.",
+        "related_comparison": "Similar to previous departmental coordination acts, this document updates departmental regulations to reflect new government decisions, specifically refining educational terminology and course retention criteria."
+      },
+      "ru": {
+        "headline": "Внесены изменения в ведомственные документы Министерства образования и науки",
+        "one_liner": "Отдельные ведомственные нормативно-правовые акты, регулирующие академические лицеи и организации профессионального образования, приведены в соответствие с решением Правительства.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Организации профессионального образования исключены из положения о рейтинговой системе контроля знаний учащихся академических лицеев.",
+          "Слово \"профессиональное\" заменено на \"касбий\" (профессиональное) в документах о порядке обучения на платно-контрактной основе и распределении средств.",
+          "Обновлен порядок оставления учащихся организаций профессионального образования на повторный курс обучения при академической задолженности, показателях GPA и прохождении практики."
+        ],
+        "who_affected": "Руководители, преподаватели и учащиеся академических лицеев и организаций профессионального образования.",
+        "effective_date": "30.12.2026",
+        "key_numbers": [
+          "4013 (регистрационный номер)",
+          "159 (номер приказа)",
+          "526 (постановление КМ)"
+        ],
+        "action_required": "Руководству и сотрудникам образовательных учреждений необходимо организовать учебный процесс в соответствии с обновленными порядками и нормами.",
+        "old_vs_new": "Было: Единая рейтинговая система и терминология применялись как к академическим лицеям, так и к организациям профессионального образования → Стало: Термины и процедуры разграничены и приведены в соответствие с новым решением правительства для академических лицеев и профессионального образования соответственно.",
+        "practical_example": "Если у учащегося организации профессионального образования по кредитно-модульной системе показатель GPA составляет менее 2,4 или сохраняется академическая задолженность по меньшей мере по 3 предметам, он оставляется на повторный курс.",
+        "related_comparison": "Как и предыдущие ведомственные документы по приведению актов в соответствие, данный приказ направлен на гармонизацию нормативной базы с новыми решениями правительства, уточнив терминологию в сфере образования и критерии оставления на курс."
+      }
+    },
+    {
+      "doc_id": "-8707304",
+      "doc_number": "",
+      "doc_type": "Oʻzbekiston Respublikasi Fanlar akademiyasi huzuridagi Oliy attestatsiya komissiyasi Rayosatining qarori рег",
+      "title": "Dissertatsiya va dissertatsiya avtoreferatini rasmiylashtirish qoidalarini tasdiqlash toʻgʻrisida",
+      "adopted_date": "29.12.2026",
+      "effective_date": "01.01.2027",
+      "importance": 7,
+      "sector": "talim",
+      "secondary_sectors": [
+        "davlat"
+      ],
+      "tags": [
+        "talim",
+        "davlat",
+        "dissertatsiya",
+        "phd",
+        "dsc",
+        "oak",
+        "avtoreferat"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8707304",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8707304",
+      "telegraph_en_url": "https://telegra.ph/New-rules-for-formatting-dissertations-and-autoreferats-approved-12-30",
+      "telegraph_ru_url": "https://telegra.ph/Utverzhdeny-novye-pravila-oformleniya-dissertacij-i-avtoreferatov-12-30",
+      "telegram_message_id": 140,
+      "telegram_url": "https://t.me/lextahlil/140",
+      "published_at": "2026-12-30T16:24:51+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Dissertatsiya va avtoreferatni rasmiylashtirishning yangi qoidalari tasdiqlandi",
+        "one_liner": "PhD va DSc dissertatsiyalari hamda ularning avtoreferatlarini tayyorlash, tuzish va rasmiylashtirish boʻyicha yagona talablar yangilandi.",
+        "change_type": "amendment",
+        "what_changed": [
+          "PhD va DSc dissertatsiyalari hamda avtoreferatlarini rasmiylashtirishning yagona qoidalari tasdiqlandi.",
+          "Boblardan iborat PhD dissertatsiyasi hajmi 35 mingdan 65 ming soʻzgacha, DSc dissertatsiyasi hajmi 60 mingdan 100 ming soʻzgacha etib belgilandi.",
+          "Avtoreferat faqat elektron shaklda tayyorlanishi belgilanib, uning hajmi PhD uchun 5 ming soʻzgacha, DSc uchun 7,5 ming soʻzgacha etib belgilandi."
+        ],
+        "who_affected": "Ilmiy daraja (PhD, DSc) izlanuvchilari, doktorantlar, ilmiy rahbarlar va Oliy attestatsiya komissiyasi huzuridagi ilmiy kengashlar.",
+        "effective_date": "2027-yil 1-yanvardan",
+        "key_numbers": [
+          "4012-sonli roʻyxat raqami",
+          "35 000 – 65 000 soʻz (PhD hajmi)",
+          "60 000 – 100 000 soʻz (DSc hajmi)",
+          "5 000 soʻz (PhD avtoreferat)",
+          "7 500 soʻz (DSc avtoreferat)"
+        ],
+        "action_required": "Ilmiy izlanuvchilar dissertatsiya va avtoreferatlarini tayyorlashda yangi tasdiqlangan qoidalar talablariga, jumladan matn hajmi, shrift va tuzilish talablariga amal qilishlari kerak.",
+        "old_vs_new": "Avval: 2015-yilda tasdiqlangan eski dissertatsiya va avtoreferatni rasmiylashtirish qoidalari amal qilgan edi. → Endi: 2026-yil 29-dekabrdagi 4012-sonli qaror bilan yangi tahrirdagi qoidalar kuchga kiritilib, avvalgi idoraviy hujjatlar oʻz kuchini yoʻqotdi.",
+        "practical_example": "PhD ilmiy darajasini olish uchun dissertatsiya yozayotgan izlanuvchi matn hajmini 35 mingdan 65 ming soʻzgacha qilib tuzishi va avtoreferatni faqat elektron shaklda 5 ming soʻzdan oshmagan hajmda tayyorlashi lozim.",
+        "related_comparison": "Ushbu hujjat Oliy attestatsiya komissiyasining avvalgi 2015-yildagi 214/8-sonli qarorini toʻliq bekor qilib, zamonaviy talablarga mos yangi tartibni joriy etdi."
+      },
+      "en": {
+        "headline": "New rules for formatting dissertations and autoreferats approved",
+        "one_liner": "Unified requirements for preparing, structuring, and formatting PhD and DSc dissertations and their autoreferats have been updated.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Approved new unified rules for formatting PhD and DSc dissertations and autoreferats.",
+          "Set the length of chapter-based PhD dissertations from 35,000 to 65,000 words, and DSc dissertations from 60,000 to 100,000 words.",
+          "Established that autoreferats must be prepared exclusively in electronic format, with word limits up to 5,000 words for PhD and up to 7,500 words for DSc."
+        ],
+        "who_affected": "Degree applicants (PhD, DSc), doctoral students, academic supervisors, and scientific councils under the Higher Attestation Commission.",
+        "effective_date": "January 1, 2027",
+        "key_numbers": [
+          "Registration number 4012",
+          "35,000 – 65,000 words (PhD volume)",
+          "60,000 – 100,000 words (DSc volume)",
+          "5,000 words (PhD autoreferat)",
+          "7,500 words (DSc autoreferat)"
+        ],
+        "action_required": "Researchers must comply with the newly approved formatting rules, word limits, and structural requirements when preparing their dissertations and autoreferats.",
+        "old_vs_new": "Before: Previous rules approved in 2015 regulated the preparation of dissertations. -> Now: New rules approved by decision No. 4012 on December 29, 2026, replace the old regulations.",
+        "practical_example": "A PhD applicant writing a dissertation must ensure the text length is between 35,000 and 65,000 words and prepare an electronic autoreferat within 5,000 words.",
+        "related_comparison": "This document repeals the previous HAC resolution No. 214/8 of 2015 and introduces an updated procedure."
+      },
+      "ru": {
+        "headline": "Утверждены новые правила оформления диссертаций и авторефератов",
+        "one_liner": "Обновлены единые требования к подготовке, структуре и оформлению диссертаций PhD и DSc, а также их авторефератов.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Утверждены новые правила оформления диссертаций и авторефератов PhD и DSc.",
+          "Установлен объем диссертаций PhD по главам от 35 000 до 65 000 слов, а диссертаций DSc — от 60 000 до 100 000 слов.",
+          "Определено, что авторефераты готовятся исключительно в электронном виде с ограничением объема до 5 000 слов для PhD и до 7 500 слов для DSc."
+        ],
+        "who_affected": "Соискатели научных степеней (PhD, DSc), докторанты, научные руководители и ученые советы при Высшей аттестационной комиссии.",
+        "effective_date": "С 1 января 2027 года",
+        "key_numbers": [
+          "Регистрационный номер 4012",
+          "35 000 – 65 000 слов (объем PhD)",
+          "60 000 – 100 000 слов (объем DSc)",
+          "5 000 слов (автореферат PhD)",
+          "7 500 слов (автореферат DSc)"
+        ],
+        "action_required": "Соискатели должны соблюдать требования новых правил, включая лимиты объемов текста и стандарты оформления при подготовке диссертаций и авторефератов.",
+        "old_vs_new": "Было: Действовали старые правила оформления диссертаций, утвержденные в 2015 году. -> Стало: Введены в действие новые правила на основании решения от 29 декабря 2026 года за № 4012, прежние ведомственные акты утратили силу.",
+        "practical_example": "Соискатель степени PhD при написании диссертации должен соблюдать объем текста от 35 до 65 тысяч слов и подготовить электронный автореферат объемом не более 5 тысяч слов.",
+        "related_comparison": "Данный документ полностью отменяет предыдущее постановление Президиума ВАК № 214/8 от 2015 года и устанавливает современный порядок."
+      }
+    },
+    {
+      "doc_id": "-8707522",
+      "doc_number": "704",
+      "doc_type": "Oʻzbekiston Respublikasi Vazirlar Mahkamasining qarori",
+      "title": "Qashqadaryo viloyatida nemis tilini oʻqitishni ommalashtirish va malakali mehnat migratsiyasini rivojlantirish chora-tadbirlari toʻgʻrisida",
+      "adopted_date": "29.12.2026",
+      "effective_date": "30.12.2026",
+      "importance": 9,
+      "sector": "talim",
+      "secondary_sectors": [
+        "mehnat",
+        "biznes"
+      ],
+      "tags": [
+        "talim",
+        "mehnat",
+        "biznes",
+        "nemistili",
+        "migratsiya",
+        "qashqadaryo",
+        "fargʻona",
+        "haydovchilar"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8707522",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8707522",
+      "telegraph_en_url": "https://telegra.ph/704-Measures-to-popularize-the-German-language-and-develop-qualified-labor-migration-in-Qashqadaryo-12-30",
+      "telegraph_ru_url": "https://telegra.ph/704-Mery-po-populyarizacii-nemeckogo-yazyka-i-razvitiyu-kvalificirovannoj-trudovoj-migracii-v-Kashkadare-12-30",
+      "telegram_message_id": 137,
+      "telegram_url": "https://t.me/lextahlil/137",
+      "published_at": "2026-12-30T16:24:40+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Qashqadaryoda nemis tilini oʻqitish va malakali migratsiyani rivojlantirish chora-tadbirlari",
+        "one_liner": "Qashqadaryo viloyatida nemis tilini oʻqitishni ommalashtirish va Germaniyaga malakali mehnat migratsiyasini kengaytirish tartibi tasdiqlandi.",
+        "change_type": "new",
+        "what_changed": [
+          "Qashqadaryo va Fargʻona viloyatlarida \"Prosica GmbH\" kompaniyasi bilan hamkorlikda xalqaro haydovchilarni tayyorlash markazlari tashkil etildi.",
+          "2027/2028 oʻquv yilidan boshlab Qashqadaryo viloyatida nemis tilini oʻqitish hajmi bosqichma-bosqich oshiriladi va qoʻshimcha kvotalar ajratiladi.",
+          "Tinglovchilarga oʻqish xarajatlarini qoplash uchun mahalliy byudjetlar va jamgʻarmalar hisobidan foizsiz ssudalar berish tartibi joriy etildi."
+        ],
+        "who_affected": "Qashqadaryo va Fargʻona viloyatlari aholisi, taʼlim muassasalari, oʻquvchilar hamda Germaniyada ishlash istagida boʻlgan fuqarolar.",
+        "effective_date": "30.12.2026",
+        "key_numbers": [
+          "200 nafar",
+          "100 nafar",
+          "1 mart 2027",
+          "2000 nafar"
+        ],
+        "action_required": "Germaniyada ishlash yoki nemis tilini oʻrganish istagidagi fuqarolar tashkil etilayotgan markazlar va oʻquv kurslariga murojaat qilishlari mumkin.",
+        "old_vs_new": "",
+        "practical_example": "Qashqadaryo yoki Fargʻona viloyatida yashovchi fuqaro haydovchilik kurslarida oʻqib, Germaniya talablariga mos ravishda C, CE, D toifalarini olib, foizsiz ssuda yordamida oʻqish xarajatlarini qoplashi mumkin.",
+        "related_comparison": "Ushbu hujjat oldingi texnik oʻzgartirishlarga oid hujjatlardan farqli oʻlaroq, toʻgʻridan-toʻgʻri taʼlim va xalqaro mehnat migratsiyasini rivojlantirishga qaratilgan keng koʻlamli chora-tadbirlarni belgilaydi."
+      },
+      "en": {
+        "headline": "Measures to popularize the German language and develop qualified labor migration in Qashqadaryo",
+        "one_liner": "Provisions approved to popularize German language learning and expand qualified labor migration to Germany in the Qashqadaryo region.",
+        "change_type": "new",
+        "what_changed": [
+          "International driver training centers were established in Qashqadaryo and Fergana regions in cooperation with \"Prosica GmbH\".",
+          "Starting from the 2027/2028 academic year, German language teaching scope will be expanded step-by-step with additional quotas in Qashqadaryo.",
+          "Interest-free loans from local budgets and funds are introduced to cover training costs for trainees."
+        ],
+        "who_affected": "Residents of Qashqadaryo and Fergana regions, educational institutions, students, and citizens wishing to work in Germany.",
+        "effective_date": "30.12.2026",
+        "key_numbers": [
+          "200",
+          "100",
+          "March 1, 2027",
+          "2000"
+        ],
+        "action_required": "Citizens wishing to learn German or work in Germany can apply to the newly established centers and training courses.",
+        "old_vs_new": "",
+        "practical_example": "A resident of Qashqadaryo or Fergana can study at the driver training center, obtain C, CE, D categories according to EU standards, and cover training expenses using interest-free loans.",
+        "related_comparison": "Unlike previous technical updates, this document establishes a comprehensive framework for education and international labor migration development."
+      },
+      "ru": {
+        "headline": "Меры по популяризации немецкого языка и развитию квалифицированной трудовой миграции в Кашкадарье",
+        "one_liner": "Утверждены меры по расширению преподавания немецкого языка и развитию квалифицированной трудовой миграции в Германии в Кашкадарьинской области.",
+        "change_type": "new",
+        "what_changed": [
+          "В Кашкадарьинской и Ферганской областях созданы центры подготовки международных водителей в сотрудничестве с \"Prosica GmbH\".",
+          "С 2027/2028 учебного года в Кашкадарье поэтапно расширится объем преподавания немецкого языка с выделением дополнительных квот.",
+          "Введен порядок предоставления беспроцентных ссуд за счет местных бюджетов и фондов для покрытия расходов на обучение слушателей."
+        ],
+        "who_affected": "Жители Кашкадарьинской и Ферганской областей, образовательные учреждения, учащиеся и граждане, желающие работать в Германии.",
+        "effective_date": "30.12.2026",
+        "key_numbers": [
+          "200",
+          "100",
+          "1 марта 2027 г.",
+          "2000"
+        ],
+        "action_required": "Граждане, желающие изучать немецкий язык или работать в Германии, могут обратиться в создаваемые центры и учебные курсы.",
+        "old_vs_new": "",
+        "practical_example": "Житель Кашкадарьи или Ферганы может пройти обучение в учебном центре водителей, получить категории C, CE, D по стандартам ЕС и покрыть расходы на обучение за счет беспроцентной ссуды.",
+        "related_comparison": "В отличие от предыдущих документов технического характера, данный акт определяет комплексные меры по развитию образования и международной трудовой миграции."
+      }
+    },
+    {
+      "doc_id": "-8707025",
+      "doc_number": "PF-287",
+      "doc_type": "Oʻzbekiston Respublikasi Prezidentining Farmoni",
+      "title": "Kasbiy va oliy taʼlim tizimiga nufuzli xorijiy taʼlim dasturlarini jalb etishni qoʻllab-quvvatlash va sohada xususiy sektor ishtirokini kengaytirish chora-tadbirlari toʻgʻrisida",
+      "adopted_date": "29.12.2026",
+      "effective_date": "30.12.2026",
+      "importance": 9,
+      "sector": "talim",
+      "secondary_sectors": [
+        "biznes",
+        "soliq"
+      ],
+      "tags": [
+        "talim",
+        "biznes",
+        "soliq",
+        "taʼlim",
+        "oliy_talim",
+        "kasbiy_talim",
+        "nodavlat_sektor",
+        "xorijiy_dasturlar"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8707025",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8707025",
+      "telegraph_en_url": "https://telegra.ph/PF-287-Measures-to-support-the-introduction-of-prestigious-foreign-educational-programs-in-vocational-and-higher-education-and-e-12-30",
+      "telegraph_ru_url": "https://telegra.ph/PF-287-Mery-po-podderzhke-privlecheniya-avtoritetnyh-zarubezhnyh-obrazovatelnyh-programm-v-sistemu-professionalnogo-i-vysshego-o-12-30",
+      "telegram_message_id": 134,
+      "telegram_url": "https://t.me/lextahlil/134",
+      "published_at": "2026-12-30T16:24:01+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Kasbiy va oliy taʼlimga nufuzli xorijiy dasturlarni jalb etish va xususiy sektorni qoʻllab-quvvatlash chora-tadbirlari",
+        "one_liner": "Kasbiy va oliy taʼlim tizimiga xorijiy taʼlim dasturlarini joriy etish hamda nodavlat sektorni rivojlantirish uchun keng imtiyozlar va subsidiyalar belgilanadi.",
+        "change_type": "new",
+        "what_changed": [
+          "Xorazm va Qashqadaryo viloyatlarida umumiy oʻrta va kasbiy taʼlimni bogʻlovchi \"Kasblar shaharchasi\" oʻquv-amaliy markazlari tashkil etildi.",
+          "Nodavlat kasbiy taʼlim tashkilotlariga iqtisodiyotning ustuvor sohalari boʻyicha oʻquv binolarini ijara toʻlash va kommunal xizmatlar xarajatlarining 50 foizigacha qismiga 5 yil davomida subsidiya ajratiladi.",
+          "Xususiy sektor tomonidan nufuzli xorijiy oliy taʼlim tashkilotlarining filiallari va franchiza asosidagi dasturlarini ochishga moliyaviy va soliq imtiyozlari beriladi."
+        ],
+        "who_affected": "Nodavlat taʼlim tashkilotlari, kasbiy va oliy taʼlim muassasalari, tadbirkorlar hamda oʻquvchi-talabalar.",
+        "effective_date": "30.12.2026",
+        "key_numbers": [
+          "100 million soʻm",
+          "200 million soʻm",
+          "50 foiz",
+          "25 ming AQSh dollari",
+          "5 yil"
+        ],
+        "action_required": "Nodavlat taʼlim xizmatlarini koʻrsatuvchi tadbirkorlar va taʼlim tashkilotlari yangi tartib, subsidiya va imtiyozlardan foydalanish uchun tegishli idoralarga murojaat qilishlari mumkin.",
+        "old_vs_new": "Avval: Nodavlat kasbiy va oliy taʼlim tashkilotlari uchun bunday keng miqyosli subsidiyalar, soliq imtiyozlari hamda xorijiy franchizalarni qoʻllab-quvvatlash mexanizmlari mavjud emas edi. → Endi: Iqtisodiyotning ustuvor sohalari boʻyicha oʻquv binolari ijarasi va kommunal xarajatlarning 50 foizi qoplanadi, shuningdek soliq va bojxona imtiyozlari taqdim etiladi.",
+        "practical_example": "Nodavlat kasbiy taʼlim tashkilotini ochgan tadbirkor oʻquv binolari ijarasi va kommunal xarajatlarning 50 foizigacha qismini Davlat budjetidan subsidiya sifatida olish imkoniyatiga ega boʻladi.",
+        "related_comparison": "Oldingi PF-265 farmonida maktabgacha va umumiy oʻrta taʼlimni rivojlantirish hamda nodavlat sektorni qoʻllab-quvvatlash masalalari koʻrib chiqilgan boʻlsa, ushbu PF-287-son Farmon aynan kasbiy va oliy taʼlim tizimiga xorijiy dasturlarni jalb etish hamda xususiy sektor ishtirokini kengaytirishga qaratilgani bilan farqlanadi."
+      },
+      "en": {
+        "headline": "Measures to support the introduction of prestigious foreign educational programs in vocational and higher education and expand private sector participation",
+        "one_liner": "Broad privileges and subsidies are established to introduce foreign educational programs into vocational and higher education systems and develop the private sector.",
+        "change_type": "new",
+        "what_changed": [
+          "\"Kasblar shaharchasi\" training and practical centers connecting general secondary and vocational education were established in Khorezm and Kashkadarya regions.",
+          "Non-state vocational education organizations will be allocated subsidies for 5 years to cover up to 50 percent of their educational building lease and utility expenses.",
+          "Financial and tax privileges are granted to the private sector for opening branches and franchise-based programs of prestigious foreign higher education institutions."
+        ],
+        "who_affected": "Non-state educational organizations, vocational and higher education institutions, entrepreneurs, and students.",
+        "effective_date": "30.12.2026",
+        "key_numbers": [
+          "100 million sums",
+          "200 million sums",
+          "50 percent",
+          "25 thousand US dollars",
+          "5 years"
+        ],
+        "action_required": "Entrepreneurs and educational organizations providing non-state educational services can apply to relevant authorities to utilize the new procedures, subsidies, and privileges.",
+        "old_vs_new": "Before: Such large-scale subsidies, tax privileges, and foreign franchise support mechanisms were absent for non-state vocational and higher education organizations. -> Now: Up to 50 percent of building lease and utility costs are covered for priority economic sectors, alongside tax and customs privileges.",
+        "practical_example": "An entrepreneur opening a non-state vocational training organization can receive state subsidies covering up to 50 percent of building lease and utility expenses.",
+        "related_comparison": "While the previous Decree No. PF-265 focused on preschool and general secondary education and supporting the private sector, this Decree No. PF-287 specifically targets the attraction of foreign programs and expanding private participation in vocational and higher education."
+      },
+      "ru": {
+        "headline": "Mеры по поддержке привлечения авторитетных зарубежных образовательных программ в систему профессионального и высшего образования и расширения участия частного сектора",
+        "one_liner": "Устанавливаются широкие льготы и субсидии для внедрения зарубежных образовательных программ в системы профессионального и высшего образования и развития частного сектора.",
+        "change_type": "new",
+        "what_changed": [
+          "В Хорезмской и Кашкадарьинской областях созданы учебно-практические центры \"Kasblar shaharchasi\", связывающие общее среднее и профессиональное образование.",
+          "Негосударственным организациям профессионального образования сроком на 5 лет выделяются субсидии на покрытие до 50 процентов расходов по аренде учебных зданий и коммунальным услугам.",
+          "Частному сектору предоставляются финансовые и налоговые льготы для открытия филиалов и программ на основе франшизы авторитетных зарубежных вузов."
+        ],
+        "who_affected": "Негосударственные образовательные организации, учреждения профессионального и высшего образования, предприниматели и учащиеся.",
+        "effective_date": "30.12.2026",
+        "key_numbers": [
+          "100 миллионов сумов",
+          "200 миллионов сумов",
+          "50 процентов",
+          "25 тысяч долларов США",
+          "5 лет"
+        ],
+        "action_required": "Предприниматели и образовательные организации, оказывающие негосударственные образовательные услуги, могут обратиться в уполномоченные органы для использования новых процедур, субсидий и льгот.",
+        "old_vs_new": "Было: Подобные масштабные субсидии, налоговые льготы и механизмы поддержки зарубежных франшиз для негосударственных организаций проф- и высшего образования отсутствовали. -> Стало: Возмещается до 50 процентов затрат на аренду зданий и коммунальные услуги по приоритетным направлениям экономики, предоставляются налоговые и таможенные льготы.",
+        "practical_example": "Предприниматель, открывший негосударственную организацию профобразования, сможет получить государственную субсидию на покрытие до 50 процентов расходов по аренде учебных помещений и коммуслугам.",
+        "related_comparison": "Если предыдущий Указ № ПФ-265 был направлен на развитие дошкольного и общего среднего образования и поддержку частного сектора, то настоящий Указ № ПФ-287 нацелен именно на привлечение зарубежных программ и расширение участия частного сектора в профессиональном и высшем образовании."
+      }
+    },
+    {
+      "doc_id": "-8705862",
+      "doc_number": "KSQ-12",
+      "doc_type": "Oʻzbekiston Respublikasi Konstitutsiyaviy sudining qarori",
+      "title": "Oʻzbekiston Respublikasi Konstitutsiyaviy sudining mamlakatdagi konstitutsiyaviy qonuniylikning holati toʻgʻrisidagi axborotini tasdiqlash haqida",
+      "adopted_date": "29.12.2026",
+      "effective_date": "30.12.2026",
+      "importance": 9,
+      "sector": "sud",
+      "secondary_sectors": [
+        "davlat",
+        "kodeks"
+      ],
+      "tags": [
+        "sud",
+        "davlat",
+        "kodeks",
+        "konstitutsiyaviysud",
+        "konstitutsiyaviyqonuniylik",
+        "axborot",
+        "suv",
+        "sudhuquqislohotlari"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8705862",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8705862",
+      "telegraph_en_url": "https://telegra.ph/KSQ-12-Information-on-the-state-of-constitutional-legality-in-Uzbekistan-for-2026-approved-12-30",
+      "telegraph_ru_url": "https://telegra.ph/KSQ-12-Utverzhdena-informaciya-Konstitucionnogo-suda-o-sostoyanii-konstitucionnoj-zakonnosti-v-strane-za-2026-god-12-30",
+      "telegram_message_id": 130,
+      "telegram_url": "https://t.me/lextahlil/130",
+      "published_at": "2026-12-30T16:23:42+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Konstitutsiyaviy sudning 2026 yildagi qonuniylik holati haqidagi axboroti tasdiqlandi",
+        "one_liner": "Konstitutsiyaviy суднинг 2026 йилдаги мамлакатдаги конституциявий қонунийликнинг ҳолати тўғрисидаги ахбороти маъқулланди.",
+        "change_type": "organizational",
+        "what_changed": [
+          "2026 yilda Konstitutsiyani ҳаётга татбиқ этиш бўйича амалга оширилган тизимли ишлар сарhisob қилинди.",
+          "Конституциявий судга келиб тушган мурожаатлар (2 638 та) ва уларнинг ҳудудий кесими таҳлил қилинди.",
+          "Судлар томонидан Конституция нормаларини бевосита қўллаш амалиёти ва қонунчиликдаги мавjud бўшлиқлар юзасидан таклифлар берилди."
+        ],
+        "who_affected": "Barcha davlat organlari, sudlar, huquqni muhofaza qiluvchi idoralar, fuqarolar va tadbirkorlar",
+        "effective_date": "30.12.2026",
+        "key_numbers": [
+          "2638",
+          "83",
+          "359",
+          "605228"
+        ],
+        "action_required": "Davlat organlari va mansabdor shaxslar o'z faoliyatida konstitutsiyaviy normalarga qat'iy rioya etishlari shart.",
+        "old_vs_new": "",
+        "practical_example": "Fuqarolar va yuridik shaxslar o'zlarining buzilgan huquqlarini tiklashda Konstitutsiya normalarini to'g'ridan-to'g'ri qo'llash bo'yicha sudlarga murojaat qilish imkoniyatidan foydalanishlari mumkin.",
+        "related_comparison": "Ushbu hujjat mamlakatdagi konstitutsiyaviy qonuniylikning yillik yakunlarini sarhisob qilishi bilan avvalgi tahliliy materiallardan farq qiladi."
+      },
+      "en": {
+        "headline": "Information on the state of constitutional legality in Uzbekistan for 2026 approved",
+        "one_liner": "The Constitutional Court approved the annual report on the state of constitutional legality in the country for 2026.",
+        "change_type": "organizational",
+        "what_changed": [
+          "Summarized systematic work on implementing the updated Constitution in 2026.",
+          "Analyzed incoming appeals to the Constitutional Court (2,638 total) across regions.",
+          "Provided proposals on the direct application of constitutional norms by courts and existing legislative gaps."
+        ],
+        "who_affected": "All state authorities, courts, law enforcement agencies, citizens, and entrepreneurs",
+        "effective_date": "30.12.2026",
+        "key_numbers": [
+          "2638",
+          "83",
+          "359",
+          "605228"
+        ],
+        "action_required": "State bodies and officials must strictly adhere to constitutional norms in their daily activities.",
+        "old_vs_new": "",
+        "practical_example": "Citizens and legal entities can apply to courts relying directly on constitutional provisions to protect their violated rights.",
+        "related_comparison": "This document summarizes annual constitutional compliance compared to previous specialized reviews."
+      },
+      "ru": {
+        "headline": "Утверждена информация Конституционного суда о состоянии конституционной законности в стране за 2026 год",
+        "one_liner": "Конституционный суд подвел итоги и утвердил отчет о состоянии конституционной законности в Узбекистане за 2026 год.",
+        "change_type": "organizational",
+        "what_changed": [
+          "Подведены итоги системной работы по реализации обновленной Конституции в 2026 году.",
+          "Проанализированы обращения, поступившие в Конституционный суд (всего 2 638), в разрезе регионов.",
+          "Представлены предложения по практике прямого применения конституционных норм судами и устранению пробелов в законодательстве."
+        ],
+        "who_affected": "Все государственные органы, суды, правоохранительные структуры, граждане и предприниматели",
+        "effective_date": "30.12.2026",
+        "key_numbers": [
+          "2638",
+          "83",
+          "359",
+          "605228"
+        ],
+        "action_required": "Государственные органы и должностные лица обязаны неукоснительно соблюдать нормы Конституции в своей деятельности.",
+        "old_vs_new": "",
+        "practical_example": "Граждане и юридические лица могут использовать прямое применение норм Конституции при обращении в суды для защиты своих прав.",
+        "related_comparison": "Документ подводит общие итоги конституционной законности в отличие от предыдущих узкоспециализированных актов."
+      }
+    },
     {
       "doc_id": "reg:10487",
       "doc_number": "10487",
