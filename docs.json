@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T10:11:02+00:00",
+  "generated_at": "2026-12-31T18:00:54+00:00",
   "channel": "@lextahlil",
   "channel_url": "https://t.me/lextahlil",
-  "total_documents": 97,
+  "total_documents": 99,
   "sectors": [
     {
       "code": "it",
@@ -26,7 +26,7 @@
       "uz": "Biznes va tadbirkorlik",
       "en": "Business & Entrepreneurship",
       "ru": "Бизнес и предпринимательство",
-      "count": 53
+      "count": 54
     },
     {
       "code": "bank",
@@ -34,7 +34,7 @@
       "uz": "Bank va kredit",
       "en": "Banking & Credit",
       "ru": "Банки и кредиты",
-      "count": 5
+      "count": 6
     },
     {
       "code": "talim",
@@ -66,7 +66,7 @@
       "uz": "Uy-joy va qurilish",
       "en": "Housing & Construction",
       "ru": "Жильё и строительство",
-      "count": 1
+      "count": 3
     },
     {
       "code": "mehnat",
@@ -82,7 +82,7 @@
       "uz": "Ijtimoiy himoya",
       "en": "Social Protection",
       "ru": "Социальная защита",
-      "count": 10
+      "count": 11
     },
     {
       "code": "energetika",
@@ -170,21 +170,21 @@
       "uz": "Davlat boshqaruvi",
       "en": "Governance & Law",
       "ru": "Госуправление и право",
-      "count": 46
+      "count": 47
     }
   ],
   "stats": {
-    "total": 97,
-    "lexuz_count": 86,
+    "total": 99,
+    "lexuz_count": 88,
     "official_count": 2,
     "draft_count": 9,
-    "high_impact_count": 45,
-    "last_7d_count": 61,
-    "avg_importance": 7.1,
+    "high_impact_count": 47,
+    "last_7d_count": 62,
+    "avg_importance": 7.2,
     "source_counts": [
       {
         "label": "lex.uz",
-        "count": 86
+        "count": 88
       },
       {
         "label": "regulation.adliya.uz",
@@ -200,7 +200,7 @@
       }
     ],
     "change_counts": {
-      "new": 42,
+      "new": 44,
       "info": 5,
       "amendment": 27,
       "draft": 9,
@@ -210,6 +210,203 @@
     "recent_numbers": []
   },
   "documents": [
+    {
+      "doc_id": "-8707772",
+      "doc_number": "709",
+      "doc_type": "Oʻzbekiston Respublikasi Vazirlar Mahkamasining qarori",
+      "title": "Aholini favqulodda vaziyatlardan muhofaza qilishda “mahallabay” va “xonadonbay” tamoyili asosida ishlash tartibi toʻgʻrisidagi nizomni tasdiqlash haqida",
+      "adopted_date": "30.12.2026",
+      "effective_date": "30.12.2026",
+      "importance": 8,
+      "sector": "davlat",
+      "secondary_sectors": [
+        "ijtimoiy",
+        "uyjoy"
+      ],
+      "tags": [
+        "davlat",
+        "ijtimoiy",
+        "uyjoy",
+        "mahallabay",
+        "xonadonbay",
+        "favquloddavaziyatlar",
+        "profilaktika",
+        "mahalla"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8707772",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8707772",
+      "telegraph_en_url": "https://telegra.ph/709-A-new-mahalla-by-mahalla-system-for-preventing-emergencies-was-approved-12-31",
+      "telegraph_ru_url": "https://telegra.ph/709-Utverzhden-poryadok-raboty-po-predotvrashcheniyu-chrezvychajnyh-situacij-na-osnove-principa-mahallabaj-12-31",
+      "telegram_message_id": 189,
+      "telegram_url": "https://t.me/lextahlil/189",
+      "published_at": "2026-12-31T18:00:36+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Mahallalarda favqulodda vaziyatlarning oldini olishning \"mahallabay\" tizimi tasdiqlandi",
+        "one_liner": "Aholini favqulodda vaziyatlardan muhofaza qilish boʻyicha \"mahallabay\" va \"xonadonbay\" ishlash tartibi belgilandi.",
+        "change_type": "new",
+        "what_changed": [
+          "Mahallalar xavf darajasiga koʻra \"qizil\", \"sariq\" va \"yashil\" toifalarga ajratildi.",
+          "Har bir mahallada davlat nazorati inspektorining \"Mahalla muhofazasi\" xizmat xonalari tashkil etilishi belgilandi.",
+          "Favqulodda vaziyatlar vazirligining \"E-inspektor\" dasturiy majmuasi hamda \"Raqamli mahalla\" platformasi integratsiyasi yoʻlga qoʻyildi."
+        ],
+        "who_affected": "Mahalla fuqarolar yigʻinlari, Favqulodda vaziyatlar vazirligi, hududiy hokimliklar va barcha fuqarolar.",
+        "effective_date": "30.12.2026",
+        "key_numbers": [
+          "2027 yil 1 dekabrga qadar \"E-inspektor\" maxsus moduli ishga tushirilishi",
+          "2027 yil 1 fevralga qadar har bir mahallada \"Mahalla muhofazasi\" xizmat xonalari tashkil etilishi"
+        ],
+        "action_required": "Mahalla raislari va masʼul idoralar xizmat xonalarini tashkil etish hamda \"xonadonbay\" profilaktika tadbirlarini amalga oshirishda koʻmaklashishi zarur.",
+        "old_vs_new": "",
+        "practical_example": "Xavf darajasi \"qizil\" deb belgilangan mahallalarda favqulodda vaziyatlarning oldini olish boʻyicha maxsus \"xonadonbay\" oʻrganishlar va manzilli profilaktika tadbirlari muntazam ravishda olib boriladi.",
+        "related_comparison": ""
+      },
+      "en": {
+        "headline": "A new \"mahalla-by-mahalla\" system for preventing emergencies was approved",
+        "one_liner": "Procedures for working on the basis of \"mahalla-by-mahalla\" and \"household-by-household\" principles in protecting the population from emergencies have been established.",
+        "change_type": "new",
+        "what_changed": [
+          "Mahallas are categorized into \"red\", \"yellow\", and \"green\" danger levels.",
+          "Establishment of \"Mahalla Protection\" service rooms for state supervision inspectors in each mahalla.",
+          "Integration of the Ministry of Emergency Situations' \"E-inspector\" software complex with the \"Digital Mahalla\" platform."
+        ],
+        "who_affected": "Mahalla citizens' assemblies, the Ministry of Emergency Situations, local hokimiyats, and all citizens.",
+        "effective_date": "30.12.2026",
+        "key_numbers": [
+          "December 1, 2027 - deadline to launch the \"E-inspector\" special module",
+          "February 1, 2027 - deadline to establish \"Mahalla Protection\" service rooms in every mahalla"
+        ],
+        "action_required": "Mahalla chairpersons and responsible authorities must assist in establishing service rooms and implementing household prevention measures.",
+        "old_vs_new": "",
+        "practical_example": "In mahallas classified as \"red\" danger levels, special household-by-household inspections and targeted preventive measures will be regularly conducted.",
+        "related_comparison": ""
+      },
+      "ru": {
+        "headline": "Утвержден порядок работы по предотвращению чрезвычайных ситуаций на основе принципа «махаллабай»",
+        "one_liner": "Установлен порядок работы на основе принципов «махаллабай» и «хонадонбай» по защите населения от чрезвычайных ситуаций.",
+        "change_type": "new",
+        "what_changed": [
+          "Махалли разделены на категории опасности «красная», «желтая» и «зеленая».",
+          "Предусмотрено создание служебных помещений «Защита махалли» для инспекторов государственного надзора в каждой махалле.",
+          "Запущена интеграция программного комплекса МЧС «E-inspektor» с платформой «Цифровая махалла»."
+        ],
+        "who_affected": "Сходы граждан махаллей, Министерство по чрезвычайным ситуациям, местные хокимияты и все граждане.",
+        "effective_date": "30.12.2026",
+        "key_numbers": [
+          "До 1 декабря 2027 года - запуск специального модуля «E-inspektor»",
+          "До 1 февраля 2027 года - создание служебных помещений «Защита махалли» в каждой махалле"
+        ],
+        "action_required": "Председателям махаллей и ответственным ведомствам необходимо содействовать в организации служебных помещений и проведении профилактических мероприятий.",
+        "old_vs_new": "",
+        "practical_example": "В махаллях с «красным» уровнем опасности регулярно проводятся адресные профилактические мероприятия и обходы домохозяйств.",
+        "related_comparison": ""
+      }
+    },
+    {
+      "doc_id": "-8707770",
+      "doc_number": "PF-285",
+      "doc_type": "Oʻzbekiston Respublikasi Prezidentining Farmoni",
+      "title": "Bozor tamoyillariga asoslangan ipoteka dasturini yanada takomillashtirish va yangi moliyaviy mexanizmlarni joriy etish chora-tadbirlari toʻgʻrisida",
+      "adopted_date": "29.12.2026",
+      "effective_date": "30.12.2026",
+      "importance": 9,
+      "sector": "bank",
+      "secondary_sectors": [
+        "uyjoy",
+        "biznes"
+      ],
+      "tags": [
+        "bank",
+        "uyjoy",
+        "biznes",
+        "ipoteka",
+        "subsidiya",
+        "kompensatsiya"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8707770",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8707770",
+      "telegraph_en_url": "https://telegra.ph/PF-285-Measures-to-further-improve-the-market-based-mortgage-lending-program-12-31",
+      "telegraph_ru_url": "https://telegra.ph/PF-285-Mery-po-dalnejshemu-sovershenstvovaniyu-ipotechnoj-programmy-na-osnove-rynochnyh-principov-12-31",
+      "telegram_message_id": 186,
+      "telegram_url": "https://t.me/lextahlil/186",
+      "published_at": "2026-12-31T18:00:25+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Bozor tamoyillariga asoslangan ipoteka dasturini takomillashtirish chora-tadbirlari",
+        "one_liner": "Aholini uy-joy bilan ta'minlashda ipoteka krediti hajmini oshirish, yangi moliyaviy mexanizmlar va subsidiya turlarini joriy etish belgilandi.",
+        "change_type": "new",
+        "what_changed": [
+          "Iqtisodiyot va moliya vazirligi huzurida yuridik shaxs maqomiga ega bo'lmagan Ipotekani qo'llab-quvvatlash va kafolatlash davlat maqsadli jamg'armasi tashkil etildi.",
+          "Ipoteka kreditlariga subsidiyalarni hududlar kesimida bozor tamoyillari asosida taqsimlash va 2027 yilda dastlabki badalning bir qismini qoplash uchun 30 million so'm miqdorida subsidiya berilishi belgilandi.",
+          "Ipoteka kreditini olishda fuqarolarning dastlabki badaliga qo'yiladigan talabni yengillashtirish uchun ipotekani kafolatlash mexanizmi joriy etildi.",
+          "2027 yil 1 oktyabrga qadar ipoteka krediti bo'yicha subsidiya olish imkoniyatini oldindan baholovchi \"Subsidiya preskoring\" bepul xizmati ishga tushirilishi belgilandi."
+        ],
+        "who_affected": "Ipoteka krediti oluvchi fuqarolar, tijorat banklari va \"O'zbekiston ipotekani qayta moliyalash kompaniyasi\" AJ",
+        "effective_date": "30.12.2026",
+        "key_numbers": [
+          "23 trillion so'mdan 32 trillion so'mga (2030 yilga borib ipoteka kreditlari yillik hajmi)",
+          "25 foiz (ipoteka kreditlarining eng ko'p miqdorini oshirish)",
+          "30 million so'm (dastlabki badalning bir qismini qoplash uchun subsidiya)",
+          "20 ming nafar fuqaro (2027 yilda kompensatsiya oluvchilar)"
+        ],
+        "action_required": "Ipoteka krediti va subsidiya olish istagida bo'lgan fuqarolar joriy etiladigan yangi tartiblar va \"Subsidiya preskoring\" xizmatidan foydalanishlari mumkin.",
+        "old_vs_new": "Avval: Ipoteka subsidiyalari va qayta moliyalash mexanizmlari amaldagi standart shartlarda amalga oshirilgan bo'lsa → Endi: Ipotekani qo'llab-quvvatlash va kafolatlash jamg'armasi orqali bosqichma-bosqich moliyalashtirish, tabaqalashtirilgan shartlar va preskoring mexanizmlari joriy etildi.",
+        "practical_example": "Masalan, 2027 yilda birlamchi uy-joy bozoridan kvartira sotib olmoqchi bo'lgan fuqaro dastlabki badalning bir qismini qoplash uchun 30 million so'm miqdorida subsidiya olishi mumkin bo'ladi.",
+        "related_comparison": ""
+      },
+      "en": {
+        "headline": "Measures to further improve the market-based mortgage lending program",
+        "one_liner": "New financial mechanisms, expanded mortgage volumes, and targeted subsidies have been introduced to improve housing conditions for the population.",
+        "change_type": "new",
+        "what_changed": [
+          "A State Targeted Mortgage Support and Guarantee Fund was established under the Ministry of Economy and Finance without forming a legal entity.",
+          "Subsidies for mortgage loans will be distributed based on market principles across regions, providing a 30 million soum subsidy to cover part of the initial down payment in 2027.",
+          "A mortgage guarantee mechanism was introduced to ease down payment requirements for citizens.",
+          "A free 'Subsidy Prescoring' service will be launched by October 1, 2027, to pre-evaluate eligibility for mortgage subsidies."
+        ],
+        "who_affected": "Citizens applying for mortgage loans, commercial banks, and the Uzbekistan Mortgage Refinancing Company",
+        "effective_date": "30.12.2026",
+        "key_numbers": [
+          "From 23 trillion to 32 trillion soums (annual mortgage volume by 2030)",
+          "25 percent (maximum increase for differentiated mortgage terms)",
+          "30 million soums (subsidy for initial down payment)",
+          "20,000 citizens (compensation recipients in 2027)"
+        ],
+        "action_required": "Citizens planning to apply for mortgages and housing subsidies should utilize the new procedures and upcoming prescoring tools.",
+        "old_vs_new": "Before: Mortgage subsidies and refinancing operated under standard rules → Now: Transitioned to a targeted Fund-based financing model with specialized guarantees and prescoring.",
+        "practical_example": "For instance, a citizen purchasing an apartment in the primary housing market in 2027 can receive a 30 million soum subsidy to cover part of the initial deposit.",
+        "related_comparison": ""
+      },
+      "ru": {
+        "headline": "Меры по дальнейшему совершенствованию ипотечной программы на основе рыночных принципов",
+        "one_liner": "Введены новые финансовые механизмы, расширены объемы ипотеки и обновлен порядок предоставления субсидий для улучшения жилищных условий населения.",
+        "change_type": "new",
+        "what_changed": [
+          "При Министерстве экономики и финансов создан Целевой государственный фонд поддержки и гарантирования ипотеки без образования юридического лица.",
+          "Введено распределение субсидий по регионам на основе рыночных принципов, включая выделение в 2027 году субсидии в размере 30 млн сумов на покрытие части первоначального взноса.",
+          "Внедрен механизм ипотечного гарантирования для смягчения требований к первоначальному взносу граждан.",
+          "До 1 октября 2027 года будет запущен бесплатный сервис «Субсидия прескоринг» для предварительной оценки возможности получения субсидии."
+        ],
+        "who_affected": "Граждане, оформляющие ипотечные кредиты, коммерческие банки и АО «Компания по рефинансированию ипотеки Узбекистана»",
+        "effective_date": "30.12.2026",
+        "key_numbers": [
+          "С 23 триллионов до 32 триллионов сумов (годовой объем ипотеки к 2030 году)",
+          "25 процентов (повышение предельных сумм дифференцированной ипотеки)",
+          "30 миллионов сумов (субсидия на покрытие части первоначального взноса)",
+          "20 тысяч граждан (получатели компенсаций в 2027 году)"
+        ],
+        "action_required": "Гражданам, планирующим получение ипотечных кредитов и субсидий, рекомендуется учитывать новые правила и использовать цифровые сервисы предварительной оценки.",
+        "old_vs_new": "Было: Финансирование и субсидии осуществлялись по стандартным действующим правилам → Стало: Поэтапный переход на финансирование через Фонд поддержки и гарантирования ипотеки с внедрением прескоринга и дифференцированных условий.",
+        "practical_example": "Например, в 2027 году гражданин при покупке квартиры на первичном рынке сможет получить субсидию в размере 30 млн сумов на частичное покрытие первоначального взноса.",
+        "related_comparison": ""
+      }
+    },
     {
       "doc_id": "-8707804",
       "doc_number": "PQ-458",
