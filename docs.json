@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T18:00:54+00:00",
+  "generated_at": "2026-12-31T23:25:43+00:00",
   "channel": "@lextahlil",
   "channel_url": "https://t.me/lextahlil",
-  "total_documents": 99,
+  "total_documents": 100,
   "sectors": [
     {
       "code": "it",
@@ -18,7 +18,7 @@
       "uz": "Soliq va moliya",
       "en": "Tax & Finance",
       "ru": "Налоги и финансы",
-      "count": 22
+      "count": 23
     },
     {
       "code": "biznes",
@@ -154,7 +154,7 @@
       "uz": "Kodekslar va nazariya",
       "en": "Codes & Legal Theory",
       "ru": "Кодексы и теория права",
-      "count": 18
+      "count": 19
     },
     {
       "code": "xalqaro",
@@ -170,21 +170,21 @@
       "uz": "Davlat boshqaruvi",
       "en": "Governance & Law",
       "ru": "Госуправление и право",
-      "count": 47
+      "count": 48
     }
   ],
   "stats": {
-    "total": 99,
-    "lexuz_count": 88,
+    "total": 100,
+    "lexuz_count": 89,
     "official_count": 2,
     "draft_count": 9,
     "high_impact_count": 47,
-    "last_7d_count": 62,
+    "last_7d_count": 60,
     "avg_importance": 7.2,
     "source_counts": [
       {
         "label": "lex.uz",
-        "count": 88
+        "count": 89
       },
       {
         "label": "regulation.adliya.uz",
@@ -200,9 +200,9 @@
       }
     ],
     "change_counts": {
+      "amendment": 28,
       "new": 44,
       "info": 5,
-      "amendment": 27,
       "draft": 9,
       "organizational": 12,
       "repeal": 2
@@ -210,6 +210,102 @@
     "recent_numbers": []
   },
   "documents": [
+    {
+      "doc_id": "8705507",
+      "doc_number": "VII-35-139-7-94-K/26",
+      "doc_type": "Xalq deputatlari Jomboy tumani Kengashining qarori",
+      "title": "Jomboy tumanining 2026-yil IV chorak mahalliy budjet daromadlari va xarajatlarini balansliligini buzmagan holda koʻpaytirish toʻgʻrisida",
+      "adopted_date": "24.12.2026",
+      "effective_date": "24.12.2026",
+      "importance": 6,
+      "sector": "soliq",
+      "secondary_sectors": [
+        "kodeks",
+        "davlat"
+      ],
+      "tags": [
+        "soliq",
+        "kodeks",
+        "davlat",
+        "jomboy",
+        "mahalliybudjet",
+        "mahallajamgarmasi"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/8705507",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/8705507",
+      "telegraph_en_url": "https://telegra.ph/VII-35-139-7-94-K26-Jomboy-district-local-budget-revenues-and-expenditures-for-Q4-2026-increased-12-31",
+      "telegraph_ru_url": "https://telegra.ph/VII-35-139-7-94-K26-Uvelicheny-dohody-i-rashody-mestnogo-byudzheta-Dzhambajskogo-rajona-za-IV-kvartal-2026-goda-12-31",
+      "telegram_message_id": 191,
+      "telegram_url": "https://t.me/lextahlil/191",
+      "published_at": "2026-12-31T23:25:27+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Jomboy tumani mahalliy budjetining 2026-yil IV chorak daromad va xarajatlari koʻpaytirildi",
+        "one_liner": "Jomboy tumanida mahalla jamgʻarmalariga mablagʻ oʻtkazish bilan bogʻliq farqni qoplash uchun mahalliy budjet daromadlari va xarajatlari 1 022 000,0 ming soʻmga oshirildi.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Mahalliy budjet daromadlari va xarajatlari 1 022 000,0 ming soʻmga oshirildi.",
+          "Jismoniy shaxslardan olinadigan mol-mulk va yer soligʻi tushumlarining 10 foizini mahalla jamgʻarmasiga oʻtkazishdan kelib chiqqan farqni qoplash uchun mablagʻ yoʻnaltirildi.",
+          "Tuman Iqtisodiyot va moliya boʻlimiga budjet rejalariga tegishli oʻzgartirish kiritish vazifasi yuklatildi."
+        ],
+        "who_affected": "Jomboy tumani budjet muassasalari, Oʻzbekiston mahallalar uyushmasi Jomboy tuman boʻlimi va tuman mahalliy budjetidan moliyalashtiriluvchi tashkilotlar.",
+        "effective_date": "24.12.2026",
+        "key_numbers": [
+          "1 022 000,0 ming soʻm",
+          "10 foiz",
+          "2026-yil IV chorak"
+        ],
+        "action_required": "Tuman Iqtisodiyot va moliya boʻlimi budjet rejasiga oʻzgartirish kiritishi kerak.",
+        "old_vs_new": "Avval: Jomboy tumani mahalliy budjetining 2026-yil IV chorak daromad va xarajatlari ushbu xarajatlarni oʻz ichiga olmagan edi. → Endi: Mahalla jamgʻarmalari uchun qoʻshimcha 1 022 000,0 ming soʻm mablagʻni qoplash maqsadida budjet daromadlari va xarajatlari shuncha miqdorga oshirildi.",
+        "practical_example": "Jomboy tumanidagi mahallalar jamgʻarmalariga jismoniy shaxslarning mol-mulk va yer soliqlaridan tushgan mablagʻlarning 10 foizini oʻtkazishda yuzaga kelgan 1,022 milliard soʻmlik farq tuman budjeti hisobidan qoplab berildi.",
+        "related_comparison": "Ushbu hujjat mahalliy Kengash reglamenti yoki IIV idoraviy hujjatlaridan farqli oʻlaroq, aniq bir tuman hududida budjet mablagʻlarini taqsimlash va moliyaviy balansni saqlashga qaratilgan amaliy qarordir."
+      },
+      "en": {
+        "headline": "Jomboy district local budget revenues and expenditures for Q4 2026 increased",
+        "one_liner": "Local budget revenues and expenditures of Jomboy district were increased by 1,022,000.0 thousand sums to cover the difference related to transferring funds to neighborhood funds.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Local budget revenues and expenditures were increased by 1,022,000.0 thousand sums.",
+          "Funds were allocated to cover the difference arising from transferring 10 percent of property and land tax revenues from individuals to neighborhood funds.",
+          "The district Economy and Finance Department was tasked with making appropriate changes to budget plans."
+        ],
+        "who_affected": "Budget institutions of Jomboy district, the Jomboy district division of the Neighborhoods Association of Uzbekistan, and organizations financed from the local budget.",
+        "effective_date": "24.12.2026",
+        "key_numbers": [
+          "1,022,000.0 thousand sums",
+          "10 percent",
+          "Q4 2026"
+        ],
+        "action_required": "The district Economy and Finance Department must update the budget plan accordingly.",
+        "old_vs_new": "Before: Local budget revenues and expenditures for Q4 2026 did not include this specific allocation. -> Now: Revenues and expenditures were increased by 1,022,000.0 thousand sums to cover the gap for neighborhood funds.",
+        "practical_example": "The 1.022 billion sum difference resulting from transferring 10% of individual property and land taxes to neighborhood funds in Jomboy district was covered from the local budget.",
+        "related_comparison": "Unlike general regional council regulations or internal agency acts, this document focuses on practical budget allocation and financial balancing within a specific district."
+      },
+      "ru": {
+        "headline": "Увеличены доходы и расходы местного бюджета Джамбайского района за IV квартал 2026 года",
+        "one_liner": "Доходы и расходы местного бюджета Джамбайского района увеличены на 1 022 000,0 тыс. сумов для покрытия разницы по перечислению средств в фонды махаллей.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Доходы и расходы местного бюджета увеличены на 1 022 000,0 тыс. сумов.",
+          "Направлены средства для покрытия разницы, возникшей от перечисления 10 процентов поступлений от налога на имущество и земельного налога с физических лиц в фонды махаллей.",
+          "Отделу экономики и финансов района поручено внести соответствующие изменения в параметры бюджета."
+        ],
+        "who_affected": "Бюджетные учреждения Джамбайского района, Джамбайский районный отдел Ассоциации махаллей Узбекистана и организации, финансируемые из местного бюджета.",
+        "effective_date": "24.12.2026",
+        "key_numbers": [
+          "1 022 000,0 тыс. сумов",
+          "10 процентов",
+          "IV квартал 2026 года"
+        ],
+        "action_required": "Районный отдел экономики и финансов должен внести изменения в бюджетный план.",
+        "old_vs_new": "Было: Доходы и расходы местного бюджета за IV квартал 2026 года не включали данное покрытие. -> Стало: Доходы и расходы увеличены на 1 022 000,0 тыс. сумов для покрытия разницы по фондам махаллей.",
+        "practical_example": "Разница в 1,022 млрд сумов, возникшая при перечислении 10% налогов на имущество и землю физлиц в фонды махаллей Джамбайского района, была покрыта за счет местного бюджета.",
+        "related_comparison": "В отличие от общего регламента местных Кенгашей или ведомственных актов, этот документ направлен на практическое распределение бюджета и соблюдение финансового баланса в конкретном районе."
+      }
+    },
     {
       "doc_id": "-8707772",
       "doc_number": "709",
