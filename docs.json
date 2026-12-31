@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T02:55:22+00:00",
+  "generated_at": "2026-12-31T10:11:02+00:00",
   "channel": "@lextahlil",
   "channel_url": "https://t.me/lextahlil",
-  "total_documents": 88,
+  "total_documents": 97,
   "sectors": [
     {
       "code": "it",
@@ -10,7 +10,7 @@
       "uz": "IT va raqamlashtirish",
       "en": "IT & Digitalization",
       "ru": "IT и цифровизация",
-      "count": 3
+      "count": 4
     },
     {
       "code": "soliq",
@@ -18,7 +18,7 @@
       "uz": "Soliq va moliya",
       "en": "Tax & Finance",
       "ru": "Налоги и финансы",
-      "count": 18
+      "count": 22
     },
     {
       "code": "biznes",
@@ -26,7 +26,7 @@
       "uz": "Biznes va tadbirkorlik",
       "en": "Business & Entrepreneurship",
       "ru": "Бизнес и предпринимательство",
-      "count": 46
+      "count": 53
     },
     {
       "code": "bank",
@@ -74,7 +74,7 @@
       "uz": "Mehnat va bandlik",
       "en": "Labor & Employment",
       "ru": "Труд и занятость",
-      "count": 11
+      "count": 13
     },
     {
       "code": "ijtimoiy",
@@ -82,7 +82,7 @@
       "uz": "Ijtimoiy himoya",
       "en": "Social Protection",
       "ru": "Социальная защита",
-      "count": 9
+      "count": 10
     },
     {
       "code": "energetika",
@@ -122,7 +122,7 @@
       "uz": "Sport va yoshlar",
       "en": "Sport & Youth",
       "ru": "Спорт и молодёжь",
-      "count": 1
+      "count": 2
     },
     {
       "code": "sud",
@@ -130,7 +130,7 @@
       "uz": "Sud va advokatura",
       "en": "Courts & Bar",
       "ru": "Суд и адвокатура",
-      "count": 9
+      "count": 10
     },
     {
       "code": "jinoyat",
@@ -154,7 +154,7 @@
       "uz": "Kodekslar va nazariya",
       "en": "Codes & Legal Theory",
       "ru": "Кодексы и теория права",
-      "count": 16
+      "count": 18
     },
     {
       "code": "xalqaro",
@@ -170,21 +170,21 @@
       "uz": "Davlat boshqaruvi",
       "en": "Governance & Law",
       "ru": "Госуправление и право",
-      "count": 42
+      "count": 46
     }
   ],
   "stats": {
-    "total": 88,
-    "lexuz_count": 77,
+    "total": 97,
+    "lexuz_count": 86,
     "official_count": 2,
     "draft_count": 9,
-    "high_impact_count": 38,
-    "last_7d_count": 52,
-    "avg_importance": 7.0,
+    "high_impact_count": 45,
+    "last_7d_count": 61,
+    "avg_importance": 7.1,
     "source_counts": [
       {
         "label": "lex.uz",
-        "count": 77
+        "count": 86
       },
       {
         "label": "regulation.adliya.uz",
@@ -200,16 +200,840 @@
       }
     ],
     "change_counts": {
-      "amendment": 24,
+      "new": 42,
+      "info": 5,
+      "amendment": 27,
       "draft": 9,
-      "new": 38,
       "organizational": 12,
-      "info": 3,
       "repeal": 2
     },
     "recent_numbers": []
   },
   "documents": [
+    {
+      "doc_id": "-8707804",
+      "doc_number": "PQ-458",
+      "doc_type": "Oʻzbekiston Respublikasi Prezidentining qarori",
+      "title": "Gʻaznachilik xizmatida raqamlashtirish jarayonlarini jadallashtirish va sunʼiy intellekt texnologiyalarini joriy etish boʻyicha qoʻshimcha chora-tadbirlar toʻgʻrisida",
+      "adopted_date": "30.12.2026",
+      "effective_date": "30.12.2026",
+      "importance": 9,
+      "sector": "soliq",
+      "secondary_sectors": [
+        "biznes",
+        "it"
+      ],
+      "tags": [
+        "soliq",
+        "biznes",
+        "it",
+        "gʻaznachilik",
+        "sunʼiyintellekt",
+        "raqamlashtirish",
+        "byudjet",
+        "pq458"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8707804",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8707804",
+      "telegraph_en_url": "https://telegra.ph/PQ-458-Measures-to-introduce-artificial-intelligence-and-digital-technologies-in-Treasury-12-31",
+      "telegraph_ru_url": "https://telegra.ph/PQ-458-Mery-po-vnedreniyu-tehnologij-iskusstvennogo-intellekta-i-cifrovizacii-v-Kaznachejstve-12-31",
+      "telegram_message_id": 179,
+      "telegram_url": "https://t.me/lextahlil/179",
+      "published_at": "2026-12-31T10:10:40+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Gʻaznachilik xizmatida sunʼiy intellekt texnologiyalarini joriy etish chora-tadbirlari",
+        "one_liner": "Gʻaznachilik xizmatini raqamlashtirish va sunʼiy intellekt asosida \"Treasury AI\" majmuasini joriy etish boʻyicha qoʻshimcha chora-tadbirlar belgilandi.",
+        "change_type": "new",
+        "what_changed": [
+          "2027 yilda Gʻaznachilik xizmati qoʻmitasining asosiy faoliyati \"Treasury AI\" dasturiy majmuasi bilan qamrab olinadi.",
+          "2027 yil 1 yanvardan boshlab qoʻmita \"miozga yoʻnaltirilganlik\" tamoyili asosida ishlaydi va hududiy boshqarmalar tarkibida Mijozlar bilan ishlash markazlari tashkil etiladi.",
+          "2027 yil 1 iyuldan boshlab Davlat majburiyatlarini yagona hisobga olish tizimi (Yagona reestr) yoʻlga qoʻyiladi."
+        ],
+        "who_affected": "Iqtisodiyot va moliya vazirligi, Gʻaznachilik xizmati qoʻmitasi, barcha byudjet tashkilotlari va davlat xaridlarini amalga oshiruvchi buyurtmachilar.",
+        "effective_date": "30.12.2026",
+        "key_numbers": [
+          "2027",
+          "50"
+        ],
+        "action_required": "Byudjet tashkilotlari oʻz shartnomalari va moliyaviy majburiyatlarini Yagona reestrga oʻz vaqtida kiritish va yangi raqamli modullar talablariga rioya qilishlari shart.",
+        "old_vs_new": "Avval: Gʻaznachilik operatsiyalari va shartnomalarni roʻyxatdan oʻtkazish jarayonlari asosan anʼanaviy va qisman avtomatlashtirilgan tartibda amalga oshirilgan boʻlsa → Endi: \"Treasury AI\" sunʼiy intellekt majmuasi, \"yashil yoʻlak\" tamoyili hamda Yagona elektron reestr orqali toʻliq raqamlashtirilgan va masofaviy shaklga oʻtkaziladi.",
+        "practical_example": "Byudjet buyurtmachisi oʻz shartnomasini Yagona elektron reestrda roʻyxatdan oʻtkazmasa, byudjet tizimi mablagʻlaridan toʻlov uchun mablagʻ ajratilishiga yoʻl qoʻyilmaydi.",
+        "related_comparison": "Ushbu qaror soliq va byudjet intizomini raqamlashtirishga qaratilgan boʻlib, ilgari qabul qilingan tarmoqqa oid raqamlashtirish qarorlaridan moliyaviy jarayonlarni sunʼiy intellekt orqali toʻliq qamrab olishi bilan farqlanadi."
+      },
+      "en": {
+        "headline": "Measures to introduce artificial intelligence and digital technologies in Treasury",
+        "one_liner": "Additional measures have been introduced to digitalize the Treasury service and implement the \"Treasury AI\" software package based on artificial intelligence.",
+        "change_type": "new",
+        "what_changed": [
+          "In 2027, the main activities of the Treasury Service Committee will be covered by the \"Treasury AI\" software package.",
+          "Starting from January 1, 2027, the committee will operate on a customer-centric principle, establishing Customer Service Centers within regional departments.",
+          "Starting from July 1, 2027, a unified accounting system for state obligations (Single Register) will be launched."
+        ],
+        "who_affected": "Ministry of Economy and Finance, Treasury Service Committee, all budgetary organizations, and public procurement customers.",
+        "effective_date": "30.12.2026",
+        "key_numbers": [
+          "2027",
+          "50"
+        ],
+        "action_required": "Budgetary organizations must timely register their contracts and financial liabilities in the Single Register and comply with new digital module requirements.",
+        "old_vs_new": "Before: Treasury operations and contract registrations were conducted mainly through traditional and partially automated procedures → Now: Completely digitalized and remote via the \"Treasury AI\" artificial intelligence suite, \"green corridor\" principle, and Single Electronic Register.",
+        "practical_example": "If a budget customer fails to register a contract in the Single Electronic Register, funds from the budget system will not be allocated for payment.",
+        "related_comparison": "This decree focuses on digitalizing tax and budget discipline, differing from previous sector-specific digitalization decrees by fully integrating financial processes through artificial intelligence."
+      },
+      "ru": {
+        "headline": "Меры по внедрению технологий искусственного интеллекта и цифровизации в Казначействе",
+        "one_liner": "Приняты дополнительные меры по цифровизации казначейской службы и внедрению программного комплекса «Treasury AI» на основе искусственного интеллекта.",
+        "change_type": "new",
+        "what_changed": [
+          "В 2027 году основная деятельность Комитета казначейской службы будет охвачена программным комплексом «Treasury AI».",
+          "С 1 января 2027 года комитет будет работать на основе принципа «клиентоориентированности», создав Центры работы с клиентами в составе региональных управлений.",
+          "С 1 июля 2027 года запускается единая система учета государственных обязательств (Единый реестр)."
+        ],
+        "who_affected": "Министерство экономики и финансов, Комитет казначейской службы, все бюджетные организации и заказчики государственных закупок.",
+        "effective_date": "30.12.2026",
+        "key_numbers": [
+          "2027",
+          "50"
+        ],
+        "action_required": "Бюджетные организации обязаны своевременно регистрировать свои договоры и финансовые обязательства в Едином реестре и соблюдать требования новых цифровых модулей.",
+        "old_vs_new": "Было: Операции казначейства и регистрация договоров осуществлялись в основном в традиционном и частично автоматизированном порядке → Стало: Полностью цифровизировано и переведено в удаленный формат через комплекс искусственного интеллекта «Treasury AI», принцип «зеленого коридора» и Единый электронный реестр.",
+        "practical_example": "Если бюджетный заказчик не зарегистрирует договор в Едином электронном реестре, выделение средств из бюджетной системы на оплату не допускается.",
+        "related_comparison": "Данное постановление направлено на цифровизацию налоговой и бюджетной дисциплины, отличаясь от ранее принятых отраслевых решений полным охватом финансовых процессов с помощью искусственного интеллекта."
+      }
+    },
+    {
+      "doc_id": "-8707798",
+      "doc_number": "PF-289",
+      "doc_type": "Oʻzbekiston Respublikasi Prezidentining Farmoni",
+      "title": "Aholining alohida turdagi isteʼmol mahsulotlariga boʻlgan ehtiyojlarini kafolatli taʼminlashga doir qoʻshimcha chora-tadbirlari toʻgʻrisida",
+      "adopted_date": "30.12.2026",
+      "effective_date": "30.12.2026",
+      "importance": 5,
+      "sector": "biznes",
+      "secondary_sectors": [],
+      "tags": [
+        "biznes",
+        "lexuz"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8707798",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8707798",
+      "telegraph_en_url": "https://telegra.ph/PF-289-Aholining-alohida-turdagi-isteʼmol-mahsulotlariga-boʻlgan-ehtiyojlarini-kafolatli-taʼminlashga-doir-qoʻshimcha-chora-tadb-12-31",
+      "telegraph_ru_url": "https://telegra.ph/PF-289-Aholining-alohida-turdagi-isteʼmol-mahsulotlariga-boʻlgan-ehtiyojlarini-kafolatli-taʼminlashga-doir-qoʻshimcha-chora-tadb-12-31-2",
+      "telegram_message_id": 175,
+      "telegram_url": "https://t.me/lextahlil/175",
+      "published_at": "2026-12-31T10:10:24+00:00",
+      "is_fallback": true,
+      "uz": {
+        "headline": "Aholining alohida turdagi isteʼmol mahsulotlariga boʻlgan ehtiyojlarini kafolatli taʼminlashga doir qoʻshimcha chora-tadbirlari toʻgʻrisida",
+        "one_liner": "Oʻzbekiston Respublikasi Prezidentining Farmoni №PF-289. Qabul qilingan sana 30.12.2026. Kuchga kirish sanasi 30.12.2026",
+        "change_type": "info",
+        "what_changed": [
+          "Oʻzbekiston Respublikasi Prezidentining Farmoni №PF-289. Qabul qilingan sana 30.12.2026. Kuchga kirish sanasi 30.12.2026"
+        ],
+        "who_affected": "Hujjat doirasidagi shaxslar va tashkilotlar",
+        "effective_date": "30.12.2026",
+        "key_numbers": [],
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
+      },
+      "en": {
+        "headline": "Aholining alohida turdagi isteʼmol mahsulotlariga boʻlgan ehtiyojlarini kafolatli taʼminlashga doir qoʻshimcha chora-tadbirlari toʻgʻrisida",
+        "one_liner": "Oʻzbekiston Respublikasi Prezidentining Farmoni №PF-289. Qabul qilingan sana 30.12.2026. Kuchga kirish sanasi 30.12.2026",
+        "change_type": "info",
+        "what_changed": [
+          "Official document published on lex.uz. Open the official link below for full details."
+        ],
+        "who_affected": "Entities and citizens covered by the act",
+        "effective_date": "30.12.2026",
+        "key_numbers": [],
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
+      },
+      "ru": {
+        "headline": "Aholining alohida turdagi isteʼmol mahsulotlariga boʻlgan ehtiyojlarini kafolatli taʼminlashga doir qoʻshimcha chora-tadbirlari toʻgʻrisida",
+        "one_liner": "Oʻzbekiston Respublikasi Prezidentining Farmoni №PF-289. Qabul qilingan sana 30.12.2026. Kuchga kirish sanasi 30.12.2026",
+        "change_type": "info",
+        "what_changed": [
+          "Официальный документ опубликован на lex.uz. Откройте ссылку ниже для подробностей."
+        ],
+        "who_affected": "Лица и организации, на которых распространяется акт",
+        "effective_date": "30.12.2026",
+        "key_numbers": [],
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
+      }
+    },
+    {
+      "doc_id": "-8707765",
+      "doc_number": "708",
+      "doc_type": "Oʻzbekiston Respublikasi Vazirlar Mahkamasining qarori",
+      "title": "Oʻzbekiston Respublikasi Urbanizatsiya va uy-joy bozorini barqaror rivojlantirish milliy qoʻmitasi huzuridagi Urbanistika, arxitektura va loyihalashtirish kreativ industriya parki faoliyatini tashkil etish tartibi toʻgʻrisidagi nizomni tasdiqlash haqida",
+      "adopted_date": "30.12.2026",
+      "effective_date": "30.12.2026",
+      "importance": 8,
+      "sector": "biznes",
+      "secondary_sectors": [
+        "soliq",
+        "davlat"
+      ],
+      "tags": [
+        "biznes",
+        "soliq",
+        "davlat",
+        "urbanistika",
+        "kreativpark",
+        "arxitektura",
+        "soliqimtiyozlari",
+        "tadbirkorlik"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8707765",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8707765",
+      "telegraph_en_url": "https://telegra.ph/708-Establishment-of-the-Creative-Industry-Park-for-Urbanism-Architecture-and-Design-12-31",
+      "telegraph_ru_url": "https://telegra.ph/708-Obrazovan-Park-kreativnoj-industrii-urbanistiki-arhitektury-i-proektirovaniya-12-31",
+      "telegram_message_id": 172,
+      "telegram_url": "https://t.me/lextahlil/172",
+      "published_at": "2026-12-31T10:10:07+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Urbanistika, arxitektura va loyihalashtirish kreativ industriya parki faoliyati tashkil etildi",
+        "one_liner": "Toshkent shahrida urbanistika, arxitektura va loyihalashtirish yoʻnalishidagi kreativ industriya parki hamda uning rezidentlarini qoʻllab-quvvatlash tartibi tasdiqlandi.",
+        "change_type": "new",
+        "what_changed": [
+          "Urbanizatsiya va uy-joy bozorini barqaror rivojlantirish milliy qoʻmitasi huzurida Urbanistika kreativ parki tashkil etildi.",
+          "Park rezidentlari uchun soliqlar, boshqa toʻlovlar va tariflar boʻyicha imtiyozlar hamda preferensiyalar qoʻllanilishi belgilandi.",
+          "Rezidentlarga xona va maydonlar har yili Toshkent shahri Kengashi tasdiqlaydigan ijara toʻlovi eng kam stavkasining 50 foizi miqdorida ijara berilishi belgilandi."
+        ],
+        "who_affected": "Arxitektura, loyihalashtirish va urbanistika sohalarida faoliyat yurituvchi yuridik shaxslar, yakka tartibdagi tadbirkorlar va oʻzini oʻzi band qilgan shaxslar.",
+        "effective_date": "30.12.2026",
+        "key_numbers": [
+          "708-son",
+          "0,1 foiz (yakka tartibdagi tadbirkorlar va oʻzini oʻzi band qilganlar uchun aʼzolik badali)",
+          "0,3 foiz (yuridik shaxslar uchun aʼzolik badali)",
+          "50 foiz (ijara toʻlovi eng kam stavkasining chegirmasi)"
+        ],
+        "action_required": "Kreativ industriya subyektlari park rezidenti maqomini olish uchun biznes-rejasi bilan birga veb-portal orqali Direksiyaga ariza topshirishlari mumkin.",
+        "old_vs_new": "",
+        "practical_example": "Arxitektura yoʻnalishida faoliyat yurituvchi yakka tartibdagi tadbirkor Toshkent shahridagi kreativ park rezidentiga aylanib, aylanmadan 0,1 foiz miqdorida aʼzolik badali toʻlaydi va soliq imtiyozlaridan foydalanadi.",
+        "related_comparison": ""
+      },
+      "en": {
+        "headline": "Establishment of the Creative Industry Park for Urbanism, Architecture and Design",
+        "one_liner": "The procedure for the activities of the Creative Industry Park for Urbanism, Architecture and Design in Tashkent and support for its residents has been approved.",
+        "change_type": "new",
+        "what_changed": [
+          "A Creative Urbanism Park was established under the National Committee for Urbanization and Sustainable Housing Market Development.",
+          "Tax, payment, and tariff privileges and preferences were introduced for park residents.",
+          "Premises and spaces are leased to residents at 50 percent of the minimum lease rate approved by the Tashkent City Council."
+        ],
+        "who_affected": "Legal entities, individual entrepreneurs, and self-employed individuals operating in architecture, design, and urban planning.",
+        "effective_date": "30.12.2026",
+        "key_numbers": [
+          "No. 708",
+          "0.1 percent (membership fee for individual entrepreneurs and self-employed)",
+          "0.3 percent (membership fee for legal entities)",
+          "50 percent (discount on the minimum lease rate)"
+        ],
+        "action_required": "Creative industry entities can apply through the web portal along with their business plan to obtain resident status.",
+        "old_vs_new": "",
+        "practical_example": "An individual entrepreneur in architecture can become a resident of the creative park, pay a 0.1% membership fee from turnover, and benefit from tax privileges.",
+        "related_comparison": ""
+      },
+      "ru": {
+        "headline": "Образован Парк креативной индустрии урбанистики, архитектуры и проектирования",
+        "one_liner": "Утвержден порядок деятельности Парка креативной индустрии урбанистики, архитектуры и проектирования в Ташкенте и поддержки его резидентов.",
+        "change_type": "new",
+        "what_changed": [
+          "При Национальном комитете по урбанизации и устойчивому развитию рынка жилья создан Креативный парк урбанистики.",
+          "Для резидентов парка введены льготы и преференции по налогам, другим платежам и тарифам.",
+          "Помещения и площади предоставляются резидентам в аренду в размере 50 процентов от минимальной ставки арендной платы, утверждаемой Кенгашем города Ташкента."
+        ],
+        "who_affected": "Юридические лица, индивидуальные предприниматели и самозанятые лица, осуществляющие деятельность в сфере архитектуры, проектирования и урбанистики.",
+        "effective_date": "30.12.2026",
+        "key_numbers": [
+          "№ 708",
+          "0,1 процента (членский взнос для ИП и самозанятых)",
+          "0,3 процента (членский взнос для юридических лиц)",
+          "50 процентов (скидка от минимальной ставки аренды)"
+        ],
+        "action_required": "Субъекты креативной индустрии могут подать заявку через веб-портал вместе с бизнес-планом для получения статуса резидента.",
+        "old_vs_new": "",
+        "practical_example": "Индивидуальный предприниматель в сфере архитектуры может стать резидентом креативного парка, уплачивать членский взнос в размере 0,1% от оборота и пользоваться налоговыми льготами.",
+        "related_comparison": ""
+      }
+    },
+    {
+      "doc_id": "-8707820",
+      "doc_number": "O‘RQ-1215",
+      "doc_type": "Oʻzbekiston Respublikasining Qonuni",
+      "title": "2027-yil uchun Oʻzbekiston Respublikasining Davlat budjeti toʻgʻrisida",
+      "adopted_date": "29.12.2026",
+      "effective_date": "01.01.2027",
+      "importance": 10,
+      "sector": "soliq",
+      "secondary_sectors": [
+        "davlat",
+        "biznes"
+      ],
+      "tags": [
+        "soliq",
+        "davlat",
+        "biznes",
+        "davlatbudjeti",
+        "2027",
+        "qonun",
+        "moliya"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8707820",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8707820",
+      "telegraph_en_url": "https://telegra.ph/ORQ-1215-State-Budget-of-the-Republic-of-Uzbekistan-for-2027-approved-12-31",
+      "telegraph_ru_url": "https://telegra.ph/ORQ-1215-Utverzhden-Gosudarstvennyj-byudzhet-Respubliki-Uzbekistan-na-2027-god-12-31",
+      "telegram_message_id": 169,
+      "telegram_url": "https://t.me/lextahlil/169",
+      "published_at": "2026-12-31T10:09:51+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "2027-yil uchun Oʻzbekiston Respublikasining Davlat budjeti tasdiqlandi",
+        "one_liner": "Oʻzbekiston Respublikasining 2027-yilgi Davlat budjeti toʻgʻrisidagi qonuni qabul qilindi.",
+        "change_type": "new",
+        "what_changed": [
+          "2027-yil uchun Oʻzbekiston Respublikasining Davlat budjeti toʻgʻrisidagi qonun qabul qilindi.",
+          "Hujjat rasman tasdiqlanib, ijroga yoʻnaltirildi."
+        ],
+        "who_affected": "Barcha davlat organlari, tashkilotlar, tadbirkorlar va Oʻzbekiston Respublikasi fuqarolari",
+        "effective_date": "01.01.2027",
+        "key_numbers": [
+          "2027",
+          "OʻRQ-1215"
+        ],
+        "action_required": "Tashkilotlar va budjetdan moliyalashtiriladigan muassasalar yangi budjet yiliga oid moliyaviy rejalarni ijro etishga kirishadi.",
+        "old_vs_new": "",
+        "practical_example": "Davlat budjetidan moliyalashtiriladigan muassasalar va tashkilotlar o'zlarining 2027-yilgi xarajatlar smetasini ushbu Qonunga muvofiq amalga oshiradi.",
+        "related_comparison": ""
+      },
+      "en": {
+        "headline": "State Budget of the Republic of Uzbekistan for 2027 approved",
+        "one_liner": "The Law of the Republic of Uzbekistan on the State Budget for 2027 has been adopted.",
+        "change_type": "new",
+        "what_changed": [
+          "The State Budget of the Republic of Uzbekistan for 2027 was adopted.",
+          "The document was officially approved and put into effect."
+        ],
+        "who_affected": "All state agencies, organizations, businesses, and citizens of the Republic of Uzbekistan",
+        "effective_date": "01.01.2027",
+        "key_numbers": [
+          "2027",
+          "O‘RQ-1215"
+        ],
+        "action_required": "Organizations and budget-funded institutions shall implement financial plans for the new fiscal year.",
+        "old_vs_new": "",
+        "practical_example": "Budget-funded institutions and organizations execute their 2027 cost estimates in accordance with this Law.",
+        "related_comparison": ""
+      },
+      "ru": {
+        "headline": "Утвержден Государственный бюджет Республики Узбекистан на 2027 год",
+        "one_liner": "Принят Закон Республики Узбекистан о Государственном бюджете на 2027 год.",
+        "change_type": "new",
+        "what_changed": [
+          "Принят Государственный бюджет Республики Узбекистан на 2027 год.",
+          "Документ официально утвержден и направлен на исполнение."
+        ],
+        "who_affected": "Все государственные органы, организации, предприниматели и граждане Республики Узбекистан",
+        "effective_date": "01.01.2027",
+        "key_numbers": [
+          "2027",
+          "O‘RQ-1215"
+        ],
+        "action_required": "Организации и бюджетные учреждения приступают к исполнению финансовых планов на новый бюджетный год.",
+        "old_vs_new": "",
+        "practical_example": "Бюджетные учреждения и организации осуществляют свои сметы расходов на 2027 год в соответствии с данным Законом.",
+        "related_comparison": ""
+      }
+    },
+    {
+      "doc_id": "-8707812",
+      "doc_number": "PQ-449",
+      "doc_type": "Oʻzbekiston Respublikasi Prezidentining qarori",
+      "title": "Avtomobil va mototsikl sporti turlarini ommalashtirish va rivojlantirish chora-tadbirlari toʻgʻrisida",
+      "adopted_date": "29.12.2026",
+      "effective_date": "30.12.2026",
+      "importance": 8,
+      "sector": "sport",
+      "secondary_sectors": [
+        "biznes",
+        "davlat"
+      ],
+      "tags": [
+        "sport",
+        "biznes",
+        "davlat",
+        "automotosport",
+        "prezidentqarori",
+        "formula1",
+        "toshkent",
+        "davlatxususiysheriklik"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8707812",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8707812",
+      "telegraph_en_url": "https://telegra.ph/PQ-449-On-measures-to-popularize-and-develop-automobile-and-motorcycle-sports-12-31",
+      "telegraph_ru_url": "https://telegra.ph/PQ-449-O-merah-po-populyarizacii-i-razvitiyu-avtomobilnogo-i-motocikletnogo-sporta-12-31",
+      "telegram_message_id": 166,
+      "telegram_url": "https://t.me/lextahlil/166",
+      "published_at": "2026-12-31T10:09:37+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Avtomobil va mototsikl sportini rivojlantirish chora-tadbirlari toʻgʻrisida",
+        "one_liner": "Oʻzbekistonda automotosportni ommalashtirish, Toshkentda zamonaviy majmua barpo etish va xalqaro musobaqalarni oʻtkazish belgilandi.",
+        "change_type": "new",
+        "what_changed": [
+          "2027 yil 1 yanvardan boshlab \"Kuch\", \"Dakar\" uslubidagi rally-reydlar, drift, motokross va boshqa qator automotosport musobaqalari oʻtkazib boriladi.",
+          "2030 yil 1 yanvarga qadar respublikada ishlab chiqarilmaydigan maxsus automotosport vositalari, inventarlar va uskunalar bojxona boji hamda utilizatsiya yigʻimidan ozod etiladi.",
+          "Toshkent shahri Yashnobod tumanida davlat-xususiy sheriklik asosida 45,4 gektar yer maydonida zamonaviy automotosport majmuasi (avtotrassa, avtodrom) barpo etiladi."
+        ],
+        "who_affected": "Automotosport sportchilari, trenerlar, Oʻzbekiston milliy avtomobil va mototsikl sporti federatsiyasi, investorlar va tegishli vazirliklar.",
+        "effective_date": "30.12.2026",
+        "key_numbers": [
+          "10 million AQSh dollari",
+          "45,4 gektar",
+          "49 yil",
+          "2030 yil 1 yanvar"
+        ],
+        "action_required": "Tegishli davlat idoralari va xususiy sheriklar belgilangan muddatlarda avtotrassa loyihasini amalga oshirish va musobaqalarni tashkil etish ishlarini boshlashi shart.",
+        "old_vs_new": "",
+        "practical_example": "Toshkent shahridagi \"Toshkent-Humo\" aeroporti yaqinida 10 million dollardan ortiq investitsiya evaziga xalqaro talablarga javob beradigan avtotrassa va mashgʻulot avtodromi quriladi.",
+        "related_comparison": ""
+      },
+      "en": {
+        "headline": "On measures to popularize and develop automobile and motorcycle sports",
+        "one_liner": "Measures were approved to popularize automotosports in Uzbekistan, build a modern complex in Tashkent, and hold international competitions.",
+        "change_type": "new",
+        "what_changed": [
+          "Starting January 1, 2027, official automotosport competitions such as rally-raids, drifting, motocross, and karting championships will be regularly held.",
+          "Until January 1, 2026/2030, specialized automotosport vehicles, equipment, and gear not produced domestically are exempt from customs duties and recycling fees.",
+          "A modern automotosport complex including a racetrack and training autodrome will be built in the Yashnabad district of Tashkent under public-private partnership terms on 45.4 hectares."
+        ],
+        "who_affected": "Automotosport athletes, trainers, the National Automobile and Motorcycle Sports Federation, investors, and relevant ministries.",
+        "effective_date": "December 30, 2026",
+        "key_numbers": [
+          "10 million US dollars",
+          "45.4 hectares",
+          "49 years",
+          "January 1, 2030"
+        ],
+        "action_required": "Responsible state bodies and private partners must launch the racetrack project and organize competitions within established deadlines.",
+        "old_vs_new": "",
+        "practical_example": "A modern racetrack complying with international standards will be constructed near Tashkent-Humo airport with an investment of over 10 million dollars.",
+        "related_comparison": ""
+      },
+      "ru": {
+        "headline": "О мерах по популяризации и развитию автомобильного и мотоциклетного спорта",
+        "one_liner": "Утверждены меры по популяризации автомотоспорта в Узбекистане, строительству современного комплекса в Ташкенте и проведению международных соревнований.",
+        "change_type": "new",
+        "what_changed": [
+          "С 1 января 2027 года на регулярной основе будут проводиться такие автомотоспортивные соревнования, как ралли-рейды, дрифт, мотокросс и чемпионаты по картингу.",
+          "До 1 января 2030 года специализированные автомототранспортные средства, инвентарь и оборудование, не производимые в республике, освобождаются от таможенных пошлин и утилизационного сбора.",
+          "В Яшнабадском районе Ташкента на площади 45,4 гектара на основе ГЧП будет построен современный комплекс автомотоспорта, включающий гоночную трассу и автодром."
+        ],
+        "who_affected": "Спортсмены автомотоспорта, тренеры, Национальная федерация автомобильного и мотоциклетного спорта, инвесторы и профильные министерства.",
+        "effective_date": "30.12.2026",
+        "key_numbers": [
+          "10 миллионов долларов США",
+          "45,4 гектара",
+          "49 лет",
+          "1 января 2030 года"
+        ],
+        "action_required": "Соответствующие государственные органы и частные партнеры должны приступить к реализации проекта гоночной трассы и организации соревнований в установленные сроки.",
+        "old_vs_new": "",
+        "practical_example": "Возле аэропорта \"Ташкент-Хумо\" за счет инвестиций на сумму более 10 миллионов долларов будет построена современная гоночная трасса международного уровня.",
+        "related_comparison": ""
+      }
+    },
+    {
+      "doc_id": "-8707809",
+      "doc_number": "O‘RQ-1214",
+      "doc_type": "Oʻzbekiston Respublikasining Qonuni",
+      "title": "“2026-yil uchun Oʻzbekiston Respublikasining Davlat budjeti toʻgʻrisida”gi Oʻzbekiston Respublikasi Qonuniga oʻzgartirishlar kiritish haqida",
+      "adopted_date": "29.12.2026",
+      "effective_date": "30.12.2026",
+      "importance": 5,
+      "sector": "mehnat",
+      "secondary_sectors": [],
+      "tags": [
+        "mehnat",
+        "lexuz"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8707809",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8707809",
+      "telegraph_en_url": "https://telegra.ph/ORQ-1214-2026-yil-uchun-Oʻzbekiston-Respublikasining-Davlat-budjeti-toʻgʻrisidagi-Oʻzbekiston-Respublikasi-Qonuniga-oʻzgartirish-12-31",
+      "telegraph_ru_url": "https://telegra.ph/ORQ-1214-2026-yil-uchun-Oʻzbekiston-Respublikasining-Davlat-budjeti-toʻgʻrisidagi-Oʻzbekiston-Respublikasi-Qonuniga-oʻzgartirish-12-31-2",
+      "telegram_message_id": 163,
+      "telegram_url": "https://t.me/lextahlil/163",
+      "published_at": "2026-12-31T10:09:24+00:00",
+      "is_fallback": true,
+      "uz": {
+        "headline": "“2026-yil uchun Oʻzbekiston Respublikasining Davlat budjeti toʻgʻrisida”gi Oʻzbekiston Respublikasi Qonuniga oʻzgartirishlar kiritish haqida",
+        "one_liner": "Oʻzbekiston Respublikasining Qonuni №O‘RQ-1214. Qabul qilingan sana 29.12.2026. Kuchga kirish sanasi 30.12.2026",
+        "change_type": "info",
+        "what_changed": [
+          "Oʻzbekiston Respublikasining Qonuni №O‘RQ-1214. Qabul qilingan sana 29.12.2026. Kuchga kirish sanasi 30.12.2026"
+        ],
+        "who_affected": "Hujjat doirasidagi shaxslar va tashkilotlar",
+        "effective_date": "30.12.2026",
+        "key_numbers": [],
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
+      },
+      "en": {
+        "headline": "“2026-yil uchun Oʻzbekiston Respublikasining Davlat budjeti toʻgʻrisida”gi Oʻzbekiston Respublikasi Qonuniga oʻzgartirishlar kiritish haqida",
+        "one_liner": "Oʻzbekiston Respublikasining Qonuni №O‘RQ-1214. Qabul qilingan sana 29.12.2026. Kuchga kirish sanasi 30.12.2026",
+        "change_type": "info",
+        "what_changed": [
+          "Official document published on lex.uz. Open the official link below for full details."
+        ],
+        "who_affected": "Entities and citizens covered by the act",
+        "effective_date": "30.12.2026",
+        "key_numbers": [],
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
+      },
+      "ru": {
+        "headline": "“2026-yil uchun Oʻzbekiston Respublikasining Davlat budjeti toʻgʻrisida”gi Oʻzbekiston Respublikasi Qonuniga oʻzgartirishlar kiritish haqida",
+        "one_liner": "Oʻzbekiston Respublikasining Qonuni №O‘RQ-1214. Qabul qilingan sana 29.12.2026. Kuchga kirish sanasi 30.12.2026",
+        "change_type": "info",
+        "what_changed": [
+          "Официальный документ опубликован на lex.uz. Откройте ссылку ниже для подробностей."
+        ],
+        "who_affected": "Лица и организации, на которых распространяется акт",
+        "effective_date": "30.12.2026",
+        "key_numbers": [],
+        "action_required": "",
+        "old_vs_new": "",
+        "practical_example": "",
+        "related_comparison": ""
+      }
+    },
+    {
+      "doc_id": "-8707792",
+      "doc_number": "O‘RQ-1213",
+      "doc_type": "Oʻzbekiston Respublikasining Qonuni",
+      "title": "Oʻzbekiston Respublikasining ayrim qonun hujjatlariga qoʻshimcha va oʻzgartirishlar kiritish toʻgʻrisida",
+      "adopted_date": "29.12.2026",
+      "effective_date": "30.12.2026",
+      "importance": 9,
+      "sector": "ijtimoiy",
+      "secondary_sectors": [
+        "kodeks",
+        "sud"
+      ],
+      "tags": [
+        "ijtimoiy",
+        "kodeks",
+        "sud",
+        "bolalarombudsmani",
+        "ombudsman",
+        "insonhuquqlari",
+        "jinoyatprotsessualkodeks",
+        "mamuriyjavobgarlik"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8707792",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8707792",
+      "telegraph_en_url": "https://telegra.ph/ORQ-1213-Rights-and-powers-of-the-Childrens-Ombudsman-expanded-12-31",
+      "telegraph_ru_url": "https://telegra.ph/ORQ-1213-Rasshireny-prava-i-polnomochiya-Detskogo-ombudsmana-12-31",
+      "telegram_message_id": 162,
+      "telegram_url": "https://t.me/lextahlil/162",
+      "published_at": "2026-12-31T10:09:13+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Bolalar ombudsmanining huquqlari va vakolatlari kengaytirildi",
+        "one_liner": "Bolalar ombudsmaniga bolalar huquqlarini himoya qilish bo'yicha jinoyat ishlarini yuritishda yangi vakolatlar berildi va qonuniy faoliyatiga to'sqinlik qilganlik uchun javobgarlik kuchaytirildi.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Bolalar ombudsmani bolalarning hayoti, sog'lig'i yoki jinsiy erkinligiga qarshi jinoyatlar bo'yicha qo'zg'atilgan jinoyat ishlari va dastlabki tergov/surishtiruv materiallari bilan tanishish huquqiga ega bo'ldi.",
+          "Bolalar ombudsmanining qonuniy faoliyatiga to'sqinlik qilganlik, uning so'rovlarini ko'rmasdan qoldirganlik yoki yolg'on axborot taqdim etganlik uchun mansabdor shaxslarga bazaviy hisoblash miqdorining uch baravaridan yetti baravarigacha miqdorda jarima belgilandi.",
+          "Bolalar ombudsmani bolalarning huquq va erkinliklarini himoya qilish maqsadida davlat boji to'lamasdan sudga ariza va da'volar bilan murojaat qilish huquqiga ega bo'ldi."
+        ],
+        "who_affected": "Oliy Majlisning Bola huquqlari bo'yicha vakili (Bolalar ombudsmani), huquqni muhofaza qiluvchi organlar, mansabdor shaxslar va voyaga yetmaganlar.",
+        "effective_date": "2026-yil 30-dekabrdan kuchga kiradi.",
+        "key_numbers": [
+          "3-modda",
+          "3 baravardan 7 baravargacha jarima"
+        ],
+        "action_required": "Mansabdor shaxslar va huquqni muhofaza qiluvchi organlar Bolalar ombudsmanining so'rovlarini o'z vaqtida bajarishi va uning faoliyatiga to'sqinlik qilmasligi shart.",
+        "old_vs_new": "Avval: Bolalar ombudsmanining tergov materiallari bilan tanishish va maxsus ishtirok etish mexanizmlari qonun bilan to'liq tartibga solinmagan edi. → Endi: Bolalar ombudsmaniga jinoyat ishlari, dastlabki tergov va surishtiruv materiallari bilan tanishish, shuningdek sud jarayonlaridan xabardor bo'lish huquqlari qat'iy belgilandi.",
+        "practical_example": "Voyaga yetmagan shaxsga nisbatan sodir etilgan jinoyat ishi bo'yicha endilikda Bolalar ombudsmani tergov materiallari bilan tanishib, bola huquqlarini himoya qilish yuzasidan sudga da'vo va arizalar kiritishi mumkin.",
+        "related_comparison": "Ushbu qonun boshqa huquqni muhofaza qilishga oid hujjatlardan farqli o'laroq, ayniqsa Bolalar ombudsmanining mavqeini kuchaytirish va uning faoliyatiga to'sqinlik qilganlik uchun ma'muriy javobgarlikni belgilashga qaratilgani bilan ahamiyatlidir."
+      },
+      "en": {
+        "headline": "Rights and powers of the Children's Ombudsman expanded",
+        "one_liner": "New powers have been granted to the Children's Ombudsman in criminal proceedings to protect children's rights, and liability for interfering with legal activities has been introduced.",
+        "change_type": "amendment",
+        "what_changed": [
+          "The Children's Ombudsman gained the right to review criminal cases, preliminary investigation, and inquiry materials regarding crimes against the life, health, or sexual freedom of children.",
+          "Administrative fines ranging from 3 to 7 times the base calculation amount were established for officials who obstruct the legal activities of the Children's Ombudsman or ignore requests.",
+          "The Children's Ombudsman received the right to apply to court with statements and claims to protect children's rights and freedoms without paying state duties."
+        ],
+        "who_affected": "Commissioner for Children's Rights of the Oliy Majlis (Children's Ombudsman), law enforcement agencies, officials, and minors.",
+        "effective_date": "Takes effect from December 30, 2026.",
+        "key_numbers": [
+          "Article 3",
+          "3 to 7 times fine"
+        ],
+        "action_required": "Officials and law enforcement agencies must timely comply with the Children's Ombudsman's requests and avoid obstructing their activities.",
+        "old_vs_new": "Before: The Children's Ombudsman's mechanisms for reviewing investigative materials were not fully regulated by law. -> Now: The Ombudsman's rights to access criminal case and investigative files, as well as participate in court proceedings, are strictly defined.",
+        "practical_example": "In a criminal case involving a minor, the Children's Ombudsman can now review investigation materials and file claims in court to protect the child's rights.",
+        "related_comparison": "Unlike other enforcement documents, this law specifically focuses on strengthening the status of the Children's Ombudsman and establishing administrative liability for obstruction."
+      },
+      "ru": {
+        "headline": "Расширены права и полномочия Детского омбудсмана",
+        "one_liner": "Детскому омбудсману предоставлены новые полномочия по защите прав детей в уголовном судопроизводстве, а также установлена ответственность за воспрепятствование законной деятельности.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Детский омбудсман получил право знакомиться с уголовными делами, материалами предварительного следствия и дознания по преступлениям против жизни, здоровья или половой неприкосновенности детей.",
+          "Установлены административные штрафы в размере от трех до семикратного размера базовой расчетной величины для должностных лиц за воспрепятствование законной деятельности омбудсмана или игнорирование запросов.",
+          "Детский омбудсман получил право обращаться в суд с заявлениями и исками в целях защиты прав и свобод детей без уплаты государственной пошлины."
+        ],
+        "who_affected": "Уполномоченный Олий Мажлиса по правам ребенка (Детский омбудсман), правоохранительные органы, должностные лица и несовершеннолетние.",
+        "effective_date": "Вступает в силу с 30 декабря 2026 года.",
+        "key_numbers": [
+          "Статья 3",
+          "Штраф от 3 до 7 раз"
+        ],
+        "action_required": "Должностные лица и правоохранительные органы обязаны своевременно исполнять запросы Детского омбудсмана и не препятствовать его деятельности.",
+        "old_vs_new": "Было: Механизмы ознакомления Детского омбудсмана с материалами расследования не были детально урегулированы законами. -> Стало: Четко закреплены права омбудсмана на ознакомление с материалами уголовных дел и следствия, а также участие в судебных процессах.",
+        "practical_example": "По уголовному делу в отношении несовершеннолетнего Детский омбудсман теперь может изучать материалы следствия и подавать иски в суд для защиты прав ребенка.",
+        "related_comparison": "В отличие от других правоохранительных документов, данный закон направлен именно на укрепление статуса Детского омбудсмана и введение ответственности за вмешательство в его работу."
+      }
+    },
+    {
+      "doc_id": "-8707786",
+      "doc_number": "PF-288",
+      "doc_type": "Oʻzbekiston Respublikasi Prezidentining Farmoni",
+      "title": "Davlat organlari boshqaruv xodimlarining shtat birliklarini maqbullashtirish va boshqaruv xarajatlarini qisqartirish chora-tadbirlari toʻgʻrisida",
+      "adopted_date": "29.12.2026",
+      "effective_date": "30.12.2026",
+      "importance": 9,
+      "sector": "davlat",
+      "secondary_sectors": [
+        "mehnat",
+        "biznes"
+      ],
+      "tags": [
+        "davlat",
+        "mehnat",
+        "biznes",
+        "shtat",
+        "maqbullashtirish",
+        "davlatorganlari",
+        "xarajatlarniqisqartirish",
+        "farmon"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8707786",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8707786",
+      "telegraph_en_url": "https://telegra.ph/PF-288-State-bodies-staff-units-and-management-expenses-optimized-12-31",
+      "telegraph_ru_url": "https://telegra.ph/PF-288-Optimizirovany-shtatnye-edinicy-i-upravlencheskie-rashody-gosorganov-12-31",
+      "telegram_message_id": 158,
+      "telegram_url": "https://t.me/lextahlil/158",
+      "published_at": "2026-12-31T10:08:59+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "Davlat organlari shtat birliklari va boshqaruv xarajatlari maqbullashtirildi",
+        "one_liner": "Davlat organlarida ortiqcha shtat birliklari qisqartirilib, boshqaruv xarajatlarini kamaytirish hamda raqamli texnologiyalarni joriy etish belgilandi.",
+        "change_type": "amendment",
+        "what_changed": [
+          "2027 yil 1 yanvardan boshlab davlat organlari boshqaruv xodimlarining shtat birliklari va rahbar o'rinbosarlari soni maqbullashtirildi.",
+          "Davlat organlari markaziy apparatida bo'limda kamida 3 ta boshqaruv xodimi bo'lishi belgilandi.",
+          "Barcha davlat organlarida majburiy tarzda majlislar uchun tarkibiy tuzilmalar tashkil etish amaliyoti bekor qilindi.",
+          "Shtat birliklari qisqartirilishi munosabati bilan bo'shashdigan xodimlarning bandligi va ijtimoiy himoyasi kafolatlanishi belgilandi."
+        ],
+        "who_affected": "Davlat organlari va tashkilotlari rahbarlari hamda xodimlari",
+        "effective_date": "30.12.2026",
+        "key_numbers": [
+          "2027",
+          "1"
+        ],
+        "action_required": "Davlat organlari rahbarlari bir hafta muddatda shtatlarni maqbullashtirish bo'yicha komissiya tuzib, xatlovdan o'tkazishi shart.",
+        "old_vs_new": "Avval: Davlat organlarida ayrim ortiqcha takrorlanuvchi tarkibiy tuzilmalar va shtatlar saqlanib kelingan edi → Endi: Talabga javob bermaydigan va ortiqcha shtatlar qisqartirilib, boshqaruv ixchamlashtirildi.",
+        "practical_example": "Davlat idoralarida bo'limlar uchun minimal xodimlar soni belgilanib, ortiqcha rahbarlik lavozimlari qisqartirildi.",
+        "related_comparison": "Oldingi hujjatlarga nisbatan davlat boshqaruvi apparatini yanada qisqartirish va raqamlashtirish mexanizmlari kuchaytirildi."
+      },
+      "en": {
+        "headline": "State bodies' staff units and management expenses optimized",
+        "one_liner": "Excess staff units in state bodies are reduced to optimize management expenses and introduce digital technologies.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Staff units and deputy heads in state bodies are optimized starting from January 1, 2027.",
+          "At least 3 management staff members are required per department in central apparatuses.",
+          "The mandatory creation of structural units for meetings in all state bodies has been cancelled.",
+          "Employment and social protection of released employees due to staff reductions are guaranteed."
+        ],
+        "who_affected": "Heads and employees of state bodies and organizations",
+        "effective_date": "30.12.2026",
+        "key_numbers": [
+          "2027",
+          "1"
+        ],
+        "action_required": "Heads of state bodies must establish a commission and conduct an inventory within one week.",
+        "old_vs_new": "Before: Redundant structural units and positions were retained → Now: Excess staff units are reduced to streamline management.",
+        "practical_example": "Minimum staff requirements are set for departments, reducing excessive leadership roles.",
+        "related_comparison": "Compared to previous documents, measures to streamline state administration and enhance digitalization have been strengthened."
+      },
+      "ru": {
+        "headline": "Оптимизированы штатные единицы и управленческие расходы госорганов",
+        "one_liner": "Сокращены избыточные штатные единицы в госорганах в целях оптимизации расходов и внедрения цифровых технологий.",
+        "change_type": "amendment",
+        "what_changed": [
+          "С 1 января 2027 года оптимизированы штатные единицы и количество заместителей руководителей в госорганах.",
+          "В центральном аппарате госорганов в отделе устанавливается не менее 3 управленческих единиц.",
+          "Отменена практика обязательного создания структурных подразделений для совещаний во всех госорганах.",
+          "Гарантируется занятость и социальная защита высвобождаемых работников в связи с сокращением штатов."
+        ],
+        "who_affected": "Руководители и сотрудники государственных органов и организаций",
+        "effective_date": "30.12.2026",
+        "key_numbers": [
+          "2027",
+          "1"
+        ],
+        "action_required": "Руководителям госорганов в недельный срок создать комиссию и провести инвентаризацию штатов.",
+        "old_vs_new": "Было: Сохранялись избыточные дублирующие структуры и штатные единицы → Стало: Проведено сокращение избыточных штатов для компактности управления.",
+        "practical_example": "Для отделов установлены минимальные требования к числу сотрудников, избыточные руководящие должности сокращены.",
+        "related_comparison": "По сравнению с предыдущими документами усилены меры по компактности госаппарата и цифровизации."
+      }
+    },
+    {
+      "doc_id": "-8707780",
+      "doc_number": "O‘RQ-1216",
+      "doc_type": "Oʻzbekiston Respublikasining Qonuni",
+      "title": "Soliq va budjet siyosatining 2027-yilga moʻljallangan asosiy yoʻnalishlari qabul qilinganligi munosabati bilan Oʻzbekiston Respublikasining ayrim qonun hujjatlariga oʻzgartirish va qoʻshimchalar kiritish toʻgʻrisida",
+      "adopted_date": "29.12.2026",
+      "effective_date": "30.12.2026",
+      "importance": 10,
+      "sector": "soliq",
+      "secondary_sectors": [
+        "biznes",
+        "kodeks"
+      ],
+      "tags": [
+        "soliq",
+        "biznes",
+        "kodeks",
+        "soliqsiyosati2027",
+        "soliqkodeksigaozgartirishlar",
+        "aksizsoligi",
+        "qqsimtiyozlari",
+        "investitsiyaimtiyozlari"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8707780",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8707780",
+      "telegraph_en_url": "https://telegra.ph/ORQ-1216-Amendments-to-the-Tax-Code-in-connection-with-the-main-directions-of-tax-and-budget-policy-for-2027-12-31",
+      "telegraph_ru_url": "https://telegra.ph/ORQ-1216-Vneseny-izmeneniya-i-dopolneniya-v-Nalogovyj-kodeks-v-svyazi-s-osnovnymi-napravleniyami-nalogovoj-i-byudzhetnoj-politik-12-31",
+      "telegram_message_id": 154,
+      "telegram_url": "https://t.me/lextahlil/154",
+      "published_at": "2026-12-31T10:08:39+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "2027-yil uchun soliq va budjet siyosati munosabati bilan Soliq kodeksiga o'zgarishlar kiritildi",
+        "one_liner": "2027-yilgi soliq va budjet siyosati asosiy yo'nalishlaridan kelib chiqib, Soliq kodeksiga hamda ayrim qonunlarga soliq stavkalari, imtiyozlar va ma'murchilikni soddalashtirish bo'yicha o'zgartish va qo'shimchalar kiritildi.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Soliq to'lovchining soliq hisobotini va faoliyatini tekshiruvdan oldingi avtomatlashtirilgan tahlil qilish tartibi (\"tekshiruvdan oldingi tahlil\") joriy etildi.",
+          "Umumiy ovqatlanish, savdo va xizmat ko'rsatish sohasidagi ayrim soliq to'lovchilar uchun soliqni hisob-kitob qilish va to'lashning soddalashtirilgan tartibi belgilandi.",
+          "Tamaki mahsulotlari, alkogol mahsulotlari va neft mahsulotlari bo'yicha 2027-2029 yillarga mo'ljallangan bosqichma-bosqich oshiriladigan qat'iy aksiz solig'i stavkalari tasdiqlandi.",
+          "Yirik investitsiya loyihalari, startaplar hamda xususiy sheriklik obyektlari uchun maxsus soliq imtiyozlari va rejimlar yaratildi."
+        ],
+        "who_affected": "Barcha soliq to'lovchi yuridik va jismoniy shaxslar, tadbirkorlar, bozor ishtirokchilari, shuningdek, aksiz solig'i to'lanadigan tovarlar ishlab chiqaruvchilar.",
+        "effective_date": "Qonun rasmiy e'lon qilingan kundan e'tiboran kuchga kiradi (asosiy qismlari 2027-yil 1-yanvardan boshlab amalga kiritiladi).",
+        "key_numbers": [
+          "2027-2029 yillar",
+          "12% (import soliq stavkasi)",
+          "6% (soddalashtirilgan tartibdagi stavka)"
+        ],
+        "action_required": "Tadbirkorlar va soliq to'lovchilar yangilangan soliq stavkalari, hisob-kitob qoidalari hamda yangi soddalashtirilgan tartiblar bo'yicha o'z faoliyatini muvofiqlashtirishi lozim.",
+        "old_vs_new": "Avval: Soliq tekshiruvlari va hisobotlar umumiy tartibda nazorat qilinib, aksiz va soliq stavkalari boshqacha belgilangan edi → Endi: Tekshiruvdan oldingi avtomatlashtirilgan tahlil joriy etilib, 2027-2029 yillar uchun aniq aksiz stavkalari va soddalashtirilgan soliq rejimlarining o'ziga xos xususiyatlari belgilandi.",
+        "practical_example": "Masalan, umumiy ovqatlanish yoki savdo sohali tadbirkorlar o'z xohishiga ko'ra soliqni hisob-kitob qilish va to'lashning soddalashtirilgan tartibiga o'tish huquqiga ega bo'ldi.",
+        "related_comparison": "Oldingi hujjatlarga qaraganda mazkur Qonun 2027-yilgi budjet siyosatining ustuvor yo'nalishlarini qamrab olib, soliq agentlari va platformalar bilan bog'liq mexanizmlarni yanada kengaytirdi hamda aniqlashtirdi."
+      },
+      "en": {
+        "headline": "Amendments to the Tax Code in connection with the main directions of tax and budget policy for 2027",
+        "one_liner": "Major tax amendments introduced for 2027, revising tax rates, simplifying tax administration, and establishing new incentives for businesses and investments.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Introduced an automated pre-audit analysis procedure for tax returns and taxpayer activities without taxpayer participation.",
+          "Established a simplified tax calculation and payment procedure for certain taxpayers in catering, trade, and services.",
+          "Approved phased excise tax rates for tobacco, alcohol, and petroleum products for 2027-2029.",
+          "Set specific tax incentives and regimes for large investment projects, startups, and public-private partnership facilities."
+        ],
+        "who_affected": "All legal entities and individuals, taxpayers, entrepreneurs, and manufacturers of excisable goods.",
+        "effective_date": "Enters into force from the day of official publication, with most provisions taking effect on January 1, 2027.",
+        "key_numbers": [
+          "2027-2029",
+          "12%",
+          "6%"
+        ],
+        "action_required": "Taxpayers and businesses must update their accounting and operations according to the new tax rates and simplified procedures.",
+        "old_vs_new": "Before: Standard tax controls and different excise/tax rates were applied → Now: Automated pre-audit analysis is established, and clear phased excise rates and simplified tax options for 2027 are implemented.",
+        "practical_example": "For instance, catering and retail businesses can now choose to apply a simplified tax calculation and payment procedure.",
+        "related_comparison": "Compared to previous documents, this Law covers the comprehensive 2027 fiscal policy priorities, further detailing platform-related and tax agent mechanisms."
+      },
+      "ru": {
+        "headline": "Внесены изменения и дополнения в Налоговый кодекс в связи с основными направлениями налоговой и бюджетной политики на 2027 год",
+        "one_liner": "Принят закон о корректировке налоговых ставок, внедрении предварительного анализа отчетности и новых льгот для бизнеса на 2027 год.",
+        "change_type": "amendment",
+        "what_changed": [
+          "Введен порядок предпроверочного автоматизированного анализа налоговой отчетности и деятельности налогоплательщиков без их участия.",
+          "Установлен упрощенный порядок исчисления и уплаты налога для отдельных категорий налогоплательщиков в сферах общепита, торговли и услуг.",
+          "Утверждены поэтапные ставки акцизного налога на табачную, алкогольную и нефтепродуктовую продукцию на 2027-2029 годы.",
+          "Установлены специальные налоговые льготы и преференции для крупных инвестиционных проектов, стартапов и объектов ГЧП."
+        ],
+        "who_affected": "Все юридические и физические лица-налогоплательщики, субъекты предпринимательства, производители подакцизных товаров.",
+        "effective_date": "Вступает в силу со дня официального опубликования, основные положения вводятся с 1 января 2027 года.",
+        "key_numbers": [
+          "2027-2029 годы",
+          "12%",
+          "6%"
+        ],
+        "action_required": "Предпринимателям и налогоплательщикам необходимо учесть новые налоговые ставки, правила исчисления и внедренные упрощенные режимы.",
+        "old_vs_new": "Было: Применялся общий порядок налогового контроля и иные ставки акцизов → Стало: Внедрен предпроверочный анализ, утверждены четкие ставки акцизов на 2027-2029 годы и упрощенный порядок для ряда сфер.",
+        "practical_example": "Например, субъекты предпринимательства в сфере общественного питания и торговли получили право выбирать упрощенный порядок исчисления и уплаты налогов.",
+        "related_comparison": "По сравнению с прошлыми документами, данный Закон всесторонне отражает приоритеты налоговой политики на 2027 год и уточняет механизмы работы налоговых агентов."
+      }
+    },
     {
       "doc_id": "soliq:22069",
       "doc_number": "22069",
