@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01T12:08:34+00:00",
+  "generated_at": "2027-01-01T20:15:08+00:00",
   "channel": "@lextahlil",
   "channel_url": "https://t.me/lextahlil",
-  "total_documents": 102,
+  "total_documents": 103,
   "sectors": [
     {
       "code": "it",
@@ -18,7 +18,7 @@
       "uz": "Soliq va moliya",
       "en": "Tax & Finance",
       "ru": "Налоги и финансы",
-      "count": 25
+      "count": 26
     },
     {
       "code": "biznes",
@@ -26,7 +26,7 @@
       "uz": "Biznes va tadbirkorlik",
       "en": "Business & Entrepreneurship",
       "ru": "Бизнес и предпринимательство",
-      "count": 56
+      "count": 57
     },
     {
       "code": "bank",
@@ -74,7 +74,7 @@
       "uz": "Mehnat va bandlik",
       "en": "Labor & Employment",
       "ru": "Труд и занятость",
-      "count": 14
+      "count": 15
     },
     {
       "code": "ijtimoiy",
@@ -174,12 +174,12 @@
     }
   ],
   "stats": {
-    "total": 102,
+    "total": 103,
     "lexuz_count": 89,
-    "official_count": 4,
+    "official_count": 5,
     "draft_count": 9,
-    "high_impact_count": 48,
-    "last_7d_count": 53,
+    "high_impact_count": 49,
+    "last_7d_count": 49,
     "avg_importance": 7.2,
     "source_counts": [
       {
@@ -192,7 +192,7 @@
       },
       {
         "label": "Soliq qoʻmitasi",
-        "count": 2
+        "count": 3
       },
       {
         "label": "Bandlik vazirligi",
@@ -204,7 +204,7 @@
       }
     ],
     "change_counts": {
-      "new": 46,
+      "new": 47,
       "amendment": 28,
       "info": 5,
       "draft": 9,
@@ -214,6 +214,115 @@
     "recent_numbers": []
   },
   "documents": [
+    {
+      "doc_id": "soliq:22080",
+      "doc_number": "22080",
+      "doc_type": "Rasmiy axborot (Soliq qoʻmitasi)",
+      "title": "qonunchilikdagi_yangiliklar",
+      "adopted_date": "2027-01-01",
+      "effective_date": "2027-yil 1-yanvardan boshlab",
+      "importance": 9,
+      "sector": "soliq",
+      "secondary_sectors": [
+        "biznes",
+        "mehnat"
+      ],
+      "tags": [
+        "soliq",
+        "biznes",
+        "mehnat",
+        "tadbirkorlik",
+        "qqs",
+        "hisobot",
+        "imtiyoz"
+      ],
+      "url_uz": "https://t.me/soliqnews/22080",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "",
+      "telegraph_en_url": "",
+      "telegraph_ru_url": "",
+      "telegram_message_id": 198,
+      "telegram_url": "https://t.me/lextahlil/198",
+      "published_at": "2027-01-01T20:15:08+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "2027-yildan soliq tizimida muhim oʻzgarishlar va yengilliklar joriy etiladi",
+        "one_liner": "Soliq hisobotlarini proaktiv shakllantirish, QQSni avtomatik qaytarish hamda tadbirkorlar va fuqarolar uchun yangi imtiyozlar belgilandi.",
+        "change_type": "new",
+        "what_changed": [
+          "Ayrim soliq turlari boʻyicha hisobotlar proaktiv (avtomatik) tartibda shakllantiriladi, bu esa ortiqcha vaqt yoʻqotishning oldini oladi.",
+          "Soliq xavfi darajasi past boʻlgan tadbirkorlarga QQS summasi avtomatik ravishda qaytariladi, bu esa aylanma mablagʻlarni tezlashtiradi.",
+          "Buxgalteriya va soliq maslahatchilari xizmat xarajatlari soliq solishda ikki baravar miqdorda hisobga olinishi mumkin, bu esa professional xizmatlarga qiziqishni oshiradi.",
+          "Rasmiy daromadga ega shaxslarga ishlamaydigan oila aʼzolarining mehnat stajini shakllantirish uchun ixtiyoriy ravishda ijtimoiy soliq toʻlash huquqi berildi."
+        ],
+        "who_affected": "Tadbirkorlik subyektlari, QQS toʻlovchilar, turoperatorlar, buxgalterlar va barcha soliq toʻlovchi fuqarolar.",
+        "effective_date": "2027-yil 1-yanvardan boshlab",
+        "key_numbers": [
+          "2027-yil 1-yanvar",
+          "BHMning 10 foizi",
+          "1 000 kvadrat metr",
+          "MHTEKMning 12 foizi",
+          "2028-yil 31-dekabr",
+          "2030-yil 1-yanvar"
+        ],
+        "action_required": "Tadbirkorlar va soliq toʻlovchilar yangi soliq imtiyozlari, avtomatlashtirilgan jarayonlar va oʻzgarishlardan xabardor boʻlib, oʻz faoliyatini shunga moslashtirishi lozim.",
+        "old_vs_new": "Avval: Soliq hisobotlari qoʻlda topshirilib, QQS summasi tekshiruvlar orqali qaytarilar edi → Endi: Proaktiv shakllantirish va xavfi past tadbirkorlarga QQSni avtomatik qaytarish tizimi joriy etiladi.",
+        "practical_example": "Soliq xavfi past boʻlgan tadbirkor qoʻshilgan qiymat soligʻi summasini ortiqcha idoralararo ovvoragarchiliksiz avtomatik tarzda qaytarib olish imkoniyatiga ega boʻladi.",
+        "related_comparison": "№ 22069-sonli xabardan farqli oʻlaroq, mazkur hujjatda soliq agentlari emas, balki QQSni avtomatik qaytarish, proaktiv hisobotlar va tadbirkorlarga beriladigan keng koʻlamli imtiyozlar nazarda tutilgan."
+      },
+      "en": {
+        "headline": "Important tax changes and benefits to be introduced starting from 2027",
+        "one_liner": "Proactive tax reporting, automatic VAT refunds, and new benefits for entrepreneurs and citizens have been established.",
+        "change_type": "new",
+        "what_changed": [
+          "Tax reports for certain types of taxes will be generated proactively, reducing administrative burdens.",
+          "VAT amounts will be automatically refunded to entrepreneurs with a low tax risk level, accelerating working capital.",
+          "Expenses for accounting and tax advisory services can be deducted in double amount for tax purposes.",
+          "Citizens with official income are granted the right to voluntarily pay social tax to secure employment records for non-working family members."
+        ],
+        "who_affected": "Business entities, VAT payers, tour operators, accountants, and taxpayers.",
+        "effective_date": "From January 1, 2027",
+        "key_numbers": [
+          "January 1, 2027",
+          "10% of BHM",
+          "1,000 square meters",
+          "12% of MHTEKM",
+          "December 31, 2028",
+          "January 1, 2030"
+        ],
+        "action_required": "Entrepreneurs and taxpayers should update their accounting processes to align with the new automated systems and tax benefits.",
+        "old_vs_new": "Before: Manual reporting and lengthy VAT refund procedures → Now: Proactive reporting and automatic VAT refunds for low-risk taxpayers.",
+        "practical_example": "An entrepreneur with a low tax risk level will receive their VAT refund automatically without undergoing lengthy bureaucratic checks.",
+        "related_comparison": "Unlike document No. 22069 regarding tax agents, this update focuses on automated VAT refunds, proactive reporting, and broad business incentives."
+      },
+      "ru": {
+        "headline": "С 2027 года в налоговой системе вводятся важные изменения и льготы",
+        "one_liner": "Внедряется проактивное формирование налоговой отчетности, автоматический возврат НДС, а также новые льготы для бизнеса и граждан.",
+        "change_type": "new",
+        "what_changed": [
+          "Отчетность по отдельным видам налогов будет формироваться в проактивном порядке, что снизит административную нагрузку.",
+          "Суммы НДС предпринимателям с низким уровнем налогового риска будут возвращаться автоматически, ускоряя оборотные средства.",
+          "Расходы на бухгалтерские и налоговые консультационные услуги могут учитываться при налогообложении в двойном размере.",
+          "Гражданам с официальным доходом предоставлено право уплачивать социальный срок для формирования стажа неработающих членов семьи."
+        ],
+        "who_affected": "Субъекты предпринимательства, плательщики НДС, туроператоры, бухгалтеры и налогоплательщики.",
+        "effective_date": "С 1 января 2027 года",
+        "key_numbers": [
+          "1 января 2027 года",
+          "10% от БВМ",
+          "1 000 квадратных метров",
+          "12% от МРОТ (МХТЕКМ)",
+          "31 декабря 2028 года",
+          "1 января 2030 года"
+        ],
+        "action_required": "Предпринимателям и налогоплательщикам следует ознакомиться с новыми автоматизированными процессами и налоговыми льготами для адаптации своей деятельности.",
+        "old_vs_new": "Было: Ручное составление отчетов и долгие проверки при возврате НДС → Стало: Проактивная отчетность и автоматический возврат НДС для добросовестных налогоплательщиков.",
+        "practical_example": "Предприниматель с низким уровнем налогового риска сможет получить сумму НДС обратно автоматически без лишних бюрократических процедур.",
+        "related_comparison": "В отличие от документа № 22069 о налоговых агентах, данное сообщение сфокусировано на автоматизации возврата НДС, проактивной отчетности и широких стимулах для бизнеса."
+      }
+    },
     {
       "doc_id": "mehnat:20939",
       "doc_number": "20939",
