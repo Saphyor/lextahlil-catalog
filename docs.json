@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T23:25:43+00:00",
+  "generated_at": "2027-01-01T03:55:43+00:00",
   "channel": "@lextahlil",
   "channel_url": "https://t.me/lextahlil",
-  "total_documents": 100,
+  "total_documents": 102,
   "sectors": [
     {
       "code": "it",
@@ -18,7 +18,7 @@
       "uz": "Soliq va moliya",
       "en": "Tax & Finance",
       "ru": "Налоги и финансы",
-      "count": 23
+      "count": 25
     },
     {
       "code": "biznes",
@@ -26,7 +26,7 @@
       "uz": "Biznes va tadbirkorlik",
       "en": "Business & Entrepreneurship",
       "ru": "Бизнес и предпринимательство",
-      "count": 54
+      "count": 56
     },
     {
       "code": "bank",
@@ -74,7 +74,7 @@
       "uz": "Mehnat va bandlik",
       "en": "Labor & Employment",
       "ru": "Труд и занятость",
-      "count": 13
+      "count": 14
     },
     {
       "code": "ijtimoiy",
@@ -154,7 +154,7 @@
       "uz": "Kodekslar va nazariya",
       "en": "Codes & Legal Theory",
       "ru": "Кодексы и теория права",
-      "count": 19
+      "count": 20
     },
     {
       "code": "xalqaro",
@@ -174,12 +174,12 @@
     }
   ],
   "stats": {
-    "total": 100,
+    "total": 102,
     "lexuz_count": 89,
-    "official_count": 2,
+    "official_count": 4,
     "draft_count": 9,
-    "high_impact_count": 47,
-    "last_7d_count": 60,
+    "high_impact_count": 48,
+    "last_7d_count": 62,
     "avg_importance": 7.2,
     "source_counts": [
       {
@@ -192,6 +192,10 @@
       },
       {
         "label": "Soliq qoʻmitasi",
+        "count": 2
+      },
+      {
+        "label": "Bandlik vazirligi",
         "count": 1
       },
       {
@@ -200,8 +204,8 @@
       }
     ],
     "change_counts": {
+      "new": 46,
       "amendment": 28,
-      "new": 44,
       "info": 5,
       "draft": 9,
       "organizational": 12,
@@ -210,6 +214,209 @@
     "recent_numbers": []
   },
   "documents": [
+    {
+      "doc_id": "mehnat:20939",
+      "doc_number": "20939",
+      "doc_type": "Rasmiy axborot (Bandlik vazirligi)",
+      "title": "Qonunchilikda_yangilik",
+      "adopted_date": "2026-12-31",
+      "effective_date": "2027-yil 1-yanvardan",
+      "importance": 9,
+      "sector": "mehnat",
+      "secondary_sectors": [
+        "biznes",
+        "soliq"
+      ],
+      "tags": [
+        "mehnat",
+        "biznes",
+        "soliq",
+        "bolaniparvarishlashnafaqasi",
+        "nodavlatoquvmarkazlari",
+        "tazyiqvazoravonlik",
+        "imtiyozlar"
+      ],
+      "url_uz": "https://t.me/mehnatvazirligi/20939",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "",
+      "telegraph_en_url": "",
+      "telegraph_ru_url": "",
+      "telegram_message_id": 195,
+      "telegram_url": "https://t.me/lextahlil/195",
+      "published_at": "2027-01-01T03:55:39+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "2027-yil 1-yanvardan mehnat, taʼlim va soliq yoʻnalishlarida yangi imtiyozlar boshlanadi",
+        "one_liner": "Ayollarni ijtimoiy qoʻllab-quvvatlash, xodimlar xavfsizligini taʼminlash va taʼlim markazlariga keng soliq va bojxona imtiyozlarini berish tartibi belgilanmoqda.",
+        "change_type": "new",
+        "what_changed": [
+          "Mehnat shartnomasi asosida ishlayotgan xotin-qizlarga bolani parvarishlash nafaqasini toʻlashning yangi tartibi joriy etiladi, bu esa oilaviy budjetni barqarorlashtirishga xizmat qiladi.",
+          "Davlat tashkilotlari xodimlari ish joyida tazyiq va zoʻravonlik holatlariga duch kelganda my.bsa.uz platformasi orqali murojaat qilish imkoniyatiga ega boʻladi, bu esa huquqiy himoyani kuchaytiradi.",
+          "2-3 yoshli farzandini oilaviy bogʻchaga bergan ishli onalarning badal puli budjet hisobidan qoplanishi onalarning bandligini saqlashga koʻmaklashadi.",
+          "PQ-418-son qarorga asosan reyestrga kiritilgan nodavlat oʻquv markazlariga import bojidan ozod etilish, 1 foizlik ijtimoiy soliq va 5 yilgacha foizsiz boʻlib toʻlash kabi yirik imtiyozlar berilib, xususiy taʼlim bozori ragʻbatlantiriladi."
+        ],
+        "who_affected": "Ishlayotgan xotin-qizlar, davlat tashkilotlari xodimlari, kichik yoshdagi farzandi bor ishli onalar hamda reyestrga kiritilgan nodavlat oʻquv markazlari.",
+        "effective_date": "2027-yil 1-yanvardan",
+        "key_numbers": [
+          "2027",
+          "1",
+          "2-3",
+          "418",
+          "1"
+        ],
+        "action_required": "Nodavlat oʻquv markazlari imtiyozlardan foydalanish uchun tegishli reyestrga kirishi, xotin-qizlar va ishchi-xodimlar esa joriy etiladigan raqamli platformalar hamda yangi tartiblardan xabardor boʻlishi lozim.",
+        "old_vs_new": "",
+        "practical_example": "Masalan, 2-3 yoshli farzandini oilaviy bogʻchaga berib ishlayotgan ona endilikda bogʻcha badal pulini oʻz choʻntagidan emas, budjet hisobidan qoplash imkoniyatiga ega boʻladi. Nodavlat oʻquv markazi esa xorijiy mutaxassislar mehnatiga haq toʻlashda 1 foizlik ijtimoiy soliq toʻlaydi.",
+        "related_comparison": "Ushbu xabar taʼlim va xodimlar mehnatini ragʻbatlantirishga qaratilgani bilan bazadagi akademik litsey va texnikumlar xodimlari mehnatiga haq toʻlash tizimini takomillashtirishga oid № 697-sonli hujjatga yaqindan hamohangdir."
+      },
+      "en": {
+        "headline": "New benefits and regulations in labor, education, and taxation starting January 1, 2027",
+        "one_liner": "New procedures for childcare allowances, protection from workplace harassment, and tax/customs preferences for private educational centers are being introduced.",
+        "change_type": "new",
+        "what_changed": [
+          "A new procedure for paying childcare allowances to women working under employment contracts will be introduced, aiming to stabilize family budgets.",
+          "State organization employees facing workplace harassment can apply via the my.bsa.uz platform starting January 1, enhancing legal protection.",
+          "The kindergarten fees for working mothers who send their 2-3 year-old children to family kindergartens will be covered from the state budget.",
+          "Private educational centers included in the registry under Resolution No. PQ-418 will receive major benefits, including customs duty exemptions on equipment imports, a 1% social tax rate for foreign specialists, and interest-free installment payments for up to 5 years when purchasing land and buildings."
+        ],
+        "who_affected": "Working women, employees of state organizations, working mothers with young children, and private educational centers.",
+        "effective_date": "From January 1, 2027",
+        "key_numbers": [
+          "2027",
+          "1",
+          "2-3",
+          "418",
+          "1"
+        ],
+        "action_required": "Private training centers must enter the official registry to receive benefits, while employees and working mothers should prepare to utilize the new digital platforms and procedures.",
+        "old_vs_new": "",
+        "practical_example": "For instance, a working mother sending her 2-3 year-old child to a family kindergarten will have her kindergarten fees covered by the state budget. A private training center will benefit from a 1% social tax on foreign specialists' salaries.",
+        "related_comparison": "This update aligns closely with document No. 697 regarding the improvement of labor remuneration for academic lyceum and technical school staff."
+      },
+      "ru": {
+        "headline": "С 1 января 2027 года вводятся новые льготы и порядки в сфере труда, образования и налогов",
+        "one_liner": "Внедряются новый порядок выплаты пособий по уходу за ребенком, защита от притеснений на рабочем месте и льготы для частных учебных центров.",
+        "change_type": "new",
+        "what_changed": [
+          "Вводится новый порядок выплаты пособий по уходу за ребенком женщинам, работающим по трудовым договорам, что направлено на поддержку семейного бюджета.",
+          "Сотрудники государственных организаций при столкновении с притеснениями и насилием на рабочем месте смогут подавать жалобы через платформу my.bsa.uz.",
+          "Плата за детский сад для работающих матерей, отдавших детей в возрасте 2-3 лет в семейные детские сады, будет покрываться за счет госбюджета.",
+          "Согласно постановлению № ПП-418, включенным в реестр негосударственным учебным центрам предоставляются крупные льготы: освобождение от таможенных пошлин на импорт оборудования, ставка социального налога 1% на труд иностранных специалистов и рассрочка до 5 лет без процентов на покупку недвижимости."
+        ],
+        "who_affected": "Работающие женщины, сотрудники государственных организаций, работающие матери детей младшего возраста и негосударственные учебные центры.",
+        "effective_date": "С 1 января 2027 года",
+        "key_numbers": [
+          "2027",
+          "1",
+          "2-3",
+          "418",
+          "1"
+        ],
+        "action_required": "Частным учебным центрам необходимо войти в соответствующий реестр для получения льгот, а гражданам — ознакомиться с новыми цифровыми платформами и порядками.",
+        "old_vs_new": "",
+        "practical_example": "Например, работающая мать, устроившая ребенка 2-3 лет в семейный детский сад, получит компенсацию родительской платы за счет бюджета. Частный учебный центр сможет применять ставку социального налога в 1% при оплате труда иностранных специалистов.",
+        "related_comparison": "Данная информация перекликается с документом № 697, касающимся совершенствования системы оплаты труда сотрудников академических лицеев и техникумов."
+      }
+    },
+    {
+      "doc_id": "soliq:22073",
+      "doc_number": "22073",
+      "doc_type": "Rasmiy axborot (Soliq qoʻmitasi)",
+      "title": "soliq_siyosati_2027",
+      "adopted_date": "2026-12-31",
+      "effective_date": "2027-yil 1-yanvardan boshlab",
+      "importance": 7,
+      "sector": "soliq",
+      "secondary_sectors": [
+        "biznes",
+        "kodeks"
+      ],
+      "tags": [
+        "soliq",
+        "biznes",
+        "kodeks",
+        "molmulksoligʻi",
+        "soliqsiyosati2027",
+        "soliqkodeksi",
+        "mahalliykengashlar"
+      ],
+      "url_uz": "https://t.me/soliqnews/22073",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "",
+      "telegraph_en_url": "",
+      "telegraph_ru_url": "",
+      "telegram_message_id": 193,
+      "telegram_url": "https://t.me/lextahlil/193",
+      "published_at": "2027-01-01T03:55:29+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "2027-yilda jismoniy shaxslarning mol-mulk soligʻi stavkalari oʻzgarishi mumkin",
+        "one_liner": "Mahalliy Kengashlarga 2027-yil uchun mol-mulk soligʻi stavkalariga 0,7 dan 1,3 gacha koeffitsiyentlar belgilash huquqi berilmoqda.",
+        "change_type": "new",
+        "what_changed": [
+          "Qoraqalpogʻiston Respublikasi Joʻqorgʻi Kengesi, viloyatlar va Toshkent shahar Kengashlariga hududlar va faoliyat joylari xususiyatidan kelib chiqib soliq stavkalariga kamaytiruvchi yoki oshiruvchi koeffitsiyentlar kiritish vakolati berildi.",
+          "Koeffitsiyentlar diapazoni 0,7 dan 1,3 gacha etib belgilandi, bu esa soliq miqdorini hududiy iqtisodiy sharoitdan kelib chiqib moslashtirish imkonini beradi.",
+          "Ushbu tartib Soliq kodeksining 422-moddasiga muvofiq amalga oshirilib, mahalliy budjetlar daromadlarini shakllantirish va hududlarni rivojlantirishga xizmat qiladi."
+        ],
+        "who_affected": "Jismoniy shaxslar (mulkdorlar) va hududiy soliq toʻlovchilar",
+        "effective_date": "2027-yil 1-yanvardan boshlab",
+        "key_numbers": [
+          "0,7",
+          "1,3",
+          "422-modda"
+        ],
+        "action_required": "Hududiy Kengashlarning qarorlarini kuzatib borish va oʻz mulkingiz joylashgan manzil boʻyicha belgilangan koeffitsiyentlarni hisobga olgan holda soliqni rejalashtirish.",
+        "old_vs_new": "Avval: Mahalliy Kengashlarning koeffitsiyent belgilash vakolatlari cheklangan yoki umumiy tartibda amal qilgan → Endi: Hududiy oʻziga xoslikdan kelib chiqib 0,7 dan 1,3 gacha boʻlgan aniq koeffitsiyentlar orqali soliq stavkalarini pasaytirish yoki oshirish huquqi berildi.",
+        "practical_example": "Agar mahalliy Kengash muayyan tuman uchun 1,1 oshiruvchi koeffitsiyent belgilasa, u holda oʻsha hududdagi jismoniy shaxslarning mol-mulk soligʻi miqdori belgilangan bazaviy stavkadan biroz yuqoriroq ҳisoblanadi.",
+        "related_comparison": "Ushbu xabar mahalliy Kengashlarning vakolatlari va hududiy budjet masalalarini tartibga soluvchi boshqa huquqiy hujjatlar (masalan, Kengashlar reglamentlari va mahalliy budjetni shakllantirish amaliyoti) bilan uygʻun holda hududiy moliyaviy mustaqillikni taʼminlaydi."
+      },
+      "en": {
+        "headline": "Property tax rates for individuals in 2027 may change",
+        "one_liner": "Local Councils are granted the right to establish reducing and increasing coefficients from 0.7 to 1.3 for property tax rates in 2027.",
+        "change_type": "new",
+        "what_changed": [
+          "The Jokargy Kenes of the Republic of Karakalpakstan, regional and Tashkent city Councils are authorized to apply adjusting coefficients based on territorial features.",
+          "The coefficient range is set from 0.7 to 1.3, allowing property tax adjustments according to local economic conditions.",
+          "This procedure is implemented in accordance with Article 422 of the Tax Code, aiming to balance local budgets and regional development."
+        ],
+        "who_affected": "Individuals (property owners) and regional taxpayers",
+        "effective_date": "From January 1, 2027",
+        "key_numbers": [
+          "0.7",
+          "1.3",
+          "Article 422"
+        ],
+        "action_required": "Monitor local council decisions and plan property taxes considering specific location coefficients.",
+        "old_vs_new": "Before: General tax rates applied uniformly → Now: Local councils can apply coefficients from 0.7 to 1.3 based on local conditions.",
+        "practical_example": "If a local council sets an increasing coefficient of 1.1 for a specific district, the property tax for individuals in that area will be calculated slightly above the base rate.",
+        "related_comparison": "This regulation aligns with other acts governing local council authorities and regional budget planning to support financial decentralization."
+      },
+      "ru": {
+        "headline": "Ставки налога на имущество физических лиц на 2027 год могут измениться",
+        "one_liner": "Местным Кенгашам предоставлено право устанавливать понижающие и повышающие коэффициенты от 0,7 до 1,3 к ставкам налога на имущество на 2027 год.",
+        "change_type": "new",
+        "what_changed": [
+          "Жокаргы Кенес Республики Каракалпакстан, Кенгаши народных депутатов областей и города Ташкента наделены правом применять корректирующие коэффициенты с учетом особенностей территорий.",
+          "Диапазон коэффициентов установлен от 0,7 до 1,3, что позволяет гибко регулировать налоговую нагрузку в зависимости от региональных условий.",
+          "Данный порядок реализуется в соответствии со статьей 422 Налогового кодекса и направлен на укрепление доходной базы местных бюджетов."
+        ],
+        "who_affected": "Физические лица (собственники имущества) и региональные налогоплательщики",
+        "effective_date": "С 1 января 2027 года",
+        "key_numbers": [
+          "0,7",
+          "1,3",
+          "статья 422"
+        ],
+        "action_required": "Следить за решениями местных Кенгашей и учитывать установленные коэффициенты при расчете налога на имущество по месту нахождения объекта.",
+        "old_vs_new": "Было: Применялись общие установленные ставки налогов → Стало: Местные Кенгаши вправе вводить коэффициенты от 0,7 до 1,3 с учетом местной специфики.",
+        "practical_example": "Если местный Кенгаш установит повышающий коэффициент 1,1 для определенного района, налог на имущество физических лиц в этой зоне будет рассчитываться с учетом данного коэффициента.",
+        "related_comparison": "Данная мера согласуется с другими актами, регулирующими полномочия местных Кенгашей и формирование местных бюджетов в целях регионального развития."
+      }
+    },
     {
       "doc_id": "8705507",
       "doc_number": "VII-35-139-7-94-K/26",
