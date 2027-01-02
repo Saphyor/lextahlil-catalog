@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-02T01:26:40+00:00",
+  "generated_at": "2027-01-02T08:08:58+00:00",
   "channel": "@lextahlil",
   "channel_url": "https://t.me/lextahlil",
-  "total_documents": 103,
+  "total_documents": 104,
   "sectors": [
     {
       "code": "it",
@@ -18,7 +18,7 @@
       "uz": "Soliq va moliya",
       "en": "Tax & Finance",
       "ru": "Налоги и финансы",
-      "count": 26
+      "count": 27
     },
     {
       "code": "biznes",
@@ -26,7 +26,7 @@
       "uz": "Biznes va tadbirkorlik",
       "en": "Business & Entrepreneurship",
       "ru": "Бизнес и предпринимательство",
-      "count": 57
+      "count": 58
     },
     {
       "code": "bank",
@@ -170,21 +170,21 @@
       "uz": "Davlat boshqaruvi",
       "en": "Governance & Law",
       "ru": "Госуправление и право",
-      "count": 48
+      "count": 49
     }
   ],
   "stats": {
-    "total": 103,
-    "lexuz_count": 89,
+    "total": 104,
+    "lexuz_count": 90,
     "official_count": 5,
     "draft_count": 9,
-    "high_impact_count": 49,
-    "last_7d_count": 49,
+    "high_impact_count": 50,
+    "last_7d_count": 50,
     "avg_importance": 7.2,
     "source_counts": [
       {
         "label": "lex.uz",
-        "count": 89
+        "count": 90
       },
       {
         "label": "regulation.adliya.uz",
@@ -204,7 +204,7 @@
       }
     ],
     "change_counts": {
-      "new": 47,
+      "new": 48,
       "amendment": 28,
       "info": 5,
       "draft": 9,
@@ -214,6 +214,100 @@
     "recent_numbers": []
   },
   "documents": [
+    {
+      "doc_id": "-8708182",
+      "doc_number": "PQ-460",
+      "doc_type": "Oʻzbekiston Respublikasi Prezidentining qarori",
+      "title": "Oʻzbekiston Respublikasining “2027-yil uchun Oʻzbekiston Respublikasining Davlat budjeti toʻgʻrisida”gi Qonuni ijrosini taʼminlash chora-tadbirlari toʻgʻrisida",
+      "adopted_date": "30.12.2026",
+      "effective_date": "01.01.2027",
+      "importance": 9,
+      "sector": "soliq",
+      "secondary_sectors": [
+        "biznes",
+        "davlat"
+      ],
+      "tags": [
+        "soliq",
+        "biznes",
+        "davlat",
+        "davlatbudjeti",
+        "prezidentqarori",
+        "2027yil",
+        "budjetijrosi"
+      ],
+      "url_uz": "https://lex.uz/uz/docs/-8708182",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "https://lex.uz/uz/pdfs/-8708182",
+      "telegraph_en_url": "https://telegra.ph/PQ-460-Measures-to-ensure-the-execution-of-the-State-Budget-Law-for-2027-01-02",
+      "telegraph_ru_url": "https://telegra.ph/PQ-460-Mery-po-obespecheniyu-ispolneniya-Zakona-o-Gosudarstvennom-byudzhete-na-2027-god-01-02",
+      "telegram_message_id": 205,
+      "telegram_url": "https://t.me/lextahlil/205",
+      "published_at": "2027-01-02T08:08:43+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "2027-yilgi Davlat budjeti toʻgʻrisidagi qonun ijrosi taʼminlanadi",
+        "one_liner": "Oʻzbekiston Respublikasining 2027-yilgi Davlat budjeti toʻgʻrisidagi qonuni ijrosini taʼminlash chora-tadbirlari belgilandi.",
+        "change_type": "new",
+        "what_changed": [
+          "2027-yil uchun Davlat budjeti toʻgʻrisidagi qonun ijrosini taʼminlash boʻyicha chora-tadbirlar belgilandi.",
+          "Qaror 2027-yil 1-yanvardan eʼtiboran kuchga kiradi."
+        ],
+        "who_affected": "Barcha davlat organlari, budjet tashkilotlari, tadbirkorlar va respublika fuqarolari.",
+        "effective_date": "01.01.2027",
+        "key_numbers": [
+          "PQ-460",
+          "30.12.2026",
+          "01.01.2027"
+        ],
+        "action_required": "Hujjatda belgilangan budjet parametrlariga muvofiq oʻz moliyaviy rejalarini moslashtirish.",
+        "old_vs_new": "",
+        "practical_example": "Budjet tashkilotlari va soliq toʻlovchilar 2027-yilgi moliyaviy yil uchun tasdiqlangan qoidalar va parametrlar asosida faoliyat yuritishni boshlaydi.",
+        "related_comparison": ""
+      },
+      "en": {
+        "headline": "Measures to ensure the execution of the State Budget Law for 2027",
+        "one_liner": "Measures have been defined to ensure the execution of the Law of the Republic of Uzbekistan 'On the State Budget of the Republic of Uzbekistan for 2027'.",
+        "change_type": "new",
+        "what_changed": [
+          "Measures for ensuring the implementation of the State Budget Law for 2027 were established.",
+          "The decree enters into force on January 1, 2027."
+        ],
+        "who_affected": "All state authorities, budgetary organizations, entrepreneurs, and citizens of the republic.",
+        "effective_date": "01.01.2027",
+        "key_numbers": [
+          "PQ-460",
+          "30.12.2026",
+          "01.01.2027"
+        ],
+        "action_required": "Align financial plans in accordance with the approved budget parameters.",
+        "old_vs_new": "",
+        "practical_example": "Budget organizations and taxpayers begin operating based on the approved rules and parameters for the 2027 fiscal year.",
+        "related_comparison": ""
+      },
+      "ru": {
+        "headline": "Меры по обеспечению исполнения Закона о Государственном бюджете на 2027 год",
+        "one_liner": "Определены меры по обеспечению исполнения Закона Республики Узбекистан 'О Государственном бюджете Республики Узбекистан на 2027 год'.",
+        "change_type": "new",
+        "what_changed": [
+          "Утверждены меры по обеспечению исполнения Закона о Государственном бюджете на 2027 год.",
+          "Постановление вступает в силу с 1 января 2027 года."
+        ],
+        "who_affected": "Все государственные органы, бюджетные организации, предприниматели и граждане республики.",
+        "effective_date": "01.01.2027",
+        "key_numbers": [
+          "PQ-460",
+          "30.12.2026",
+          "01.01.2027"
+        ],
+        "action_required": "Скорректировать финансовые планы в соответствии с утвержденными бюджетными параметрами.",
+        "old_vs_new": "",
+        "practical_example": "Бюджетные организации и налогоплательщики начинают свою деятельность на основе утвержденных правил и параметров на 2027 финансовый год.",
+        "related_comparison": ""
+      }
+    },
     {
       "doc_id": "soliq:22080",
       "doc_number": "22080",
