@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-02T08:08:58+00:00",
+  "generated_at": "2027-01-02T15:38:58+00:00",
   "channel": "@lextahlil",
   "channel_url": "https://t.me/lextahlil",
-  "total_documents": 104,
+  "total_documents": 105,
   "sectors": [
     {
       "code": "it",
@@ -18,7 +18,7 @@
       "uz": "Soliq va moliya",
       "en": "Tax & Finance",
       "ru": "Налоги и финансы",
-      "count": 27
+      "count": 28
     },
     {
       "code": "biznes",
@@ -26,7 +26,7 @@
       "uz": "Biznes va tadbirkorlik",
       "en": "Business & Entrepreneurship",
       "ru": "Бизнес и предпринимательство",
-      "count": 58
+      "count": 59
     },
     {
       "code": "bank",
@@ -174,12 +174,12 @@
     }
   ],
   "stats": {
-    "total": 104,
+    "total": 105,
     "lexuz_count": 90,
-    "official_count": 5,
+    "official_count": 6,
     "draft_count": 9,
     "high_impact_count": 50,
-    "last_7d_count": 50,
+    "last_7d_count": 48,
     "avg_importance": 7.2,
     "source_counts": [
       {
@@ -192,7 +192,7 @@
       },
       {
         "label": "Soliq qoʻmitasi",
-        "count": 3
+        "count": 4
       },
       {
         "label": "Bandlik vazirligi",
@@ -204,7 +204,7 @@
       }
     ],
     "change_counts": {
-      "new": 48,
+      "new": 49,
       "amendment": 28,
       "info": 5,
       "draft": 9,
@@ -214,6 +214,95 @@
     "recent_numbers": []
   },
   "documents": [
+    {
+      "doc_id": "soliq:22089",
+      "doc_number": "22089",
+      "doc_type": "Rasmiy axborot (Soliq qoʻmitasi)",
+      "title": "soliq_siyosati_2027",
+      "adopted_date": "2027-01-02",
+      "effective_date": "2027-yil 1-yanvardan",
+      "importance": 7,
+      "sector": "soliq",
+      "secondary_sectors": [
+        "biznes"
+      ],
+      "tags": [
+        "soliq",
+        "biznes",
+        "soliq_siyosati",
+        "aksiz_soligʻi",
+        "tamaki",
+        "2027"
+      ],
+      "url_uz": "https://t.me/soliqnews/22089",
+      "url_ru": "",
+      "url_en": "",
+      "url_uz_cyrl": "",
+      "pdf_url": "",
+      "telegraph_en_url": "",
+      "telegraph_ru_url": "",
+      "telegram_message_id": 208,
+      "telegram_url": "https://t.me/lextahlil/208",
+      "published_at": "2027-01-02T15:38:58+00:00",
+      "is_fallback": false,
+      "uz": {
+        "headline": "2027-yil uchun tamaki mahsulotlari aksiz soligʻi stavkalari eʼlon qilindi",
+        "one_liner": "Soliq qoʻmitasi tomonidan 2027-yilgi soliq siyosati doirasida tamaki mahsulotlariga tatbiq etiladigan aksiz soligʻi stavkalari rasman maʼlum qilindi.",
+        "change_type": "new",
+        "what_changed": [
+          "2027-yil uchun tamaki mahsulotlariga nisbatan qoʻllaniladigan aksiz soligʻi stavkalari rasman belgilandi va eʼlon qilindi.",
+          "Ushbu stavkalar tamaki bozoridagi narx shakllanishiga, ishlab chiqaruvchilar hamda importyorlarning soliq yukiga bevosita taʼsir koʻrsatadi.",
+          "Soliq siyosatining bu qismi davlat budjetiga tushumlarni taʼminlash hamda aksiz toʻlanadigan mahsulotlar aylanmasini tartibga solishga xizmat qiladi."
+        ],
+        "who_affected": "Tamaki mahsulotlarini ishlab chiqaruvchilar, import qiluvchi tadbirkorlar va ushbu turdagi mahsulotlar savdosi bilan shugʻullanuvchi tadbirkorlik subyektlari.",
+        "effective_date": "2027-yil 1-yanvardan",
+        "key_numbers": [
+          "2027"
+        ],
+        "action_required": "Tadbirkorlar 2027-yilgi narx siyosati va soliq hisob-kitoblarini yangi aksiz stavkalaridan kelib chiqqan holda rejalashtirishi lozim.",
+        "old_vs_new": "",
+        "practical_example": "Tamaki mahsulotlari importi yoki ishlab chiqarishi bilan shugʻullanuvchi tadbirkor yangi stavkalar eʼlon qilingani sababli oʻzining moliyaviy rejalari va tannarx hisob-kitoblarini 2027-yilgi talablarga moslashtirishi kerak.",
+        "related_comparison": "Mazkur xabar 2027-yilgi soliq islohotlari va oʻzgarishlari (jumladan, soliq tizimidagi umumiy yengilliklar va boshqa soliq turlari boʻyicha stavkalar) qatorida kelib, budjet siyosatining izchilligini taʼminlaydi."
+      },
+      "en": {
+        "headline": "Excise tax rates for tobacco products for 2027 announced",
+        "one_liner": "The Tax Committee officially published the excise tax rates applicable to tobacco products as part of the 2027 tax policy.",
+        "change_type": "new",
+        "what_changed": [
+          "Excise tax rates applied to tobacco products for the year 2027 were officially established and announced.",
+          "These rates directly affect pricing in the tobacco market and the tax burden on manufacturers and importers.",
+          "This component of tax policy serves to secure state budget revenues and regulate the turnover of excisable goods."
+        ],
+        "who_affected": "Tobacco manufacturers, importing entrepreneurs, and business entities engaged in the trade of such products.",
+        "effective_date": "From January 1, 2027",
+        "key_numbers": [
+          "2027"
+        ],
+        "action_required": "Entrepreneurs must plan their pricing policy and tax calculations for 2027 based on the new excise rates.",
+        "old_vs_new": "",
+        "practical_example": "An entrepreneur importing or manufacturing tobacco products must adjust their financial plans and cost calculations to meet the 2027 requirements following the announcement of the new rates.",
+        "related_comparison": "This announcement aligns with the 2027 tax reforms and updates (including general tax reliefs and rates for other taxes), ensuring consistency in fiscal policy."
+      },
+      "ru": {
+        "headline": "Объявлены ставки акцизного налога на табачную продукцию на 2027 год",
+        "one_liner": "Налоговый комитет официально опубликовал ставки акцизного налога на табачную продукцию в рамках налоговой политики на 2027 год.",
+        "change_type": "new",
+        "what_changed": [
+          "Официально утверждены и опубликованы ставки акцизного налога на табачную продукцию, применяемые в 2027 году.",
+          "Данные ставки напрямую влияют на ценообразование на табачном рынке и налоговую нагрузку на производителей и импортеров.",
+          "Эта часть налоговой политики служит обеспечению поступлений в государственный бюджет и регулированию оборота подакцизных товаров."
+        ],
+        "who_affected": "Производители табачной продукции, предприниматели-импортеры и субъекты предпринимательства, занимающиеся торговлей такими товарами.",
+        "effective_date": "С 1 января 2027 года",
+        "key_numbers": [
+          "2027"
+        ],
+        "action_required": "Предпринимателям необходимо планировать ценовую политику и налоговые расчеты на 2027 год с учетом новых ставок акциза.",
+        "old_vs_new": "",
+        "practical_example": "Предприниматель, занимающийся импортом или производством табачных изделий, должен скорректировать свои финансовые планы и расчеты себестоимости с учетом требований 2027 года после публикации новых ставок.",
+        "related_comparison": "Данное сообщение продолжает ряд налоговых реформ и изменений на 2027 год (включая общие налоговые льготы и ставки по другим налогам), обеспечивая последовательность бюджетной политики."
+      }
+    },
     {
       "doc_id": "-8708182",
       "doc_number": "PQ-460",
